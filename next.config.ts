@@ -27,6 +27,12 @@ const nextConfig: NextConfig = {
   typescript: {
     ignoreBuildErrors: true,
   },
+  async rewrites() {
+    return [
+      { source: "/vora", destination: "/vora/index.html" },
+      { source: "/vora/privacy", destination: "/vora/privacy/index.html" },
+    ];
+  },
   async redirects() {
     return [
       {
