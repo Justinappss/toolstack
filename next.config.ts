@@ -31,10 +31,17 @@ const nextConfig: NextConfig = {
     return [
       { source: "/vora", destination: "/vora/index.html" },
       { source: "/vora/privacy", destination: "/vora/privacy/index.html" },
+      {
+        source: "/sweet-motion/:path*",
+        destination: "https://sparkly-palmier-47a76b.netlify.app/sweet-motion/:path*",
+      },
     ];
   },
   async redirects() {
     return [
+      // The SweetMotion build uses relative asset paths, so the URL needs a /sweet-motion/ base.
+      // Next strips trailing slashes, hence index.html.
+      { source: "/sweet-motion", destination: "/sweet-motion/index.html", permanent: false },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.toolstack.tech" }],
