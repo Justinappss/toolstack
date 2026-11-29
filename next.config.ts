@@ -33,7 +33,7 @@ const nextConfig: NextConfig = {
       { source: "/vora/privacy", destination: "/vora/privacy/index.html" },
       {
         source: "/sweet-motion/:path*",
-        destination: "https://sparkly-palmier-47a76b.netlify.app/sweet-motion/:path*",
+        destination: "https://melodic-cobbler-ac348f.netlify.app/sweet-motion/:path*",
       },
     ];
   },
