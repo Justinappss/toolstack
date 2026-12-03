@@ -21,6 +21,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = "https://toolstack.tech";
 
   return [
+    ...["forgottentowns", "forgottentowns/books/calumet-keweenaw-michigan", "forgottentowns/books/elkmont-great-smoky-mountains", "forgottentowns/books/proctor-hazel-creek-north-carolina", "forgottentowns/books/thurber-texas", "forgottentowns/books/thurmond-west-virginia"].map(path => ({
+      url: `https://toolstack.tech/${path}`,
+      lastModified: "2026-12-03",
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     {
       url: base,
       lastModified: DATES.home,

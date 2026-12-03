@@ -69,14 +69,6 @@ const nextConfig: NextConfig = {
         headers: securityHeaders,
       },
       {
-        source: "/forgottentowns/:path*",
-        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
-      },
-      {
-        source: "/forgottentowns",
-        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
-      },
-      {
         source: "/:path*.md",
         headers: [
           { key: "Content-Type", value: "text/plain; charset=utf-8" },

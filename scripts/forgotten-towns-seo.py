@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Idempotent SEO pass for public/forgottentowns. Usage: forgotten-towns-seo.py [--index]
-Without --index everything stays noindex (private preview). With --index pages become indexable."""
+"""Idempotent SEO pass for public/forgottentowns. Usage: forgotten-towns-seo.py [--noindex]
+The site is LIVE and indexable by default; --noindex is only for preview builds."""
 import json, re, sys, html
 from pathlib import Path
-INDEX = '--index' in sys.argv
+INDEX = '--noindex' not in sys.argv
 R = Path(__file__).resolve().parent.parent / 'public/forgottentowns'
 SITE = 'https://toolstack.tech/forgottentowns/'
+PAGE = SITE.rstrip('/')
 ROBOTS = 'index, follow, max-image-preview:large, max-snippet:-1' if INDEX else 'noindex, nofollow, noarchive'
 S, E = '<!--seo:start-->', '<!--seo:end-->'
 def strip(h):
@@ -37,20 +38,20 @@ faq = [
  ("What format are the e-books?", "Each book comes as an EPUB and an illustrated PDF, with maps, archive photographs and a visitor's guide."),
  ("Is there a free sample?", "Yes. The Thurber, Texas book includes a free sample you can download as a PDF or EPUB."),
 ]
-items = [{"@type": "ListItem", "position": i+1, "name": v['title'], "url": SITE + v['page']} for i, v in enumerate({v['dir']: v for v in live.values()}.values())]
+items = [{"@type": "ListItem", "position": i+1, "name": v['title'], "url": SITE + v['page'].rstrip('/')} for i, v in enumerate({v['dir']: v for v in live.values()}.values())]
 for i, it in enumerate(items): it['position'] = i+1; it['name'] = html.unescape(it['name'])
-block = ('<link rel="canonical" href="%s">' % SITE + '<meta name="robots" content="%s">' % ROBOTS +
+block = ('<link rel="canonical" href="%s">' % PAGE + '<meta name="robots" content="%s">' % ROBOTS +
  '<meta property="og:type" content="website"><meta property="og:site_name" content="Forgotten Towns">'
  '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s">'
  '<meta property="og:image" content="%sassets/og-home.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
  '<meta property="og:image:alt" content="Parchment map of the United States with glowing pins marking forgotten towns">'
  '<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="%s"><meta name="twitter:description" content="%s"><meta name="twitter:image" content="%sassets/og-home.jpg">'
- % (esc(title), esc(desc), SITE, SITE, esc(title), esc(desc), SITE) +
+ % (esc(title), esc(desc), PAGE, SITE, esc(title), esc(desc), SITE) +
  ld({"@context": "https://schema.org", "@graph": [
    org,
-   {"@type": "WebSite", "@id": SITE + "#site", "url": SITE, "name": "Forgotten Towns", "publisher": {"@id": SITE + "#org"}, "inLanguage": "en"},
-   {"@type": "CollectionPage", "@id": SITE + "#page", "url": SITE, "name": title, "description": desc, "isPartOf": {"@id": SITE + "#site"}, "mainEntity": {"@type": "ItemList", "itemListElement": items}},
-   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Forgotten Towns", "item": SITE}]},
+   {"@type": "WebSite", "@id": SITE + "#site", "url": PAGE, "name": "Forgotten Towns", "publisher": {"@id": SITE + "#org"}, "inLanguage": "en"},
+   {"@type": "CollectionPage", "@id": SITE + "#page", "url": PAGE, "name": title, "description": desc, "isPartOf": {"@id": SITE + "#site"}, "mainEntity": {"@type": "ItemList", "itemListElement": items}},
+   {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Forgotten Towns", "item": PAGE}]},
    {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]}))
 h = head(h, block)
 rows = []
@@ -60,7 +61,7 @@ for st in sorted(by):
         s = esc(t.get('summary') or '')
         k = [k for k, v in live.items() if k == t['slug']]
         if k:
-            li.append('<li><a href="%s">%s</a> <span>%s</span></li>' % (live[k[0]]['page'], esc(t['name']), s))
+            li.append('<li><a href="%s">%s</a> <span>%s</span></li>' % (live[k[0]]['page'].rstrip('/'), esc(t['name']), s))
         else:
             li.append('<li>%s <span>%s</span></li>' % (esc(t['name']), s))
     rows.append('<section><h3>%s</h3><ul>%s</ul></section>' % (esc(st), ''.join(li)))
@@ -75,20 +76,20 @@ p.write_text(h)
 for d in sorted((R/'books').iterdir()):
     p = d/'index.html'
     if not p.exists(): continue
-    h = strip(p.read_text()); url = SITE + 'books/%s/' % d.name
+    h = strip(p.read_text()); url = SITE + 'books/%s' % d.name
     v = next(v for v in live.values() if v['dir'] == d.name)
     ttl = re.search(r'<title>(.*?)</title>', h, re.S).group(1)
     dsc = html.unescape(re.search(r'<meta name="description" content="(.*?)">', h).group(1))
     h = re.sub(r'<meta property="og:title"[^>]*>', '<meta property="og:title" content="%s">' % esc(html.unescape(ttl)), h)
     h = re.sub(r'<meta property="og:image"[^>]*>\s*', '', h)
-    img = url + 'assets/og-600.jpg'; cover = url + 'assets/cover-800.jpg'
+    img = url + '/assets/og-600.jpg'; cover = url + '/assets/cover-800.jpg'
     price = re.sub(r'[^\d.]', '', v['price'])
     book = {"@context": "https://schema.org", "@type": "Book", "name": html.unescape(v['title']), "url": url, "image": cover,
             "description": dsc, "inLanguage": "en", "bookFormat": "https://schema.org/EBook", "publisher": {"@id": SITE + "#org"},
             "author": {"@id": SITE + "#org"},
             "offers": {"@type": "Offer", "price": price, "priceCurrency": "GBP", "availability": "https://schema.org/InStock", "url": v['buy']}}
     crumbs = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Forgotten Towns", "item": SITE},
+        {"@type": "ListItem", "position": 1, "name": "Forgotten Towns", "item": PAGE},
         {"@type": "ListItem", "position": 2, "name": html.unescape(v['title']), "item": url}]}
     blk = ('<link rel="canonical" href="%s"><meta name="robots" content="%s"><meta property="og:type" content="book">'
            '<meta property="og:site_name" content="Forgotten Towns"><meta property="og:url" content="%s"><meta property="og:image" content="%s">'
@@ -101,7 +102,6 @@ for f in ('book.html', 'shelf.html', '404.html'):
     p = R/f
     if p.exists():
         h = strip(p.read_text())
-        p.write_text(head(h, '<meta name="robots" content="noindex, follow"><link rel="canonical" href="%s">' % SITE))
+        p.write_text(head(h, '<meta name="robots" content="noindex, follow"><link rel="canonical" href="%s">' % PAGE))
 
-# ---- sitemap block + llms.txt (only when indexing) ----
 print('mode:', 'INDEX' if INDEX else 'noindex', '| towns:', len(towns), '| live books:', len(items))
