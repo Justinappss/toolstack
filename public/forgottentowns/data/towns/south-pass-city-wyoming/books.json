@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "south-pass-city-wyoming",
+ "books": [
+  {
+   "id": "south-pass-city-wyoming-01",
+   "title": "The Story of South Pass City",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "south-pass-city-wyoming-02",
+   "title": "Walking Main Street in South Pass City",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "south-pass-city-wyoming-03",
+   "title": "Voices of South Pass City",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  }
+ ]
+}

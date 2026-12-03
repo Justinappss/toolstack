@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bay-ocean-oregon",
+ "name": "Bay Ocean",
+ "state": "Oregon",
+ "region": "Tillamook Bay sand spit",
+ "kind": "town",
+ "summary": "Luxury 'Atlantic City of the West' resort on a sand spit, eroded into the Pacific after a jetty shifted the currents.",
+ "landmarks": [
+  "hotel",
+  "bowling alley",
+  "theater",
+  "heated saltwater pool (natatorium)",
+  "jetty"
+ ],
+ "themes": [
+  "resort town",
+  "hurricane/storm",
+  "disaster",
+  "erosion"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "XAjbk_TD_Rc",
+   "title": "The Oregon Resort Town The Ocean Swallowed Whole #shorts",
+   "kind": "short",
+   "published": "2026-08-24",
+   "url": "https://www.youtube.com/watch?v=XAjbk_TD_Rc",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 116.1,
+  "y": 142.5,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

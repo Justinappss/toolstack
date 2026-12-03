@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "aladdin-wyoming",
+ "name": "Aladdin",
+ "state": "Wyoming",
+ "region": "Black Hills, northeast Wyoming",
+ "kind": "town",
+ "summary": "Coal company town of 15 residents whose 1890s wooden coal tipple is one of America's last and is near collapse.",
+ "landmarks": [
+  "Aladdin General Store",
+  "Aladdin Coal Tipple",
+  "Aladdin coal mine"
+ ],
+ "themes": [
+  "coal town",
+  "company town",
+  "railroad town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 307.0,
+  "y": 192.2,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

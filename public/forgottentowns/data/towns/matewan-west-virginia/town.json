@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "matewan-west-virginia",
+ "name": "Matewan",
+ "state": "West Virginia",
+ "region": "Mingo County",
+ "kind": "town",
+ "summary": "1920 shootout between Sid Hatfield's miners and Baldwin-Felts detectives killed ten; the bullet holes are still marked.",
+ "landmarks": [
+  "train station",
+  "main street bullet holes with placard"
+ ],
+ "themes": [
+  "labor history",
+  "coal town",
+  "union town",
+  "massacre"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "9PMG2_W29Po",
+   "title": "12 Appalachia Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-04-18",
+   "url": "https://www.youtube.com/watch?v=9PMG2_W29Po",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 735.9,
+  "y": 297.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "alvira-pennsylvania",
+ "name": "Alvira",
+ "state": "Pennsylvania",
+ "region": "Union County, near Allenwood",
+ "kind": "town",
+ "summary": "Seized in 1942 with 30 days' notice for a TNT plant; its bunkers later held Manhattan Project uranium, and the land was never returned.",
+ "landmarks": [
+  "Pennsylvania Ordnance Works",
+  "149 concrete igloo bunkers",
+  "State Game Lands 252",
+  "stone foundations",
+  "149 concrete bunkers",
+  "three churches"
+ ],
+ "themes": [
+  "military/government seizure",
+  "ghost town",
+  "uranium",
+  "decoy/WWII"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P9-qNfkxQGU",
+   "title": "The Town Seized By The Government In 30 Days! 🤫💣",
+   "kind": "short",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=P9-qNfkxQGU",
+   "scope": "single"
+  },
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 807.5,
+  "y": 216.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

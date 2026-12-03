@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "indian-key-florida",
+ "name": "Indian Key",
+ "state": "Florida",
+ "region": "Monroe County",
+ "kind": "town",
+ "summary": "Wealthy wrecking island raided by Seminole warriors in August 1840; 13 died, including botanist Henry Perrine, and nearly everything burned.",
+ "landmarks": [
+  "hotel with bowling alley",
+  "warehouses",
+  "wharves",
+  "courthouse",
+  "street signs 1st to 5th Street",
+  "docks"
+ ],
+ "themes": [
+  "ghost town",
+  "fire",
+  "crime/lawless",
+  "wrecking",
+  "massacre"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  },
+  {
+   "id": "2FuN0jIUzfY",
+   "title": "the Island Massacred & Abandoned Overnight 🏝️💀 #Shorts",
+   "kind": "short",
+   "published": "2026-09-22",
+   "url": "https://www.youtube.com/watch?v=2FuN0jIUzfY",
+   "scope": "single"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 795.8,
+  "y": 570.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

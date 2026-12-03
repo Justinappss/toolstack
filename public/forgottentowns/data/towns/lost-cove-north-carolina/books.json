@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "lost-cove-north-carolina",
+ "books": [
+  {
+   "id": "lost-cove-north-carolina-01",
+   "title": "The Story of Lost Cove",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "lost-cove-north-carolina-02",
+   "title": "Walking Main Street in Lost Cove",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "lost-cove-north-carolina-03",
+   "title": "Voices of Lost Cove",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

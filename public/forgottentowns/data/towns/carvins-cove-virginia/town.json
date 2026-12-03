@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "carvins-cove-virginia",
+ "name": "Carvins Cove",
+ "state": "Virginia",
+ "region": "Roanoke County",
+ "kind": "town",
+ "summary": "Farming valley cleared by eminent domain and flooded in 1946 for Roanoke's water supply; its ruins reappear during droughts.",
+ "landmarks": [
+  "dam",
+  "reservoir",
+  "stone foundations",
+  "original road",
+  "school",
+  "church"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "GMSe2NQCTqA",
+   "title": "What happens when the water dries up at Carvins Cove #history #virginia #exploration",
+   "kind": "short",
+   "published": "2026-08-28",
+   "url": "https://www.youtube.com/watch?v=GMSe2NQCTqA",
+   "scope": "single"
+  },
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 771.0,
+  "y": 306.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

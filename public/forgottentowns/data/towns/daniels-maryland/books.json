@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "daniels-maryland",
+ "books": [
+  {
+   "id": "daniels-maryland-01",
+   "title": "The Story of Daniels",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "daniels-maryland-02",
+   "title": "Walking Main Street in Daniels",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "daniels-maryland-03",
+   "title": "Voices of Daniels",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "rails"
+   }
+  }
+ ]
+}

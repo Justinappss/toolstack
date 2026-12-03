@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lockport-indiana",
+ "name": "Lockport",
+ "state": "Indiana",
+ "region": "Fountain County",
+ "kind": "town",
+ "summary": "Lock station on the 468-mile Wabash and Erie Canal that disappeared soon after railroads made the canal obsolete.",
+ "landmarks": [
+  "Wabash and Erie Canal lock",
+  "historical marker"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "canal town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 643.2,
+  "y": 259.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

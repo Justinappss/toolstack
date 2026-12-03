@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "zoar-ohio",
+ "name": "Zoar",
+ "state": "Ohio",
+ "region": "Tuscarawas County",
+ "kind": "town",
+ "summary": "German Separatist commune founded in 1817 that ran 81 years then voted to dissolve in 1898; over 75 original structures stand.",
+ "landmarks": [
+  "textile mill",
+  "iron foundry",
+  "hotel",
+  "brewery",
+  "New Jerusalem garden"
+ ],
+ "themes": [
+  "utopian/religious colony",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UlOzUTNATo0",
+   "title": "12 Forgotten Ohio Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-05",
+   "url": "https://www.youtube.com/watch?v=UlOzUTNATo0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 730.8,
+  "y": 239.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "oh"
+ },
+ "mapState": "oh"
+}

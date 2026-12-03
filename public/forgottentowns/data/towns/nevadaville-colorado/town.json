@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "nevadaville-colorado",
+ "name": "Nevadaville",
+ "state": "Colorado",
+ "region": "Gilpin County",
+ "kind": "town",
+ "summary": "1859 gold rush city rebuilt in stone after an 1861 fire; Masons still meet in its 1881 lodge though no one lives there.",
+ "landmarks": [
+  "Nevada Lodge No. 4 Masonic temple",
+  "Bald Mountain Gulch"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "fire"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 334.1,
+  "y": 267.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

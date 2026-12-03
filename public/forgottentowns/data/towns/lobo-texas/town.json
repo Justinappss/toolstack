@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lobo-texas",
+ "name": "Lobo",
+ "state": "Texas",
+ "region": "Culberson County",
+ "kind": "town",
+ "summary": "Southern Pacific steam water stop made obsolete by diesel; a 1990s artists' revival faded back into ruins.",
+ "landmarks": [
+  "rusted water tower",
+  "murals on adobe walls",
+  "sculptures",
+  "Highway 90"
+ ],
+ "themes": [
+  "railroad town",
+  "abandoned attraction",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 338.0,
+  "y": 451.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

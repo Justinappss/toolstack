@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "bagby-california",
+ "books": [
+  {
+   "id": "bagby-california-01",
+   "title": "The Story of Bagby",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "bagby-california-02",
+   "title": "Walking Main Street in Bagby",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "bagby-california-03",
+   "title": "Voices of Bagby",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "river"
+   }
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "big-creek-tennessee",
+ "name": "Big Creek",
+ "state": "Tennessee",
+ "region": "Cocke County",
+ "kind": "town",
+ "summary": "Farm valley logged by Champion Fiber, then taken by eminent domain for the Smokies park in 1934.",
+ "landmarks": [
+  "Walters powerhouse ruins",
+  "stone walls",
+  "home foundations"
+ ],
+ "themes": [
+  "military/government seizure",
+  "logging"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 724.1,
+  "y": 343.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

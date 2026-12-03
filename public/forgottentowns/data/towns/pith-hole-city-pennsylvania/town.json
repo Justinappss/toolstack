@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "pith-hole-city-pennsylvania",
+ "name": "Pith Hole City",
+ "state": "Pennsylvania",
+ "region": "Venango County",
+ "kind": "town",
+ "summary": "1865 oil rush city reached 15,000 people in 90 days; under 200 by 1867 after wells failed and fires.",
+ "landmarks": [
+  "54 hotels",
+  "theater",
+  "post office",
+  "stone foundations and cellars"
+ ],
+ "themes": [
+  "oil boom",
+  "boomtown",
+  "fire",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 762.1,
+  "y": 214.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

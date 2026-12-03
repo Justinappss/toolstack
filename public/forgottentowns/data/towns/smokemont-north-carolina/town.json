@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "smokemont-north-carolina",
+ "name": "Smokemont",
+ "state": "North Carolina",
+ "region": "Swain & Jackson Counties",
+ "kind": "town",
+ "summary": "Valley emptied twice: Cherokee villages burned in 1776, then settler families were displaced for the national park.",
+ "landmarks": [
+  "Mingus Mill",
+  "Oconaluftee Visitor Center",
+  "Mountain Farm Museum",
+  "Oconaluftee River"
+ ],
+ "themes": [
+  "fire",
+  "military/government seizure",
+  "Cherokee history"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "pkbYcEGXakc",
+   "title": "9 Smoky Mountain Ghost Towns I Bet You Don’t Know Exist!!",
+   "kind": "long",
+   "published": "2026-04-03",
+   "url": "https://www.youtube.com/watch?v=pkbYcEGXakc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 782.2,
+  "y": 354.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

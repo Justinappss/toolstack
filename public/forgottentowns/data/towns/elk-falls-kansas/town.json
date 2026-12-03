@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "elk-falls-kansas",
+ "name": "Elk Falls",
+ "state": "Kansas",
+ "region": "Elk County",
+ "kind": "town",
+ "summary": "Self-styled 'world's largest living ghost town', about 100 residents, with an annual outhouse tour and 1893 iron bridge.",
+ "landmarks": [
+  "1893 Pratt truss iron bridge",
+  "pottery studio",
+  "outhouse tour"
+ ],
+ "themes": [
+  "preserved/living ghost town",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 489.1,
+  "y": 328.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

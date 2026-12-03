@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "gas-city-indiana",
+ "name": "Gas City",
+ "state": "Indiana",
+ "region": "Grant County",
+ "kind": "town",
+ "summary": "Harrisburg renamed itself Gas City in 1892, grew 2,400% and burned gas torches around the clock until the gas ran out by 1902.",
+ "landmarks": [
+  "opera house",
+  "glass factories",
+  "gas torches (flambeaux)"
+ ],
+ "themes": [
+  "boomtown",
+  "gas boom"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 668.6,
+  "y": 247.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

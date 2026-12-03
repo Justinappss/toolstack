@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "celeste-pennsylvania",
+ "name": "Celeste",
+ "state": "Pennsylvania",
+ "region": null,
+ "kind": "town",
+ "summary": "Named in the channel's videos; the available text gives no further detail.",
+ "landmarks": [],
+ "themes": [],
+ "confidence": "listed-only",
+ "videos": [
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 798.6,
+  "y": 223.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

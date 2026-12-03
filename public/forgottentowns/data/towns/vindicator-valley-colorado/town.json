@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "vindicator-valley-colorado",
+ "name": "Vindicator Valley",
+ "state": "Colorado",
+ "region": "Cripple Creek",
+ "kind": "town",
+ "summary": "Industrial gold district where four-story timber headframes still stand over 1,000-ft shafts along a hiking trail.",
+ "landmarks": [
+  "Vindicator Shaft No. 2 headframe",
+  "hoist houses",
+  "steam boiler plants",
+  "hiking trail"
+ ],
+ "themes": [
+  "mining town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 338.3,
+  "y": 304.0,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

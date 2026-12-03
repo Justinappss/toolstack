@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "blakeley-alabama",
+ "name": "Blakeley",
+ "state": "Alabama",
+ "region": "Baldwin County",
+ "kind": "town",
+ "summary": "Port bigger than Mobile in 1820, emptied by yellow fever; a Civil War battle was fought in its ruins on April 9, 1865.",
+ "landmarks": [
+  "Fort Blakeley earthworks",
+  "Historic Blakeley State Park",
+  "shared graves"
+ ],
+ "themes": [
+  "epidemic/disease",
+  "ghost town",
+  "Civil War battle"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 653.3,
+  "y": 467.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

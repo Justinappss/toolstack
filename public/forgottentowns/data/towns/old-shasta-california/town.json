@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "old-shasta-california",
+ "name": "Old Shasta",
+ "state": "California",
+ "region": "Shasta County",
+ "kind": "town",
+ "summary": "'Queen city' of the northern gold country, bypassed in 1872 when the railroad chose Redding; brick ruins and courthouse gallows survive.",
+ "landmarks": [
+  "brick building facades",
+  "courthouse",
+  "jail cells",
+  "gallows"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "fire",
+  "supply town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  },
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 71.9,
+  "y": 193.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

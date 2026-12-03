@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ingalls-oklahoma",
+ "name": "Ingalls",
+ "state": "Oklahoma",
+ "region": "Payne County",
+ "kind": "town",
+ "summary": "Doolin-Dalton gang's 1893 base; the Battle of Ingalls killed three deputies and two bystanders, then residents left.",
+ "landmarks": [
+  "hotel",
+  "livery stable",
+  "historical marker on Highway 51",
+  "hotel site stone"
+ ],
+ "themes": [
+  "crime/lawless",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 480.8,
+  "y": 347.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

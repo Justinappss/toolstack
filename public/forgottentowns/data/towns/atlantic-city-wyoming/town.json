@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "atlantic-city-wyoming",
+ "name": "Atlantic City",
+ "state": "Wyoming",
+ "region": "Fremont County",
+ "kind": "town",
+ "summary": "South Pass gold rush town that never fully died; about 50 residents, and the original Mercantile bar is still serving.",
+ "landmarks": [
+  "Atlantic City Mercantile"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 295.7,
+  "y": 187.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

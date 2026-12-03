@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "fort-dade-florida",
+ "name": "Fort Dade",
+ "state": "Florida",
+ "region": "Hillsborough County (Egmont Key)",
+ "kind": "town",
+ "summary": "1898 army fort town on Egmont Key guarding Tampa Bay; brick streets and a still-flashing 1858 lighthouse remain.",
+ "landmarks": [
+  "1858 lighthouse",
+  "brick streets",
+  "bowling alley",
+  "movie theater",
+  "school",
+  "Fort Dade"
+ ],
+ "themes": [
+  "ghost town",
+  "isolated town",
+  "military-fort",
+  "coastal fort",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  },
+  {
+   "id": "IcyRuS3XN3U",
+   "title": "This Florida Island Has Been Abandoned Since WWII 😳 #Shorts",
+   "kind": "short",
+   "published": "2026-09-23",
+   "url": "https://www.youtube.com/watch?v=IcyRuS3XN3U",
+   "scope": "single"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 768.3,
+  "y": 526.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

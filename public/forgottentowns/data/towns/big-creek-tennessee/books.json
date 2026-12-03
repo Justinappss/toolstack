@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "big-creek-tennessee",
+ "books": [
+  {
+   "id": "big-creek-tennessee-01",
+   "title": "The Story of Big Creek",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "big-creek-tennessee-02",
+   "title": "Walking Main Street in Big Creek",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "big-creek-tennessee-03",
+   "title": "Voices of Big Creek",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "rails"
+   }
+  }
+ ]
+}

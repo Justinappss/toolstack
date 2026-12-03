@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "kirwin-wyoming",
+ "name": "Kirwin",
+ "state": "Wyoming",
+ "region": "Park County",
+ "kind": "town",
+ "summary": "Mountain mining town emptied after a 1907 avalanche; Amelia Earhart's unfinished 1937 cabin still sits nearby.",
+ "landmarks": [
+  "Amelia Earhart's unfinished cabin",
+  "mines",
+  "store",
+  "post office",
+  "log cabins",
+  "Amelia Earhart cabin foundations"
+ ],
+ "themes": [
+  "mining town",
+  "isolated town",
+  "disaster",
+  "ghost town",
+  "gold"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  },
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  },
+  {
+   "id": "QLgXSbvhVVw",
+   "title": "Amelia Earhart Was Building a Secret Cabin Here — She Never Saw It #shorts",
+   "kind": "short",
+   "published": "2026-09-11",
+   "url": "https://www.youtube.com/watch?v=QLgXSbvhVVw",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 285.1,
+  "y": 153.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

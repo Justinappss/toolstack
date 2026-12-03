@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "teller-city-colorado",
+ "name": "Teller City",
+ "state": "Colorado",
+ "region": "North Park",
+ "kind": "town",
+ "summary": "1879 silver rush town of 1,500, abandoned by 1887 because hauling ore out cost more than the silver was worth.",
+ "landmarks": [
+  "cabin foundations",
+  "40-room hotel",
+  "two sawmills"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 350.3,
+  "y": 294.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bombay-beach-california",
+ "name": "Bombay Beach",
+ "state": "California",
+ "region": "Imperial County",
+ "kind": "town",
+ "summary": "1950s Salton Sea resort where Sinatra played; the sea turned toxic, and 1976 Hurricane Kathleen flooded the town.",
+ "landmarks": [
+  "Salton Sea",
+  "yacht club",
+  "marinas",
+  "pier",
+  "partially built housing tracts"
+ ],
+ "themes": [
+  "resort town",
+  "hurricane/storm",
+  "drowned town",
+  "pollution"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 144.4,
+  "y": 387.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

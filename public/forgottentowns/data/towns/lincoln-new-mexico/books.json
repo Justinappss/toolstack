@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "lincoln-new-mexico",
+ "books": [
+  {
+   "id": "lincoln-new-mexico-01",
+   "title": "The Story of Lincoln",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "lincoln-new-mexico-02",
+   "title": "Walking Main Street in Lincoln",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "lincoln-new-mexico-03",
+   "title": "Voices of Lincoln",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "church"
+   }
+  }
+ ]
+}

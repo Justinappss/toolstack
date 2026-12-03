@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lost-springs-wyoming",
+ "name": "Lost Springs",
+ "state": "Wyoming",
+ "region": null,
+ "kind": "town",
+ "summary": "Named for a spring surveyors never found; declared the smallest incorporated US town in 1976.",
+ "landmarks": [
+  "general store",
+  "post office",
+  "Rosene coal mine"
+ ],
+ "themes": [
+  "coal town",
+  "smallest town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 297.5,
+  "y": 199.0,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

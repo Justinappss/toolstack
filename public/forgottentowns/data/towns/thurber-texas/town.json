@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "thurber-texas",
+ "name": "Thurber",
+ "state": "Texas",
+ "region": "Erath County",
+ "kind": "town",
+ "summary": "Coal company city of nearly 10,000 and an early fully unionized town; the company deliberately dismantled it after 1921.",
+ "landmarks": [
+  "brick plant",
+  "opera house",
+  "smoke stack",
+  "repurposed saloon",
+  "church"
+ ],
+ "themes": [
+  "coal town",
+  "company town",
+  "union town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 466.8,
+  "y": 454.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "fort-mims-alabama",
+ "name": "Fort Mims",
+ "state": "Alabama",
+ "region": "Baldwin County",
+ "kind": "town",
+ "summary": "Red Stick attack in 1813 killed more than 500 in a half-acre stockade, setting off the Creek War and the Treaty of Fort Jackson.",
+ "landmarks": [
+  "reconstructed wooden fort",
+  "Tensaw River"
+ ],
+ "themes": [
+  "massacre"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 644.4,
+  "y": 466.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

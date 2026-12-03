@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "nauvoo-illinois",
+ "name": "Nauvoo",
+ "state": "Illinois",
+ "region": "bend in the Mississippi River",
+ "kind": "town",
+ "summary": "Founded in 1839 by Latter-day Saints expelled from Missouri; Joseph Smith quickly built it into a large city.",
+ "landmarks": [],
+ "themes": [
+  "utopian/religious colony"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "f04r5CCC7qY",
+   "title": "12 Illinois Ghost Towns You’re Not Supposed to Know About!!",
+   "kind": "long",
+   "published": "2026-04-28",
+   "url": "https://www.youtube.com/watch?v=f04r5CCC7qY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 604.1,
+  "y": 270.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "il"
+ },
+ "mapState": "il"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "beaver-falls-minnesota",
+ "name": "Beaver Falls",
+ "state": "Minnesota",
+ "region": "Renville County",
+ "kind": "town",
+ "summary": "Renville County seat for 40 years until Olivia won the 1900 vote; now a county park with hidden foundations.",
+ "landmarks": [
+  "county courthouse",
+  "post office",
+  "old foundations",
+  "county park"
+ ],
+ "themes": [
+  "county seat loss"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 513.7,
+  "y": 163.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

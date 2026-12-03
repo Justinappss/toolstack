@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "atsena-otie-key-florida",
+ "name": "Atsena Otie Key",
+ "state": "Florida",
+ "region": "Levy County",
+ "kind": "town",
+ "summary": "Island whose factory most likely made the pencils you used in school (the transcript cuts off here).",
+ "landmarks": [
+  "pencil factory"
+ ],
+ "themes": [
+  "ghost town",
+  "pencil-industry"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 751.1,
+  "y": 487.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

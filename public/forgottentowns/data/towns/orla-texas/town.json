@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "orla-texas",
+ "name": "Orla",
+ "state": "Texas",
+ "region": "Reeves County",
+ "kind": "town",
+ "summary": "Farming failed on salty Pecos River water; the town now sits amid the Permian Basin oil boom.",
+ "landmarks": [
+  "Pecos Valley Southern Railway",
+  "Pecos River",
+  "post office",
+  "school"
+ ],
+ "themes": [
+  "railroad town",
+  "salty water"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 363.8,
+  "y": 469.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

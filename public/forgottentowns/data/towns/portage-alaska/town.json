@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "portage-alaska",
+ "name": "Portage",
+ "state": "Alaska",
+ "region": "Turnagain Arm",
+ "kind": "town",
+ "summary": "Sank 6-10 ft in the 1964 earthquake below high tide; salt-killed trees still stand as the ghost forest.",
+ "landmarks": [
+  "ghost forest",
+  "Seward Highway"
+ ],
+ "themes": [
+  "disaster",
+  "earthquake"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 196.6,
+  "y": 482.2,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

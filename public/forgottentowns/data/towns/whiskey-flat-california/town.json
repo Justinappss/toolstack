@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "whiskey-flat-california",
+ "name": "Whiskey Flat",
+ "state": "California",
+ "region": "Kern County",
+ "kind": "town",
+ "summary": "Named only in the description list; the supplied text has no details.",
+ "landmarks": [],
+ "themes": [],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 68.9,
+  "y": 335.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

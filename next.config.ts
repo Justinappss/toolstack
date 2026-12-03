@@ -29,12 +29,9 @@ const nextConfig: NextConfig = {
   },
   async rewrites() {
     return {
-      // beforeFiles so the proxy wins over the old app/forgottentowns/route.ts
       beforeFiles: [
-        {
-          source: "/forgottentowns/:path*",
-          destination: "https://startling-entremet-f3aec4.netlify.app/:path*",
-        },
+        { source: "/forgottentowns", destination: "/forgottentowns/index.html" },
+        { source: "/forgottentowns/books/:slug", destination: "/forgottentowns/books/:slug/index.html" },
       ],
       afterFiles: [
         { source: "/vora", destination: "/vora/index.html" },
@@ -52,8 +49,6 @@ const nextConfig: NextConfig = {
       // The SweetMotion build uses relative asset paths, so the URL needs a /sweet-motion/ base.
       // Next strips trailing slashes, hence index.html.
       { source: "/sweet-motion", destination: "/sweet-motion/index.html", permanent: false },
-      // Same trick for the Forgotten Towns bookshop (relative asset paths need a /forgottentowns/ base).
-      { source: "/forgottentowns", destination: "/forgottentowns/index.html", permanent: false },
       {
         source: "/:path*",
         has: [{ type: "host", value: "www.toolstack.tech" }],
@@ -72,6 +67,14 @@ const nextConfig: NextConfig = {
       {
         source: "/(.*)",
         headers: securityHeaders,
+      },
+      {
+        source: "/forgottentowns/:path*",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
+      },
+      {
+        source: "/forgottentowns",
+        headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
       {
         source: "/:path*.md",

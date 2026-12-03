@@ -1,0 +1,83 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "buffalo-city-north-carolina",
+ "name": "Buffalo City",
+ "state": "North Carolina",
+ "region": "Dare County",
+ "kind": "town",
+ "summary": "1880s logging town turned Prohibition moonshine capital, with 200+ stills making 450,000 gallons a year; now under swamp water.",
+ "landmarks": [
+  "dock pilings",
+  "original street grid",
+  "saloons",
+  "200+ illegal stills",
+  "secret railways through cypress mud"
+ ],
+ "themes": [
+  "ghost town",
+  "crime/lawless",
+  "isolated town",
+  "logging",
+  "moonshine"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "P1YmtYfjoq0",
+   "title": "The wildest moonshine city you've never heard of #history #mystery #usa",
+   "kind": "short",
+   "published": "2026-09-18",
+   "url": "https://www.youtube.com/watch?v=P1YmtYfjoq0",
+   "scope": "single"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 852.6,
+  "y": 324.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

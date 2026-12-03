@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "jay-em-wyoming",
+ "name": "Jay Em",
+ "state": "Wyoming",
+ "region": "Goshen County",
+ "kind": "town",
+ "summary": "Texas Trail watering hole named after the J Rolling M brand; now a silent, preserved historic district.",
+ "landmarks": [
+  "general store",
+  "stone feed house",
+  "post office",
+  "blacksmith shop"
+ ],
+ "themes": [
+  "preserved/living ghost town",
+  "Texas Trail"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 361.8,
+  "y": 216.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

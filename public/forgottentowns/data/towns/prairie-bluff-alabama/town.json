@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "prairie-bluff-alabama",
+ "name": "Prairie Bluff",
+ "state": "Alabama",
+ "region": "Wilcox County",
+ "kind": "town",
+ "summary": "Alabama River cotton-shipping settlement on maps from 1819 to 1900; it faded without any catastrophe and only a cemetery survives.",
+ "landmarks": [
+  "small cemetery on old river road"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "river cotton port"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 658.6,
+  "y": 439.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

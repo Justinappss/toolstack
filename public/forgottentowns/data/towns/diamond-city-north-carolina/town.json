@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "diamond-city-north-carolina",
+ "name": "Diamond City",
+ "state": "North Carolina",
+ "region": "Carteret County (Shackleford Banks)",
+ "kind": "town",
+ "summary": "Whaling community whose residents floated their houses to Harkers Island and Morehead City after the 1899 San Ciriaco hurricane.",
+ "landmarks": [
+  "cemetery",
+  "Wild Beach",
+  "Shackleford Banks wild horses",
+  "cemetery gravestones",
+  "flooded wells",
+  "houses floated across the sound"
+ ],
+ "themes": [
+  "hurricane/storm",
+  "moved town",
+  "isolated town",
+  "whaling"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "z69cEKjLcnc",
+   "title": "The Ghost Town That Loaded Its Houses Onto Boats #shorts",
+   "kind": "short",
+   "published": "2026-09-17",
+   "url": "https://www.youtube.com/watch?v=z69cEKjLcnc",
+   "scope": "single"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 795.2,
+  "y": 350.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "pocahontas-virginia",
+ "name": "Pocahontas",
+ "state": "Virginia",
+ "region": "Tazewell County",
+ "kind": "town",
+ "summary": "Coal boomtown that fuelled the US Navy in both world wars; the 1884 West Mine explosion killed 114 miners.",
+ "landmarks": [
+  "Pocahontas Number Three seam",
+  "West Mine",
+  "opera house",
+  "brick storefronts",
+  "hillside cemetery mass graves"
+ ],
+ "themes": [
+  "coal town",
+  "boomtown",
+  "disaster"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 747.4,
+  "y": 313.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

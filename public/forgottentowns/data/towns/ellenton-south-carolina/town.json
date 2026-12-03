@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ellenton-south-carolina",
+ "name": "Ellenton",
+ "state": "South Carolina",
+ "region": "Savannah River",
+ "kind": "town",
+ "summary": "6,000 residents removed within 15 months in 1950 for the Savannah River nuclear plant; its farewell sign protested making weapons.",
+ "landmarks": [
+  "road marker",
+  "Savannah River Plant",
+  "farewell sign",
+  "street curbs that lead nowhere"
+ ],
+ "themes": [
+  "military/government seizure",
+  "Cold War nuclear",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  },
+  {
+   "id": "sHcjONi11_s",
+   "title": "Why 6,000 People Were Forced to Leave Ellenton, SC... #Shorts",
+   "kind": "short",
+   "published": "2026-10-11",
+   "url": "https://www.youtube.com/watch?v=sHcjONi11_s",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 764.8,
+  "y": 390.4,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

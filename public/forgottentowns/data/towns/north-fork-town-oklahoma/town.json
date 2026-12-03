@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "north-fork-town-oklahoma",
+ "name": "North Fork Town",
+ "state": "Oklahoma",
+ "region": "Muskogee County",
+ "kind": "town",
+ "summary": "Self-governing Muscogee Creek town for six decades, ended when the federal government abolished tribal governments in 1906.",
+ "landmarks": [
+  "North Fork of the Canadian River",
+  "marked site near Council Hill"
+ ],
+ "themes": [
+  "military/government seizure",
+  "Native American sovereignty"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 508.2,
+  "y": 366.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

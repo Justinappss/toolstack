@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "altman-colorado",
+ "name": "Altman",
+ "state": "Colorado",
+ "region": "Cripple Creek District",
+ "kind": "town",
+ "summary": "Highest incorporated US town in the 1890s; armed union headquarters in the 1894 strike; its business district burned in 1904.",
+ "landmarks": [
+  "Bull Hill",
+  "Strong Mine shaft"
+ ],
+ "themes": [
+  "mining town",
+  "union town",
+  "fire"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 340.5,
+  "y": 283.4,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

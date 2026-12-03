@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ruddock-louisiana",
+ "name": "Ruddock",
+ "state": "Louisiana",
+ "region": "St. John the Baptist Parish",
+ "kind": "town",
+ "summary": "Cypress lumber town on swamp platforms; 1915 hurricane collapsed the depot killing 58; I-55 exit still points to nothing.",
+ "landmarks": [
+  "Interstate 55 exit sign",
+  "railroad depot",
+  "rotting pilings",
+  "wooden walkways"
+ ],
+ "themes": [
+  "lumber town",
+  "railroad town",
+  "hurricane/storm",
+  "disaster"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 610.2,
+  "y": 479.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

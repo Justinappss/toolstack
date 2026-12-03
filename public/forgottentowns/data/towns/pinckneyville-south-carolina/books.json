@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "pinckneyville-south-carolina",
+ "books": [
+  {
+   "id": "pinckneyville-south-carolina-01",
+   "title": "The Story of Pinckneyville",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "pinckneyville-south-carolina-02",
+   "title": "Walking Main Street in Pinckneyville",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "pinckneyville-south-carolina-03",
+   "title": "Voices of Pinckneyville",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  }
+ ]
+}

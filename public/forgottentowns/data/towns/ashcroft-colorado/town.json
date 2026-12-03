@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ashcroft-colorado",
+ "name": "Ashcroft",
+ "state": "Colorado",
+ "region": "Castle Creek Valley",
+ "kind": "town",
+ "summary": "1880 silver boomtown briefly bigger than Aspen; the railroad chose Aspen, and Jack Leehy lived there alone until 1939.",
+ "landmarks": [
+  "13 saloons",
+  "courthouse",
+  "four hotels"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 329.5,
+  "y": 299.9,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

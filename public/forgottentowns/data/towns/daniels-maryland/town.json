@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "daniels-maryland",
+ "name": "Daniels",
+ "state": "Maryland",
+ "region": "Howard County",
+ "kind": "town",
+ "summary": "Patapsco mill company town cleared by its owner in the late 1960s; a hurricane flood then scattered what remained.",
+ "landmarks": [
+  "stone church arches",
+  "Patapsco River mill",
+  "rusting abandoned cars"
+ ],
+ "themes": [
+  "company town",
+  "hurricane/storm",
+  "mill town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 817.2,
+  "y": 253.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

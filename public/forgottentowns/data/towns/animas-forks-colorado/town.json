@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "animas-forks-colorado",
+ "name": "Animas Forks",
+ "state": "Colorado",
+ "region": "San Juan Mountains",
+ "kind": "town",
+ "summary": "Mining town at 11,200 ft with snow tunnels between buildings; buried by 30 ft of snow in a 23-day blizzard in 1884.",
+ "landmarks": [
+  "covered snow tunnels",
+  "Duncan House (1879)",
+  "saloon",
+  "general store"
+ ],
+ "themes": [
+  "mining town",
+  "isolated town",
+  "snow"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  },
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 338.9,
+  "y": 293.7,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

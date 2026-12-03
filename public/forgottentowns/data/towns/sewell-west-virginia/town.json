@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "sewell-west-virginia",
+ "name": "Sewell",
+ "state": "West Virginia",
+ "region": "Fayette County",
+ "kind": "town",
+ "summary": "Coke-oven town on the New River made obsolete as steelmaking modernized; the last resident left in 1973; the ovens stand inside Babcock State Park.",
+ "landmarks": [
+  "coke ovens",
+  "Babcock State Park",
+  "company row houses",
+  "company store"
+ ],
+ "themes": [
+  "coal town",
+  "company town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 750.4,
+  "y": 300.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

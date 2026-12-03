@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ellinwood-kansas",
+ "name": "Ellinwood",
+ "state": "Kansas",
+ "region": "Barton County",
+ "kind": "town",
+ "summary": "Living town of 2,000 above 1887 German-built tunnels sealed in the 1940s, with barber shop and saloon intact.",
+ "landmarks": [
+  "Ellinwood Underground tunnels",
+  "Young's Barber Shop",
+  "original saloon"
+ ],
+ "themes": [
+  "underground-tunnels",
+  "Santa-Fe-Trail"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 450.2,
+  "y": 301.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

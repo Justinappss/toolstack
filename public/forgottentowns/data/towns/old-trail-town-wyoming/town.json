@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "old-trail-town-wyoming",
+ "name": "Old Trail Town",
+ "state": "Wyoming",
+ "region": "Park County (Cody)",
+ "kind": "town",
+ "summary": "Not a real ghost town: archaeologist Bob Edgar spent 40 years reassembling 26 rescued frontier buildings in Cody.",
+ "landmarks": [
+  "Butch Cassidy and Sundance Kid cabin",
+  "Liver-Eating Johnston cabin",
+  "Meeteetse saloon with bullets",
+  "Curly's grave"
+ ],
+ "themes": [
+  "moved town",
+  "museum"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 291.1,
+  "y": 171.8,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

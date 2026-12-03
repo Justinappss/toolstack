@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ukivok-alaska",
+ "name": "Ukivok",
+ "state": "Alaska",
+ "region": "King Island",
+ "kind": "town",
+ "summary": "Iñupiaq cliffside village on stilts, emptied after the BIA closed its school in 1959; houses remain as left.",
+ "landmarks": [
+  "stilt houses",
+  "cliff walkways",
+  "school"
+ ],
+ "themes": [
+  "isolated town",
+  "government school closure",
+  "Native community"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 124.5,
+  "y": 541.3,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

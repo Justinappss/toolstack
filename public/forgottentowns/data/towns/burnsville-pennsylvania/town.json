@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "burnsville-pennsylvania",
+ "name": "Burnsville",
+ "state": "Pennsylvania",
+ "region": "Columbia County",
+ "kind": "town",
+ "summary": "Columbia County community called collateral damage of the nearby underground disaster; the rest of its segment is lost to a sponsor read.",
+ "landmarks": [],
+ "themes": [
+  "disaster"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 817.7,
+  "y": 212.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

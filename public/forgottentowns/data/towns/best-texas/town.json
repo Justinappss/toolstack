@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "best-texas",
+ "name": "Best",
+ "state": "Texas",
+ "region": "Reagan County",
+ "kind": "town",
+ "summary": "1920s Permian Basin oil town of thousands; lost the county seat vote to Styles and was empty by the 1930s.",
+ "landmarks": [
+  "hotels",
+  "weekly newspaper"
+ ],
+ "themes": [
+  "oil boom",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 393.8,
+  "y": 457.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

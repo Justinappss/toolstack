@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "dunbarton-south-carolina",
+ "books": [
+  {
+   "id": "dunbarton-south-carolina-01",
+   "title": "The Story of Dunbarton",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "dunbarton-south-carolina-02",
+   "title": "Walking Main Street in Dunbarton",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "dunbarton-south-carolina-03",
+   "title": "Voices of Dunbarton",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "church"
+   }
+  }
+ ]
+}

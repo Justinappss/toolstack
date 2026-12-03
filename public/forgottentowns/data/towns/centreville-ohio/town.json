@@ -1,0 +1,34 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "centreville-ohio",
+ "name": "Centreville",
+ "state": "Ohio",
+ "region": "Montgomery County",
+ "kind": "town",
+ "summary": "Quiet township community that faded without drama as railroads and roads chose slightly different routes.",
+ "landmarks": [],
+ "themes": [
+  "bypassed by railroad",
+  "faded-community"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UlOzUTNATo0",
+   "title": "12 Forgotten Ohio Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-05",
+   "url": "https://www.youtube.com/watch?v=UlOzUTNATo0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 693.2,
+  "y": 262.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "oh"
+ },
+ "mapState": "oh"
+}

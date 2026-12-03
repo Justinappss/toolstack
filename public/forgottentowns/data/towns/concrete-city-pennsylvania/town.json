@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "concrete-city-pennsylvania",
+ "name": "Concrete City",
+ "state": "Pennsylvania",
+ "region": "Nanticoke",
+ "kind": "town",
+ "summary": "1911 railroad coal-division town of reinforced concrete, abandoned in 1924 over sewers; 100 sticks of dynamite barely cracked it.",
+ "landmarks": [
+  "20 poured-concrete residential buildings",
+  "swimming pool/fire reservoir",
+  "baseball diamond",
+  "graffiti",
+  "poured-concrete houses",
+  "gas streetlights"
+ ],
+ "themes": [
+  "company town",
+  "coal town",
+  "concrete",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "GcBa4EtSTuc",
+   "title": "They Used 100 Sticks of Dynamite & COULDN'T Destroy It! 🤯 #Shorts",
+   "kind": "short",
+   "published": "2026-09-29",
+   "url": "https://www.youtube.com/watch?v=GcBa4EtSTuc",
+   "scope": "single"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 796.3,
+  "y": 233.0,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

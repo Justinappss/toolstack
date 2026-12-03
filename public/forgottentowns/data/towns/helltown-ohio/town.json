@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "helltown-ohio",
+ "name": "Helltown",
+ "state": "Ohio",
+ "region": "Summit County",
+ "kind": "town",
+ "summary": "Boston Township emptied by eminent domain for the Cuyahoga Valley park in 1974; its abandoned houses spawned the Helltown legends.",
+ "landmarks": [
+  "Cuyahoga Valley National Park",
+  "boarded-up houses",
+  "church with upside-down crosses (legend)"
+ ],
+ "themes": [
+  "military/government seizure",
+  "legends"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UlOzUTNATo0",
+   "title": "12 Forgotten Ohio Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-05",
+   "url": "https://www.youtube.com/watch?v=UlOzUTNATo0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 734.4,
+  "y": 225.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "oh"
+ },
+ "mapState": "oh"
+}

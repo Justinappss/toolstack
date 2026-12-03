@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "volcano-west-virginia",
+ "name": "Volcano",
+ "state": "West Virginia",
+ "region": "Wood County",
+ "kind": "town",
+ "summary": "One of America's earliest commercial oil towns; a fire in January 1879 destroyed the business district and the oil companies never rebuilt.",
+ "landmarks": [
+  "museum and gift shop",
+  "Kennedy's restaurant",
+  "Nikolai Hotel",
+  "pumping station",
+  "post office"
+ ],
+ "themes": [
+  "oil boom",
+  "boomtown",
+  "fire",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 741.1,
+  "y": 267.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "jardine-montana",
+ "name": "Jardine",
+ "state": "Montana",
+ "region": "Park County",
+ "kind": "town",
+ "summary": "Gold mine near Yellowstone that made arsenic for WWII chemical weapons; a later operator piped mine drainage into a park creek.",
+ "landmarks": [
+  "Bear Gulch",
+  "arsenic processing plant",
+  "cabins on travertine terraces",
+  "Bear Creek"
+ ],
+ "themes": [
+  "mining town",
+  "arsenic",
+  "pollution"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 287.7,
+  "y": 121.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "mt"
+ },
+ "mapState": "mt"
+}

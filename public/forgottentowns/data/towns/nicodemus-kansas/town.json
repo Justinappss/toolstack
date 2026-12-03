@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "nicodemus-kansas",
+ "name": "Nicodemus",
+ "state": "Kansas",
+ "region": "Graham County",
+ "kind": "town",
+ "summary": "The only surviving western town founded by Black settlers after the Civil War; three railroads bypassed it; about 16 residents.",
+ "landmarks": [
+  "five original buildings (national historic site)",
+  "dugouts",
+  "hotel"
+ ],
+ "themes": [
+  "racial/Black history",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 431.7,
+  "y": 281.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bagdad-california",
+ "name": "Bagdad",
+ "state": "California",
+ "region": "Mojave",
+ "kind": "town",
+ "summary": "Mojave railroad town that went 767 days without rain (1912–14); razed in 1991 after the interstate bypassed it.",
+ "landmarks": [],
+ "themes": [
+  "highway/Route 66",
+  "railroad town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "MJgmhg8_bL0",
+   "title": "16 Forbidden Route 66 Motels They Don't Want You to Find",
+   "kind": "long",
+   "published": "2026-10-16",
+   "url": "https://www.youtube.com/watch?v=MJgmhg8_bL0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 95.7,
+  "y": 243.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

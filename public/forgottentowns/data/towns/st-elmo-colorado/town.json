@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "st-elmo-colorado",
+ "name": "St. Elmo",
+ "state": "Colorado",
+ "region": "Chaffee County",
+ "kind": "town",
+ "summary": "Gold and silver hub abandoned after rail service ended in 1922; merchandise and 1920s calendars sat on counters for decades.",
+ "landmarks": [
+  "general store",
+  "hotel",
+  "church",
+  "jail",
+  "43 original buildings",
+  "storefronts with original merchandise"
+ ],
+ "themes": [
+  "mining town",
+  "railroad town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  },
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 324.1,
+  "y": 287.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

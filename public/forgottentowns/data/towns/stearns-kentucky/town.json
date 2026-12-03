@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "stearns-kentucky",
+ "name": "Stearns",
+ "state": "Kentucky",
+ "region": "McCreary County",
+ "kind": "town",
+ "summary": "Headquarters of the Stearns Coal and Lumber Company; nearly empty, but a scenic railway still runs from its depot.",
+ "landmarks": [
+  "depot",
+  "Big South Fork Scenic Railway",
+  "sealed mine entrances"
+ ],
+ "themes": [
+  "company town",
+  "coal town",
+  "lumber"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 708.1,
+  "y": 322.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

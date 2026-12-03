@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "twin-arrows-arizona",
+ "name": "Twin Arrows",
+ "state": "Arizona",
+ "region": "northern Arizona",
+ "kind": "town",
+ "summary": "A 1950s trading post with giant telephone-pole arrows, bypassed by I-40 and abandoned in 1995; one arrow fell in 2022.",
+ "landmarks": [
+  "25-foot arrows",
+  "trading post",
+  "diner",
+  "service station",
+  "gift shop",
+  "two 28-foot giant arrows"
+ ],
+ "themes": [
+  "highway/Route 66",
+  "abandoned attraction",
+  "bypassed-by-interstate"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "MJgmhg8_bL0",
+   "title": "16 Forbidden Route 66 Motels They Don't Want You to Find",
+   "kind": "long",
+   "published": "2026-10-16",
+   "url": "https://www.youtube.com/watch?v=MJgmhg8_bL0",
+   "scope": "compilation"
+  },
+  {
+   "id": "PBck0YHdPkA",
+   "title": "This Abandoned Zoo Has A Deadly Secret #abandonedplaces #scary #history",
+   "kind": "short",
+   "published": "2026-10-17",
+   "url": "https://www.youtube.com/watch?v=PBck0YHdPkA",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 220.7,
+  "y": 386.8,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

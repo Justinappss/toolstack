@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "gilman-colorado",
+ "books": [
+  {
+   "id": "gilman-colorado-01",
+   "title": "The Story of Gilman",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "gilman-colorado-02",
+   "title": "Walking Main Street in Gilman",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "gilman-colorado-03",
+   "title": "Voices of Gilman",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  }
+ ]
+}

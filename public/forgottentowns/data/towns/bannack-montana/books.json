@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "bannack-montana",
+ "books": [
+  {
+   "id": "bannack-montana-01",
+   "title": "The Story of Bannack",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "bannack-montana-02",
+   "title": "Walking Main Street in Bannack",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "bannack-montana-03",
+   "title": "Voices of Bannack",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "mine"
+   }
+  }
+ ]
+}

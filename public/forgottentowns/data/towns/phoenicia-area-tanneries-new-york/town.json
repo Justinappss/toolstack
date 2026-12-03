@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "phoenicia-area-tanneries-new-york",
+ "name": "Phoenicia Area Tanneries",
+ "state": "New York",
+ "region": "Ulster & Greene Counties",
+ "kind": "town",
+ "summary": "Tannery towns that consumed about 4 million hemlocks in 50 years, then moved on to the next valley.",
+ "landmarks": [
+  "tannery foundations",
+  "hemlock forests"
+ ],
+ "themes": [
+  "company town",
+  "tannery",
+  "deforestation"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "QTuVcb7gwmc",
+   "title": "13 Upstate New York Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-06-22",
+   "url": "https://www.youtube.com/watch?v=QTuVcb7gwmc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 848.8,
+  "y": 174.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

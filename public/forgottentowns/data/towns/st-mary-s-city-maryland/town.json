@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "st-mary-s-city-maryland",
+ "name": "St. Mary's City",
+ "state": "Maryland",
+ "region": "St. Mary's County",
+ "kind": "town",
+ "summary": "Maryland's first capital and home of the 1649 Toleration Act; capital moved in 1695; the 1634 fort was found in 2018.",
+ "landmarks": [
+  "statehouse",
+  "governor's residence",
+  "1634 fort site"
+ ],
+ "themes": [
+  "colonial capital",
+  "archaeology"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 826.9,
+  "y": 272.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "chugwater-wyoming",
+ "name": "Chugwater",
+ "state": "Wyoming",
+ "region": "45 miles north of Cheyenne",
+ "kind": "town",
+ "summary": "Headquarters of the Scottish-financed Swan cattle empire; home to Wyoming's oldest operating soda fountain, open since 1914.",
+ "landmarks": [
+  "oldest operating soda fountain",
+  "Swan Land and Cattle Company headquarters"
+ ],
+ "themes": [
+  "cattle empire",
+  "ranching"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 316.9,
+  "y": 169.8,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

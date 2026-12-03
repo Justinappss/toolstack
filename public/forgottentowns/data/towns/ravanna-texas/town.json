@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ravanna-texas",
+ "name": "Ravanna",
+ "state": "Texas",
+ "region": "Fannin County",
+ "kind": "town",
+ "summary": "Lost the county seat vote to Bonham, then the railroad bypassed it; unraveled by the early 1900s.",
+ "landmarks": [
+  "post office",
+  "school",
+  "churches",
+  "general store"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "county seat loss"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 495.3,
+  "y": 411.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

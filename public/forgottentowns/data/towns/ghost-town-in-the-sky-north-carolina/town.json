@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ghost-town-in-the-sky-north-carolina",
+ "name": "Ghost Town in the Sky",
+ "state": "North Carolina",
+ "region": "Haywood County",
+ "kind": "town",
+ "summary": "Mountaintop Old West theme park reached by chairlift; closed 1998, hit by a 2010 mudslide, reopenings failed, bought by Disney.",
+ "landmarks": [
+  "chairlift",
+  "Old West street",
+  "saloons",
+  "jail",
+  "schoolhouse"
+ ],
+ "themes": [
+  "abandoned attraction",
+  "theme park"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "pkbYcEGXakc",
+   "title": "9 Smoky Mountain Ghost Towns I Bet You Don’t Know Exist!!",
+   "kind": "long",
+   "published": "2026-04-03",
+   "url": "https://www.youtube.com/watch?v=pkbYcEGXakc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 739.7,
+  "y": 344.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "coalwood-west-virginia",
+ "name": "Coalwood",
+ "state": "West Virginia",
+ "region": "McDowell County",
+ "kind": "town",
+ "summary": "Homer Hickham's coal town where boys launched homemade rockets from 'Cape Coalwood' after seeing Sputnik in 1957.",
+ "landmarks": [
+  "mine tipple",
+  "Cape Coalwood",
+  "company houses",
+  "schoolhouse",
+  "church"
+ ],
+ "themes": [
+  "film",
+  "coal town",
+  "company town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 744.9,
+  "y": 308.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

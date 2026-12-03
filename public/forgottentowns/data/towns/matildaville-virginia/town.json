@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "matildaville-virginia",
+ "name": "Matildaville",
+ "state": "Virginia",
+ "region": "Fairfax County (Great Falls Park)",
+ "kind": "town",
+ "summary": "Chartered in 1790 by Light-Horse Harry Lee at the Potomac Canal; it died when the canal collapsed in 1828.",
+ "landmarks": [
+  "Potomac Canal",
+  "stone foundations",
+  "stone barracks"
+ ],
+ "themes": [
+  "ghost town",
+  "canal"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 798.4,
+  "y": 306.2,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "vanport-oregon",
+ "name": "Vanport",
+ "state": "Oregon",
+ "region": "Multnomah County",
+ "kind": "town",
+ "summary": "Oregon's second-largest city, WWII shipyard housing kept outside Portland; a 1948 dike break flooded it in under two hours.",
+ "landmarks": [
+  "dike",
+  "Delta Park",
+  "Portland International Raceway",
+  "Heron Lakes Golf Course",
+  "dikes",
+  "Oregon Centennial Exposition site"
+ ],
+ "themes": [
+  "disaster",
+  "racial/Black history",
+  "flood",
+  "wartime housing"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  },
+  {
+   "id": "XnDY8YgK7fU",
+   "title": "Oregon's Second Largest City Vanished in 2 Hours #shorts",
+   "kind": "short",
+   "published": "2026-08-26",
+   "url": "https://www.youtube.com/watch?v=XnDY8YgK7fU",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 95.0,
+  "y": 89.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

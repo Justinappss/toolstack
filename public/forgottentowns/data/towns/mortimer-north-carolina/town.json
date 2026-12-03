@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "mortimer-north-carolina",
+ "name": "Mortimer",
+ "state": "North Carolina",
+ "region": "Caldwell County",
+ "kind": "town",
+ "summary": "A 1,000-person lumber town flooded in 1916, 1940 and 1943; families rebuilt twice before leaving for good.",
+ "landmarks": [
+  "Wilson Creek",
+  "schools",
+  "churches",
+  "Pisgah National Forest"
+ ],
+ "themes": [
+  "ghost town",
+  "disaster",
+  "hurricane/storm",
+  "lumber"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "166Yv6KOOL8",
+   "title": "The North Carolina Town That Was Flooded 3 Times Until It Vanished 🌊😳 #shorts",
+   "kind": "short",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=166Yv6KOOL8",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 773.9,
+  "y": 334.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

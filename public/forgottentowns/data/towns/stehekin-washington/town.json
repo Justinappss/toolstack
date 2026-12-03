@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "stehekin-washington",
+ "name": "Stehekin",
+ "state": "Washington",
+ "region": "northern tip of Lake Chelan, North Cascades",
+ "kind": "town",
+ "summary": "No roads in: reached only by a 4-hour ferry or a float plane; about 75 residents and no cell service.",
+ "landmarks": [
+  "Lake Chelan ferry",
+  "one-room schoolhouse",
+  "post office",
+  "bakery",
+  "North Cascades National Park"
+ ],
+ "themes": [
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 132.9,
+  "y": 45.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wa"
+ },
+ "mapState": "wa"
+}

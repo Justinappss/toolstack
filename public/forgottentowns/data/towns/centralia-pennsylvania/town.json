@@ -1,0 +1,76 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "centralia-pennsylvania",
+ "name": "Centralia",
+ "state": "Pennsylvania",
+ "region": "Columbia County",
+ "kind": "town",
+ "summary": "A 1962 trash fire lit an anthracite seam that still burns; the government spent $42 million to condemn the town and demolish 500+ homes.",
+ "landmarks": [
+  "town landfill",
+  "abandoned coal tunnels",
+  "sinkholes",
+  "smoking cracked streets",
+  "underground mine fire",
+  "cracked highways"
+ ],
+ "themes": [
+  "coal town",
+  "fire",
+  "disaster",
+  "mine fire",
+  "underground fire"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "9PMG2_W29Po",
+   "title": "12 Appalachia Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-04-18",
+   "url": "https://www.youtube.com/watch?v=9PMG2_W29Po",
+   "scope": "compilation"
+  },
+  {
+   "id": "hb2HFGIkXu4",
+   "title": "Centralia, PA: America's Underground Fire Ghost Town 🔥 #Shorts",
+   "kind": "short",
+   "published": "2026-09-28",
+   "url": "https://www.youtube.com/watch?v=hb2HFGIkXu4",
+   "scope": "single"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 825.6,
+  "y": 207.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

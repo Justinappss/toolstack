@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "hindostan-falls-indiana",
+ "books": [
+  {
+   "id": "hindostan-falls-indiana-01",
+   "title": "The Story of Hindostan Falls",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "hindostan-falls-indiana-02",
+   "title": "Walking Main Street in Hindostan Falls",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "hindostan-falls-indiana-03",
+   "title": "Voices of Hindostan Falls",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

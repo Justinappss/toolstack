@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "buckner-building-alaska",
+ "name": "Buckner Building",
+ "state": "Alaska",
+ "region": "Whittier",
+ "kind": "town",
+ "summary": "Cold War 'city under one roof' for 1,000 soldiers; decommissioned in 1960, now Alaska's largest abandoned building.",
+ "landmarks": [
+  "Buckner Building",
+  "bowling alley",
+  "movie theater",
+  "tunnels"
+ ],
+ "themes": [
+  "Cold War military",
+  "abandoned building"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 160.6,
+  "y": 549.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

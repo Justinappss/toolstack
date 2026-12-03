@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "marlborough-missouri",
+ "name": "Marlborough",
+ "state": "Missouri",
+ "region": "St. Louis",
+ "kind": "town",
+ "summary": "Route 66 motel with a private garage per unit, linked to the 1953 Greenlease kidnapping and its $600,000 ransom.",
+ "landmarks": [
+  "Coral Court motel",
+  "Watson Road",
+  "private unit garages"
+ ],
+ "themes": [
+  "highway/Route 66",
+  "crime/lawless"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gJ6_ek9WexA",
+   "title": "The Secret Ransom Motel of Route 66 🚗",
+   "kind": "short",
+   "published": "2026-10-16",
+   "url": "https://www.youtube.com/watch?v=gJ6_ek9WexA",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 586.0,
+  "y": 284.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "lafarge-valley-wisconsin",
+ "books": [
+  {
+   "id": "lafarge-valley-wisconsin-01",
+   "title": "The Story of LaFarge Valley",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "lafarge-valley-wisconsin-02",
+   "title": "Walking Main Street in LaFarge Valley",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "lafarge-valley-wisconsin-03",
+   "title": "Voices of LaFarge Valley",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

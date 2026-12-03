@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "eldora-florida",
+ "name": "Eldora",
+ "state": "Florida",
+ "region": "Volusia County",
+ "kind": "town",
+ "summary": "Citrus village killed by the February 1895 freeze, untouched inside Canaveral National Seashore; general store now a weekend museum.",
+ "landmarks": [
+  "general store (weekend museum)",
+  "old cemetery",
+  "boat dock",
+  "citrus groves"
+ ],
+ "themes": [
+  "ghost town",
+  "disaster",
+  "preserved/living ghost town",
+  "citrus-freeze"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 781.6,
+  "y": 489.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

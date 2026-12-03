@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "batsto-village-new-jersey",
+ "name": "Batsto Village",
+ "state": "New Jersey",
+ "region": "Burlington County",
+ "kind": "town",
+ "summary": "Pine Barrens bog-iron company town that supplied the Continental Army; its last resident left in 1989.",
+ "landmarks": [
+  "bog iron furnace",
+  "glass works",
+  "company store",
+  "post office with no zip code",
+  "firebacks at Mount Vernon"
+ ],
+ "themes": [
+  "company town",
+  "preserved/living ghost town",
+  "bog iron"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "wXksASHOAM4",
+   "title": "13 New Jersey Towns That Were Slowly Abandoned",
+   "kind": "long",
+   "published": "2026-02-25",
+   "url": "https://www.youtube.com/watch?v=wXksASHOAM4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 847.1,
+  "y": 230.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "nj"
+ },
+ "mapState": "nj"
+}

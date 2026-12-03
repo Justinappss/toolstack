@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "pendarvis-wisconsin",
+ "books": [
+  {
+   "id": "pendarvis-wisconsin-01",
+   "title": "The Story of Pendarvis",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "pendarvis-wisconsin-02",
+   "title": "Walking Main Street in Pendarvis",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "pendarvis-wisconsin-03",
+   "title": "Voices of Pendarvis",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  }
+ ]
+}

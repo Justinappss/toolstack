@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "chloride-arizona",
+ "books": [
+  {
+   "id": "chloride-arizona-01",
+   "title": "The Story of Chloride",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "chloride-arizona-02",
+   "title": "Walking Main Street in Chloride",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "chloride-arizona-03",
+   "title": "Voices of Chloride",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "church"
+   }
+  }
+ ]
+}

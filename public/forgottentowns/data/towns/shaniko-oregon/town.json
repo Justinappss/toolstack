@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "shaniko-oregon",
+ "name": "Shaniko",
+ "state": "Oregon",
+ "region": "Wasco County",
+ "kind": "town",
+ "summary": "Known as the 'wool capital of the world', emptied when a faster rail line opened in 1911; named ghost town of the year in 1959.",
+ "landmarks": [
+  "1912 schoolhouse",
+  "city hall jail cells",
+  "hotel",
+  "wool warehouse",
+  "City Hall jail cells"
+ ],
+ "themes": [
+  "railroad town",
+  "bypassed by railroad",
+  "fire",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 99.9,
+  "y": 100.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

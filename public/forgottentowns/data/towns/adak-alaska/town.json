@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "adak-alaska",
+ "name": "Adak",
+ "state": "Alaska",
+ "region": "Aleutian Islands",
+ "kind": "town",
+ "summary": "Former WWII and Cold War base of nearly 6,000; the military left in 1994, leaving 70-100 residents.",
+ "landmarks": [
+  "military runway",
+  "abandoned buildings",
+  "empty streets"
+ ],
+ "themes": [
+  "isolated town",
+  "former military base"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 162.3,
+  "y": 521.0,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

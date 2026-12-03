@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "elkinsville-indiana",
+ "name": "Elkinsville",
+ "state": "Indiana",
+ "region": "Brown County",
+ "kind": "town",
+ "summary": "Farm town bought out family by family for Hoosier National Forest; only its cemetery remains among the trees.",
+ "landmarks": [
+  "Elkinsville Cemetery"
+ ],
+ "themes": [
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 662.1,
+  "y": 278.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

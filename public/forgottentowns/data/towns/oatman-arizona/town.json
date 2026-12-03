@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "oatman-arizona",
+ "name": "Oatman",
+ "state": "Arizona",
+ "region": "Mohave County",
+ "kind": "town",
+ "summary": "Route 66 gold town where descendants of freed mine burros wander the streets daily; named after Olive Oatman.",
+ "landmarks": [
+  "wild burros",
+  "Clark Gable honeymoon hotel room",
+  "Black Mountains"
+ ],
+ "themes": [
+  "mining town",
+  "highway/Route 66",
+  "preserved/living ghost town",
+  "wild donkeys"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  },
+  {
+   "id": "Z6j3BqP0Ufk",
+   "title": "12 Ghost Towns in Arizona They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-17",
+   "url": "https://www.youtube.com/watch?v=Z6j3BqP0Ufk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 173.0,
+  "y": 332.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

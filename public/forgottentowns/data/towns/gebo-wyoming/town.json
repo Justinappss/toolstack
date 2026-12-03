@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "gebo-wyoming",
+ "name": "Gebo",
+ "state": "Wyoming",
+ "region": "Hot Springs County",
+ "kind": "town",
+ "summary": "Coal town founded by con man Samuel Gebo; bulldozed in 1971, leaving a cemetery full of children's graves.",
+ "landmarks": [
+  "Gebo cemetery",
+  "company store",
+  "crumbling outbuildings"
+ ],
+ "themes": [
+  "coal town",
+  "company town",
+  "fraud"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 300.6,
+  "y": 173.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

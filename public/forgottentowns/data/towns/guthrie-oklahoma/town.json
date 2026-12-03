@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "guthrie-oklahoma",
+ "name": "Guthrie",
+ "state": "Oklahoma",
+ "region": "Logan County",
+ "kind": "town",
+ "summary": "Grew to 10,000 people in six hours in the 1889 land run; lost the state capital overnight in 1910.",
+ "landmarks": [
+  "Victorian brick and sandstone buildings",
+  "underground horse and carriage garages",
+  "historic district"
+ ],
+ "themes": [
+  "boomtown",
+  "preserved/living ghost town",
+  "lost capital"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 471.7,
+  "y": 359.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

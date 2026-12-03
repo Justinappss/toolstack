@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "new-philadelphia-illinois",
+ "books": [
+  {
+   "id": "new-philadelphia-illinois-01",
+   "title": "The Story of New Philadelphia",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "new-philadelphia-illinois-02",
+   "title": "Walking Main Street in New Philadelphia",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "new-philadelphia-illinois-03",
+   "title": "Voices of New Philadelphia",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "church"
+   }
+  }
+ ]
+}

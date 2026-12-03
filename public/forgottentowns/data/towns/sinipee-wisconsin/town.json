@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "sinipee-wisconsin",
+ "name": "Sinipee",
+ "state": "Wisconsin",
+ "region": "Grant County",
+ "kind": "town",
+ "summary": "Mississippi lead port founded in 1837 and emptied by malaria after the 1839 flood; a 1934 dam covered it, earning the name 'Atlantis of the Mississippi'.",
+ "landmarks": [
+  "stone hotel with spring under floor"
+ ],
+ "themes": [
+  "epidemic/disease",
+  "flooded/reservoir",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "kG-k_9O1OTE",
+   "title": "13 Wisconsin REAL Ghost Towns You’ve Never Heard Of!!",
+   "kind": "long",
+   "published": "2026-03-19",
+   "url": "https://www.youtube.com/watch?v=kG-k_9O1OTE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 582.7,
+  "y": 196.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "wi"
+ },
+ "mapState": "wi"
+}

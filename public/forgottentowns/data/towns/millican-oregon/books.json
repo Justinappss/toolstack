@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "millican-oregon",
+ "books": [
+  {
+   "id": "millican-oregon-01",
+   "title": "The Story of Millican",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "millican-oregon-02",
+   "title": "Walking Main Street in Millican",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "millican-oregon-03",
+   "title": "Voices of Millican",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  }
+ ]
+}

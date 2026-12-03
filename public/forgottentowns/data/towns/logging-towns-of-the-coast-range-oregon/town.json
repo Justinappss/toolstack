@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "logging-towns-of-the-coast-range-oregon",
+ "name": "Logging Towns of the Coast Range",
+ "state": "Oregon",
+ "region": "Tillamook County",
+ "kind": "town",
+ "summary": "Disposable logging towns such as Bridal Veil and Idiotville, built to strip a valley's timber and then be left behind.",
+ "landmarks": [
+  "Bridal Veil post office",
+  "Bridal Veil cemetery",
+  "Larch Mountain flume"
+ ],
+ "themes": [
+  "company town",
+  "logging"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 86.2,
+  "y": 78.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

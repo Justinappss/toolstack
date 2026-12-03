@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "mentone-texas",
+ "name": "Mentone",
+ "state": "Texas",
+ "region": "Loving County",
+ "kind": "town",
+ "summary": "Seat of Loving County, the least populated US county; possibly as few as 19 residents.",
+ "landmarks": [
+  "courthouse",
+  "post office",
+  "gas station"
+ ],
+ "themes": [
+  "isolated town",
+  "county seat"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 356.2,
+  "y": 444.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

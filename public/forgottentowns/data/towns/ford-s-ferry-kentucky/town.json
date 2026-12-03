@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ford-s-ferry-kentucky",
+ "name": "Ford's Ferry",
+ "state": "Kentucky",
+ "region": "Crittenden County",
+ "kind": "town",
+ "summary": "Respected militia captain James Ford secretly ran an outlaw gang from his Ohio River ferry until he was shot in 1833.",
+ "landmarks": [
+  "Ohio River ferry site"
+ ],
+ "themes": [
+  "crime/lawless"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 644.1,
+  "y": 315.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

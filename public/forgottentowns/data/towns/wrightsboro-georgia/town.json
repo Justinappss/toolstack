@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "wrightsboro-georgia",
+ "name": "Wrightsboro",
+ "state": "Georgia",
+ "region": "McDuffie County",
+ "kind": "town",
+ "summary": "Southernmost Quaker settlement in the US; the Quakers left by choice when the Revolution made pacifism nearly impossible.",
+ "landmarks": [
+  "meeting house"
+ ],
+ "themes": [
+  "utopian/religious colony",
+  "Quaker"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "a7pU0FYaO9I",
+   "title": "13 Ghost Towns in Georgia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-05-22",
+   "url": "https://www.youtube.com/watch?v=a7pU0FYaO9I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 743.0,
+  "y": 395.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "ga"
+ },
+ "mapState": "ga"
+}

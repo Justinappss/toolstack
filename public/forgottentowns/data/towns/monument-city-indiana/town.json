@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "monument-city-indiana",
+ "name": "Monument City",
+ "state": "Indiana",
+ "region": "Huntington County",
+ "kind": "town",
+ "summary": "Town named for a Civil War memorial, drowned for Salamonie Lake; its foundations resurface in dry summers.",
+ "landmarks": [
+  "Civil War memorial",
+  "Salamonie Lake",
+  "foundations"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 670.6,
+  "y": 240.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

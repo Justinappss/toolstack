@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "millican-oregon",
+ "name": "Millican",
+ "state": "Oregon",
+ "region": "Deschutes County",
+ "kind": "town",
+ "summary": "Bypassed after 1930 highway reroute; one man ran the last store 40+ years until killed by an employee in 1988.",
+ "landmarks": [
+  "gas station",
+  "general store",
+  "gas pump",
+  "gas station and general store"
+ ],
+ "themes": [
+  "isolated town",
+  "crime/lawless",
+  "highway bypass",
+  "highway/Route 66",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 103.2,
+  "y": 129.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

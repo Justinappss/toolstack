@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "thurman-west-virginia",
+ "name": "Thurman",
+ "state": "West Virginia",
+ "region": null,
+ "kind": "town",
+ "summary": "Rail hub out-earning Cincinnati and Richmond in 1910 freight; a hotel poker game across the river ran 14 years.",
+ "landmarks": [
+  "Dun Glenn Hotel",
+  "Chesapeake and Ohio railway",
+  "two banks",
+  "movie theater"
+ ],
+ "themes": [
+  "railroad town",
+  "boomtown",
+  "coal town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 760.9,
+  "y": 272.5,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

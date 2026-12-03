@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "virginia-city-montana",
+ "name": "Virginia City",
+ "state": "Montana",
+ "region": "Madison County",
+ "kind": "town",
+ "summary": "Richest Rocky Mountain gold strike; founders tried naming it for the Confederate president's wife; 100+ buildings preserved.",
+ "landmarks": [
+  "Alder Gulch",
+  "150+ gold rush era buildings",
+  "small railroad",
+  "100+ preserved buildings"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "crime/lawless",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  },
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 261.8,
+  "y": 109.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "mt"
+ },
+ "mapState": "mt"
+}

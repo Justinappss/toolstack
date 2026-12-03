@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "treadwell-alaska",
+ "name": "Treadwell",
+ "state": "Alaska",
+ "region": "Douglas Island",
+ "kind": "town",
+ "summary": "Rich gold mining town whose mines collapsed when Gastineau Channel seawater flooded in; a stone reads 'life was good.'",
+ "landmarks": [
+  "natatorium swimming pool",
+  "Treadwell Club",
+  "Treadwell Historic Trail",
+  "mine pit",
+  "'life was good' stone"
+ ],
+ "themes": [
+  "mining town",
+  "disaster",
+  "fire"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 128.2,
+  "y": 583.2,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

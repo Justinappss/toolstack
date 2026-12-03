@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "allaire-village-new-jersey",
+ "name": "Allaire Village",
+ "state": "New Jersey",
+ "region": "Monmouth County",
+ "kind": "town",
+ "summary": "1822 ironworks village of 400, ended by the Panic of 1837 and Pennsylvania coal; now has living-history blacksmiths and October ghost tours.",
+ "landmarks": [
+  "Howell Iron Works",
+  "blacksmith shop",
+  "carpenter shop",
+  "church",
+  "general store"
+ ],
+ "themes": [
+  "company town",
+  "preserved/living ghost town",
+  "ironworks"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "wXksASHOAM4",
+   "title": "13 New Jersey Towns That Were Slowly Abandoned",
+   "kind": "long",
+   "published": "2026-02-25",
+   "url": "https://www.youtube.com/watch?v=wXksASHOAM4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 856.8,
+  "y": 221.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "nj"
+ },
+ "mapState": "nj"
+}

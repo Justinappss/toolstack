@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "relay-maryland",
+ "books": [
+  {
+   "id": "relay-maryland-01",
+   "title": "The Story of Relay",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "relay-maryland-02",
+   "title": "Walking Main Street in Relay",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "relay-maryland-03",
+   "title": "Voices of Relay",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

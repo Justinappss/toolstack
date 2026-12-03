@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "mooresville-alabama",
+ "name": "Mooresville",
+ "state": "Alabama",
+ "region": "Limestone County",
+ "kind": "town",
+ "summary": "Alabama's oldest incorporated town (1818); stopped growing around 1850 when the railroad bypassed it, with antebellum streets still lived in.",
+ "landmarks": [
+  "Methodist church",
+  "1840 brick post office",
+  "original brick streets"
+ ],
+ "themes": [
+  "preserved/living ghost town",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 658.7,
+  "y": 376.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

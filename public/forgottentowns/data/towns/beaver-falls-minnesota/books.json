@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "beaver-falls-minnesota",
+ "books": [
+  {
+   "id": "beaver-falls-minnesota-01",
+   "title": "The Story of Beaver Falls",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "beaver-falls-minnesota-02",
+   "title": "Walking Main Street in Beaver Falls",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "beaver-falls-minnesota-03",
+   "title": "Voices of Beaver Falls",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "church"
+   }
+  }
+ ]
+}

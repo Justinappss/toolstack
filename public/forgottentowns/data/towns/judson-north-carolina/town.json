@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "judson-north-carolina",
+ "name": "Judson",
+ "state": "North Carolina",
+ "region": "Swain County",
+ "kind": "town",
+ "summary": "TVA seized it in the early 1940s and flooded it under Fontana Lake; the promised cemetery road ends at a tunnel.",
+ "landmarks": [
+  "Fontana Lake",
+  "Road to Nowhere tunnel",
+  "building foundations",
+  "North Shore Road (road to nowhere)",
+  "mountain tunnel",
+  "family cemeteries"
+ ],
+ "themes": [
+  "drowned town",
+  "flooded/reservoir",
+  "military/government seizure",
+  "railroad town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "166Yv6KOOL8",
+   "title": "The North Carolina Town That Was Flooded 3 Times Until It Vanished 🌊😳 #shorts",
+   "kind": "short",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=166Yv6KOOL8",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 761.7,
+  "y": 330.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

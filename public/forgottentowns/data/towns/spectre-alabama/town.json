@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "spectre-alabama",
+ "name": "Spectre",
+ "state": "Alabama",
+ "region": "Elmore County",
+ "kind": "town",
+ "summary": "Fictional town built in 2003 for Tim Burton's Big Fish on Jackson Lake Island; seven structures and a herd of goats remain.",
+ "landmarks": [
+  "white church",
+  "shoes on the wire",
+  "Jackson Lake Island",
+  "goats"
+ ],
+ "themes": [
+  "abandoned attraction",
+  "film set"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 678.6,
+  "y": 423.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "suggsville-alabama",
+ "name": "Suggsville",
+ "state": "Alabama",
+ "region": "Clarke County",
+ "kind": "town",
+ "summary": "Clarke County seat for 35 years, lost to the depot town of Grove Hill in 1866 after the railroad went south.",
+ "landmarks": [
+  "cemetery"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "county seat moved"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 649.5,
+  "y": 446.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "rhyolite-nevada",
+ "name": "Rhyolite",
+ "state": "Nevada",
+ "region": "Nye County",
+ "kind": "town",
+ "summary": "8,000-person gold city that collapsed after the 1907 panic; Tom Kelly's 50,000-bottle house outlasted everything.",
+ "landmarks": [
+  "bottle house",
+  "three-story bank building",
+  "opera house"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 148.3,
+  "y": 274.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "nv"
+ },
+ "mapState": "nv"
+}

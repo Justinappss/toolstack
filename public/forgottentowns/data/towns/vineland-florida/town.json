@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "vineland-florida",
+ "name": "Vineland",
+ "state": "Florida",
+ "region": "Orange County",
+ "kind": "town",
+ "summary": "Named in the channel's videos; the available text gives no further detail.",
+ "landmarks": [],
+ "themes": [
+  "ghost town"
+ ],
+ "confidence": "listed-only",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 787.7,
+  "y": 510.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "new-amsterdam-indiana",
+ "name": "New Amsterdam",
+ "state": "Indiana",
+ "region": "Harrison County",
+ "kind": "town",
+ "summary": "Indiana's oldest town (1815), drained by the steamboat era and the 1937 flood; its abandoned general store has sat unsold for years.",
+ "landmarks": [
+  "church",
+  "cemetery",
+  "Shaffer General Store"
+ ],
+ "themes": [
+  "disaster",
+  "bypassed by railroad",
+  "river town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 666.9,
+  "y": 294.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

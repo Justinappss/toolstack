@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "new-ebenezer-georgia",
+ "name": "New Ebenezer",
+ "state": "Georgia",
+ "region": "Effingham County",
+ "kind": "town",
+ "summary": "1736 Salzburger Protestant refugee town, briefly Georgia's capital; its 1769 Lutheran church still holds services.",
+ "landmarks": [
+  "Jerusalem Evangelical Lutheran Church",
+  "bullet-holed weather vane",
+  "gristmill",
+  "sawmill"
+ ],
+ "themes": [
+  "utopian/religious colony",
+  "colonial"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "a7pU0FYaO9I",
+   "title": "13 Ghost Towns in Georgia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-05-22",
+   "url": "https://www.youtube.com/watch?v=a7pU0FYaO9I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 767.4,
+  "y": 417.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ga"
+ },
+ "mapState": "ga"
+}

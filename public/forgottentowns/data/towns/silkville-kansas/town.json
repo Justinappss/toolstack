@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "silkville-kansas",
+ "name": "Silkville",
+ "state": "Kansas",
+ "region": "Franklin County (near Williamsburg)",
+ "kind": "town",
+ "summary": "French socialist's 1869 cooperative silk farm with a 60-room chateau; prize-winning silk undercut by cheaper Asian imports.",
+ "landmarks": [
+  "60-room chateau",
+  "silk cocoonery",
+  "stone outbuildings",
+  "mulberry groves"
+ ],
+ "themes": [
+  "utopian/religious colony",
+  "silk-farming"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 462.3,
+  "y": 316.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

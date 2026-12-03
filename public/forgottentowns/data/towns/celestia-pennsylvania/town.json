@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "celestia-pennsylvania",
+ "name": "Celestia",
+ "state": "Pennsylvania",
+ "region": "Sullivan County, near Laporte (Mount Lewis)",
+ "kind": "town",
+ "summary": "Peter Armstrong's 1853 colony on Mount Lewis, built to prepare for the imminent second coming of Christ.",
+ "landmarks": [
+  "communal hall",
+  "sawmill",
+  "general store"
+ ],
+ "themes": [
+  "utopian/religious colony"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 814.2,
+  "y": 203.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

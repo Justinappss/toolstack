@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "pithole-city-pennsylvania",
+ "name": "Pithole City",
+ "state": "Pennsylvania",
+ "region": "Venango County",
+ "kind": "town",
+ "summary": "1865 oil rush grew it to 15,000 people in 90 days; by 1867 fewer than 200 remained.",
+ "landmarks": [
+  "Pithole Creek",
+  "54 hotels",
+  "theater seating 1,100",
+  "post office",
+  "cellars and stone foundations"
+ ],
+ "themes": [
+  "oil boom",
+  "boomtown",
+  "fire",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 753.9,
+  "y": 213.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "town": "proctor-north-carolina",
+ "books": [
+  {
+   "id": "proctor-hazel-creek-north-carolina-the-promised-road",
+   "title": "The Promised Road",
+   "subtitle": "Proctor, Hazel Creek and the Lost Communities Behind North Carolina's Road to Nowhere",
+   "series": "Forgotten Towns, Book Three",
+   "placeholder": false,
+   "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced history of Proctor and the Hazel Creek communities of North Carolina's Great Smoky Mountains: cleared for Fontana Dam in wartime, with a promised road that stopped at a tunnel. EPUB and illustrated PDF, with public-domain archive pictures.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
+   "cover": {
+    "style": "image",
+    "image": "assets/covers/proctor-hazel-creek-north-carolina.jpg",
+    "palette": "burgundy"
+   }
+  },
+  {
+   "id": "proctor-north-carolina-02",
+   "title": "Walking Main Street in Proctor",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "proctor-north-carolina-03",
+   "title": "Voices of Proctor",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  }
+ ]
+}

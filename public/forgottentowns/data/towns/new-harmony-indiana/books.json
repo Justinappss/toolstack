@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "new-harmony-indiana",
+ "books": [
+  {
+   "id": "new-harmony-indiana-01",
+   "title": "The Story of New Harmony",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "new-harmony-indiana-02",
+   "title": "Walking Main Street in New Harmony",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "new-harmony-indiana-03",
+   "title": "Voices of New Harmony",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "morganton-tennessee",
+ "name": "Morganton",
+ "state": "Tennessee",
+ "region": "Loudon County",
+ "kind": "town",
+ "summary": "Ferry-crossing town used by Sherman; bypassed by the railroad, then covered by Tellico Lake in 1979.",
+ "landmarks": [
+  "Wear's Ferry",
+  "Tellico Dam",
+  "Tellico Lake",
+  "old cemetery"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "flooded/reservoir"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 685.4,
+  "y": 340.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

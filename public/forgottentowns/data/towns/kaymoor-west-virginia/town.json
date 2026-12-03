@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "kaymoor-west-virginia",
+ "name": "Kaymoor",
+ "state": "West Virginia",
+ "region": "Fayette County",
+ "kind": "town",
+ "summary": "Coal town split between the gorge rim and bottom, linked by a near-vertical rail track up the cliff.",
+ "landmarks": [
+  "cliff rail track",
+  "processing ovens",
+  "mine entrances",
+  "worker housing foundations"
+ ],
+ "themes": [
+  "mining town",
+  "coal town",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "9PMG2_W29Po",
+   "title": "12 Appalachia Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-04-18",
+   "url": "https://www.youtube.com/watch?v=9PMG2_W29Po",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 746.1,
+  "y": 291.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

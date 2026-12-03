@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "raritan-landing-new-jersey",
+ "name": "Raritan Landing",
+ "state": "New Jersey",
+ "region": "Middle Sex County",
+ "kind": "town",
+ "summary": "Colonial river port bypassed by railroads and buried under Rutgers University; artifacts surfaced in 1970.",
+ "landmarks": [
+  "Cornelius Low House",
+  "Rutgers University campus",
+  "Rutgers Stadium site",
+  "warehouses",
+  "ferry crossing"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "buried port"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "wXksASHOAM4",
+   "title": "13 New Jersey Towns That Were Slowly Abandoned",
+   "kind": "long",
+   "published": "2026-02-25",
+   "url": "https://www.youtube.com/watch?v=wXksASHOAM4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 847.5,
+  "y": 218.2,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "nj"
+ },
+ "mapState": "nj"
+}

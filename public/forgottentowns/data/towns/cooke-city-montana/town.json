@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "cooke-city-montana",
+ "name": "Cooke City",
+ "state": "Montana",
+ "region": "Park County",
+ "kind": "town",
+ "summary": "Mining town hemmed in by Yellowstone; winter access only through the park; federal government paid $65 million to block a mine.",
+ "landmarks": [
+  "Beartooth Highway",
+  "Chief Joseph Highway",
+  "Soda Butte Creek",
+  "New World Mining District"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "isolated town",
+  "federal landlock"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 259.3,
+  "y": 127.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "mt"
+ },
+ "mapState": "mt"
+}

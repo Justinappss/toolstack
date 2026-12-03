@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "quindaro-kansas",
+ "name": "Quindaro",
+ "state": "Kansas",
+ "region": "Wyandotte County (Kansas City, Kansas)",
+ "kind": "town",
+ "summary": "1857 anti-slavery Missouri River port and Underground Railroad crossing; later home to Western University, now threatened by development.",
+ "landmarks": [
+  "buried 1857 town ruins",
+  "Western University",
+  "Underground Railroad crossing"
+ ],
+ "themes": [
+  "racial/Black history",
+  "fire",
+  "abolitionist"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 453.1,
+  "y": 311.4,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

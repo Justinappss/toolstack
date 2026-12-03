@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "dearfield-colorado",
+ "name": "Dearfield",
+ "state": "Colorado",
+ "region": "Weld County",
+ "kind": "town",
+ "summary": "All-Black farming colony founded in 1910 by Oliver Toussaint Jackson; 700 residents by 1921, ruined by the Dust Bowl.",
+ "landmarks": [
+  "two churches",
+  "school",
+  "bank",
+  "social hall"
+ ],
+ "themes": [
+  "racial/Black history",
+  "Dust Bowl"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 358.2,
+  "y": 250.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

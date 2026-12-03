@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "pitt-minnesota",
+ "name": "Pitt",
+ "state": "Minnesota",
+ "region": "Koochiching County",
+ "kind": "town",
+ "summary": "Near the Canadian border; about 100 people lived around a Canadian Pacific station, and the town vanished when it closed.",
+ "landmarks": [
+  "Canadian Pacific Railway station",
+  "boarded-up general store",
+  "road sign"
+ ],
+ "themes": [
+  "railroad town",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 530.0,
+  "y": 86.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "glenn-springs-south-carolina",
+ "name": "Glenn Springs",
+ "state": "South Carolina",
+ "region": "Spartanburg County",
+ "kind": "town",
+ "summary": "Sulfur-spring resort where senators and governors spent summers; called South Carolina's unofficial capital; hotel burned in 1941.",
+ "landmarks": [
+  "sulfur spring",
+  "grand hotel",
+  "church",
+  "old store",
+  "post office"
+ ],
+ "themes": [
+  "resort town",
+  "fire"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 747.1,
+  "y": 362.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

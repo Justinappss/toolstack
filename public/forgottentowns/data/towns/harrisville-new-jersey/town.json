@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "harrisville-new-jersey",
+ "name": "Harrisville",
+ "state": "New Jersey",
+ "region": "Burlington County",
+ "kind": "town",
+ "summary": "Ironworks turned paper mill; the mill closed in 1891 and a 1914 forest fire destroyed most of what remained.",
+ "landmarks": [
+  "stone ruin of paper mill",
+  "gas lanterns",
+  "white picket fences",
+  "school",
+  "post office"
+ ],
+ "themes": [
+  "fire",
+  "paper mill"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "wXksASHOAM4",
+   "title": "13 New Jersey Towns That Were Slowly Abandoned",
+   "kind": "long",
+   "published": "2026-02-25",
+   "url": "https://www.youtube.com/watch?v=wXksASHOAM4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 850.1,
+  "y": 236.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "nj"
+ },
+ "mapState": "nj"
+}

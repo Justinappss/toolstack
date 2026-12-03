@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ulao-wisconsin",
+ "name": "Ulao",
+ "state": "Wisconsin",
+ "region": "Ozaukee County",
+ "kind": "town",
+ "summary": "Lake Michigan port that sold wood fuel to steamers and was the boyhood home of Garfield's assassin Charles Guiteau; it faded when steamers switched to coal.",
+ "landmarks": [
+  "Guiteau family house",
+  "Ghost Town Tavern",
+  "wooden pier",
+  "sawmill"
+ ],
+ "themes": [
+  "ghost town",
+  "port"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "kG-k_9O1OTE",
+   "title": "13 Wisconsin REAL Ghost Towns You’ve Never Heard Of!!",
+   "kind": "long",
+   "published": "2026-03-19",
+   "url": "https://www.youtube.com/watch?v=kG-k_9O1OTE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 625.3,
+  "y": 188.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "wi"
+ },
+ "mapState": "wi"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "times-beach-missouri",
+ "name": "Times Beach",
+ "state": "Missouri",
+ "region": "St. Louis County",
+ "kind": "town",
+ "summary": "Founded as a newspaper promotion; dioxin-laced oil sprayed on roads led to a 1982 government buyout and evacuation.",
+ "landmarks": [
+  "Meramec River",
+  "Route 66 stop",
+  "state park"
+ ],
+ "themes": [
+  "toxic contamination",
+  "highway/Route 66",
+  "disaster"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 596.6,
+  "y": 311.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

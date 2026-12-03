@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "new-philadelphia-illinois",
+ "name": "New Philadelphia",
+ "state": "Illinois",
+ "region": "Pike County",
+ "kind": "town",
+ "summary": "Founded in 1836 by formerly enslaved Frank McWorter, the first town legally registered this way; an integrated Underground Railroad stop.",
+ "landmarks": [
+  "roadside marker",
+  "McWorter's cemetery"
+ ],
+ "themes": [
+  "racial/Black history",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "f04r5CCC7qY",
+   "title": "12 Illinois Ghost Towns You’re Not Supposed to Know About!!",
+   "kind": "long",
+   "published": "2026-04-28",
+   "url": "https://www.youtube.com/watch?v=f04r5CCC7qY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 583.1,
+  "y": 274.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "il"
+ },
+ "mapState": "il"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "alberene-virginia",
+ "name": "Alberene",
+ "state": "Virginia",
+ "region": "Albemarle County",
+ "kind": "town",
+ "summary": "Alberene Stone Company's 'soapstone capital of the world'; it shut down by the 1960s and its quarries flooded into deep lakes.",
+ "landmarks": [
+  "flooded quarry pits",
+  "soapstone mill",
+  "company railroad"
+ ],
+ "themes": [
+  "company town",
+  "mining town",
+  "soapstone"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 795.2,
+  "y": 285.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

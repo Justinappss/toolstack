@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "boggy-depot-oklahoma",
+ "name": "Boggy Depot",
+ "state": "Oklahoma",
+ "region": "Atoka County",
+ "kind": "town",
+ "summary": "Home of Choctaw Chief Allen Wright, who coined the name Oklahoma; faded after the railroad passed 12 miles east.",
+ "landmarks": [
+  "cemetery",
+  "Texas Road",
+  "Butterfield Overland Mail Route"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "ghost town",
+  "Native American history"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 496.5,
+  "y": 393.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

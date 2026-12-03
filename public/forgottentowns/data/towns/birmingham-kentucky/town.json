@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "birmingham-kentucky",
+ "name": "Birmingham",
+ "state": "Kentucky",
+ "region": "Marshall County",
+ "kind": "town",
+ "summary": "1890s iron-mill river town flooded undemolished by Kentucky Dam in 1942; its streets reappear when the water drops 10 ft.",
+ "landmarks": [
+  "Kentucky Lake",
+  "cemetery island off Birmingham Point",
+  "stave mill",
+  "Kentucky Dam",
+  "five churches",
+  "iron mills"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "industrial"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  },
+  {
+   "id": "xh2Mm92EU10",
+   "title": "The Ghost Town at the Bottom of Kentucky Lake #shorts",
+   "kind": "short",
+   "published": "2026-09-15",
+   "url": "https://www.youtube.com/watch?v=xh2Mm92EU10",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 630.9,
+  "y": 332.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

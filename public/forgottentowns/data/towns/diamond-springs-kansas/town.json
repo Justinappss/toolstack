@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "diamond-springs-kansas",
+ "name": "Diamond Springs",
+ "state": "Kansas",
+ "region": "Morris County",
+ "kind": "town",
+ "summary": "Key Santa Fe Trail spring stop with a trading post and mail station; the spring failed in the late 1860s.",
+ "landmarks": [
+  "historical marker",
+  "dry stream bed",
+  "trading post",
+  "mail station",
+  "stage stop"
+ ],
+ "themes": [
+  "ghost town",
+  "Santa-Fe-Trail"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 486.2,
+  "y": 297.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "grafton-utah",
+ "name": "Grafton",
+ "state": "Utah",
+ "region": "Washington County",
+ "kind": "town",
+ "summary": "Abandoned three times by flood, war and failing farms; famous for Butch Cassidy's 1969 bicycle scene.",
+ "landmarks": [
+  "1886 schoolhouse",
+  "cemetery",
+  "barn",
+  "Virgin River"
+ ],
+ "themes": [
+  "ghost town",
+  "disaster",
+  "film location"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 195.2,
+  "y": 301.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "ut"
+ },
+ "mapState": "ut"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lestershire-new-york",
+ "name": "Lestershire",
+ "state": "New York",
+ "region": "Broome County",
+ "kind": "town",
+ "summary": "George F. Johnson's company town with free carousels and clinics, used to defeat unions; the carousels still spin.",
+ "landmarks": [
+  "six free carousels",
+  "shoe factory",
+  "parks",
+  "free clinics"
+ ],
+ "themes": [
+  "company town",
+  "anti-union"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "QTuVcb7gwmc",
+   "title": "13 Upstate New York Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-06-22",
+   "url": "https://www.youtube.com/watch?v=QTuVcb7gwmc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 822.0,
+  "y": 186.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

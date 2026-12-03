@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ensley-alabama",
+ "name": "Ensley",
+ "state": "Alabama",
+ "region": "Jefferson County",
+ "kind": "town",
+ "summary": "Steel city of 25,000 whose streetcar junction inspired 'Tuxedo Junction'; furnaces closed in 1975 and the ruins are visible from I-20.",
+ "landmarks": [
+  "blast furnaces",
+  "melt shop",
+  "Tuxedo Junction streetcar junction"
+ ],
+ "themes": [
+  "steel"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 654.0,
+  "y": 402.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

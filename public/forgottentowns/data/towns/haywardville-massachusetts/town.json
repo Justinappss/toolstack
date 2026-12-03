@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "haywardville-massachusetts",
+ "name": "Haywardville",
+ "state": "Massachusetts",
+ "region": "Middlesex County (Middlesex Fells)",
+ "kind": "town",
+ "summary": "Mill village where Goodyear and Hayward perfected vulcanized rubber; it died after neighboring towns had its water rerouted.",
+ "landmarks": [
+  "mill foundation",
+  "stone walls",
+  "Middlesex Fells Reservation"
+ ],
+ "themes": [
+  "mill village",
+  "water rights"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "cQrtZnfl0Yw",
+   "title": "12 Massachusetts Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-24",
+   "url": "https://www.youtube.com/watch?v=cQrtZnfl0Yw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 887.2,
+  "y": 170.0,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ma"
+ },
+ "mapState": "ma"
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "nonesuch-michigan",
+ "books": [
+  {
+   "id": "nonesuch-michigan-01",
+   "title": "The Story of Nonesuch",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "nonesuch-michigan-02",
+   "title": "Walking Main Street in Nonesuch",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "nonesuch-michigan-03",
+   "title": "Voices of Nonesuch",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "church"
+   }
+  }
+ ]
+}

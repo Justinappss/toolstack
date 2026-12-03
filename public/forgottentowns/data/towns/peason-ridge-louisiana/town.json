@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "peason-ridge-louisiana",
+ "name": "Peason Ridge",
+ "state": "Louisiana",
+ "region": "Sabine Parish",
+ "kind": "town",
+ "summary": "In 1941 the Army took 25 families' land for training and never gave it back; soldiers still train there.",
+ "landmarks": [
+  "roadside photo display cases",
+  "old grave plots",
+  "church foundations"
+ ],
+ "themes": [
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 542.9,
+  "y": 455.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

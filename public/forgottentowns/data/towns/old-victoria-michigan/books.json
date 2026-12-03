@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "old-victoria-michigan",
+ "books": [
+  {
+   "id": "old-victoria-michigan-01",
+   "title": "The Story of Old Victoria",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "old-victoria-michigan-02",
+   "title": "Walking Main Street in Old Victoria",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "old-victoria-michigan-03",
+   "title": "Voices of Old Victoria",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "mine"
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "peason-ridge-louisiana",
+ "books": [
+  {
+   "id": "peason-ridge-louisiana-01",
+   "title": "The Story of Peason Ridge",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "peason-ridge-louisiana-02",
+   "title": "Walking Main Street in Peason Ridge",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "peason-ridge-louisiana-03",
+   "title": "Voices of Peason Ridge",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

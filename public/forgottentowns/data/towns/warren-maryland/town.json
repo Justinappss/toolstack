@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "warren-maryland",
+ "name": "Warren",
+ "state": "Maryland",
+ "region": "Baltimore County",
+ "kind": "town",
+ "summary": "Mill town of 900 secretly acquired by Baltimore for water; dismantled around 1922, graves moved, valley flooded.",
+ "landmarks": [
+  "mills",
+  "churches",
+  "school",
+  "Loch Raven reservoir"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "mill town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 824.4,
+  "y": 257.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

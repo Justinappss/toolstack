@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "frenchtown-maryland",
+ "books": [
+  {
+   "id": "frenchtown-maryland-01",
+   "title": "The Story of Frenchtown",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "frenchtown-maryland-02",
+   "title": "Walking Main Street in Frenchtown",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "frenchtown-maryland-03",
+   "title": "Voices of Frenchtown",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "mine"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bannack-montana",
+ "name": "Bannack",
+ "state": "Montana",
+ "region": "Beaverhead County",
+ "kind": "town",
+ "summary": "Vigilantes hanged Sheriff Henry Plummer on his own gallows; Montana's first territorial capital, with 60+ buildings still standing.",
+ "landmarks": [
+  "Grasshopper Creek",
+  "gallows",
+  "over 60 buildings",
+  "jail",
+  "hotel",
+  "school"
+ ],
+ "themes": [
+  "mining town",
+  "crime/lawless",
+  "preserved/living ghost town",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  },
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 236.4,
+  "y": 131.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "mt"
+ },
+ "mapState": "mt"
+}

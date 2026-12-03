@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "taunton-minnesota",
+ "name": "Taunton",
+ "state": "Minnesota",
+ "region": "Lyon County",
+ "kind": "town",
+ "summary": "1886 railroad town that faded as freight traffic dried up; barely a hundred people remain.",
+ "landmarks": [
+  "post office",
+  "city hall",
+  "bank",
+  "fire station",
+  "grain elevator"
+ ],
+ "themes": [
+  "railroad town",
+  "slow decline"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 499.7,
+  "y": 170.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

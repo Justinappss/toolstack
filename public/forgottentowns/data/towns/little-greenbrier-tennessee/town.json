@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "little-greenbrier-tennessee",
+ "name": "Little Greenbrier",
+ "state": "Tennessee",
+ "region": "Sevier County",
+ "kind": "town",
+ "summary": "Five unmarried Walker sisters kept living without electricity inside the national park; the last died in 1964.",
+ "landmarks": [
+  "Walker sisters cabin",
+  "springhouse",
+  "smokehouse",
+  "schoolhouse"
+ ],
+ "themes": [
+  "preserved/living ghost town",
+  "national park displacement"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "pkbYcEGXakc",
+   "title": "9 Smoky Mountain Ghost Towns I Bet You Don’t Know Exist!!",
+   "kind": "long",
+   "published": "2026-04-03",
+   "url": "https://www.youtube.com/watch?v=pkbYcEGXakc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 725.7,
+  "y": 330.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

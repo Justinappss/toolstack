@@ -1,0 +1,66 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "portsmouth-village-north-carolina",
+ "name": "Portsmouth Village",
+ "state": "North Carolina",
+ "region": "Carteret County (Portsmouth Island)",
+ "kind": "town",
+ "summary": "Outer Banks cargo-transfer port made obsolete by an 1846 hurricane inlet; last residents left 1971, houses still furnished.",
+ "landmarks": [
+  "church and bell",
+  "school",
+  "life saving station",
+  "general store",
+  "original furnished houses"
+ ],
+ "themes": [
+  "isolated town",
+  "hurricane/storm",
+  "preserved/living ghost town",
+  "shipping"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 789.5,
+  "y": 339.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

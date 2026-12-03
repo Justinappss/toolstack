@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "dorchester-south-carolina",
+ "name": "Dorchester",
+ "state": "South Carolina",
+ "region": "Dorchester County",
+ "kind": "town",
+ "summary": "Puritan settlement founded in 1696 with a rare surviving tabby fort; the British burned it in 1781 and the 1886 earthquake left only the bell tower.",
+ "landmarks": [
+  "tabby fort",
+  "church bell tower",
+  "Colonial Dorchester State Historic Site"
+ ],
+ "themes": [
+  "ghost town",
+  "utopian/religious colony",
+  "disaster"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 781.9,
+  "y": 399.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

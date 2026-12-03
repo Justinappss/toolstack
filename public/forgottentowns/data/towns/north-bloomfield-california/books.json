@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "north-bloomfield-california",
+ "books": [
+  {
+   "id": "north-bloomfield-california-01",
+   "title": "The Story of North Bloomfield",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "north-bloomfield-california-02",
+   "title": "Walking Main Street in North Bloomfield",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "north-bloomfield-california-03",
+   "title": "Voices of North Bloomfield",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

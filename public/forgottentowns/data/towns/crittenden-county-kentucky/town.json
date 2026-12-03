@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "crittenden-county-kentucky",
+ "name": "Crittenden County",
+ "state": "Kentucky",
+ "region": "Crittenden County; Ohio River",
+ "kind": "town",
+ "summary": "Militia captain and church leader James Ford used his ferry to scout cargo boats for his pirate gang until his men shot him in 1833.",
+ "landmarks": [
+  "James Ford's ferry across the Ohio River"
+ ],
+ "themes": [
+  "crime/lawless",
+  "river piracy"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "TNiaCpnUSTk",
+   "title": "The Respected Church Leader Who Was Secretly an Outlaw Boss 🏴‍☠️ #shorts",
+   "kind": "short",
+   "published": "2026-09-15",
+   "url": "https://www.youtube.com/watch?v=TNiaCpnUSTk",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 634.1,
+  "y": 321.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

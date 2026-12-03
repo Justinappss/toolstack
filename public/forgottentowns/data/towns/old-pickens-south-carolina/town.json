@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "old-pickens-south-carolina",
+ "name": "Old Pickens",
+ "state": "South Carolina",
+ "region": "Pickens County",
+ "kind": "town",
+ "summary": "Former county seat whose courthouse was taken apart brick by brick in 1868; Lake Keowee flooded the rest and only the church survives.",
+ "landmarks": [
+  "old Presbyterian church",
+  "cemetery",
+  "Lake Keowee"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "county seat moved"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 734.3,
+  "y": 365.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

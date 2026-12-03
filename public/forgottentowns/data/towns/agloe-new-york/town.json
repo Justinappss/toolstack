@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "agloe-new-york",
+ "name": "Agloe",
+ "state": "New York",
+ "region": "Delaware County",
+ "kind": "town",
+ "summary": "Fake 'trap' town invented by mapmakers in 1937, briefly made real by a store, then delisted by USGS in 2014.",
+ "landmarks": [
+  "Agloe General Store",
+  "gas station",
+  "sign",
+  "dirt road"
+ ],
+ "themes": [
+  "fake map town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "QTuVcb7gwmc",
+   "title": "13 Upstate New York Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-06-22",
+   "url": "https://www.youtube.com/watch?v=QTuVcb7gwmc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 835.3,
+  "y": 182.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

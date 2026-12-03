@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "crescent-michigan",
+ "name": "Crescent",
+ "state": "Michigan",
+ "region": "Leelanau County (North Manitou Island)",
+ "kind": "town",
+ "summary": "Main settlement on ferry-only North Manitou Island, now National Park Service wilderness; emptied after its mills closed in 1917.",
+ "landmarks": [
+  "foundations",
+  "mill",
+  "school",
+  "post office"
+ ],
+ "themes": [
+  "isolated town",
+  "ghost town",
+  "logging"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "YOZkgaRiGN4",
+   "title": "12 Ghost Towns in Michigan They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-01",
+   "url": "https://www.youtube.com/watch?v=YOZkgaRiGN4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 674.6,
+  "y": 189.3,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "mi"
+ },
+ "mapState": "mi"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "conowingo-maryland",
+ "name": "Conowingo",
+ "state": "Maryland",
+ "region": "Cecil County",
+ "kind": "town",
+ "summary": "Colonial Susquehanna crossing drowned by a 1928 dam; residents moved a mile; the dam holds 160 million tons of sediment.",
+ "landmarks": [
+  "Conowingo dam",
+  "bridge crossing",
+  "ford"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "moved town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 832.1,
+  "y": 242.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

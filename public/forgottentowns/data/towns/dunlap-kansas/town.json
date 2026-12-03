@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "dunlap-kansas",
+ "name": "Dunlap",
+ "state": "Kansas",
+ "region": "Morris County",
+ "kind": "town",
+ "summary": "Black settlement founded in 1878 by Benjamin 'Pap' Singleton for 200 Tennessee families; a railroad bypass ended it.",
+ "landmarks": [
+  "historical marker"
+ ],
+ "themes": [
+  "racial/Black history",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 475.7,
+  "y": 295.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

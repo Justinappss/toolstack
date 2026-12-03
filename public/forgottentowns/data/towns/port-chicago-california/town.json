@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "port-chicago-california",
+ "name": "Port Chicago",
+ "state": "California",
+ "region": "Contra Costa County",
+ "kind": "town",
+ "summary": "1944 munitions explosion killed 320, mostly Black sailors; mutiny trial helped lead to Truman's 1948 desegregation order.",
+ "landmarks": [
+  "US Navy munitions loading facility",
+  "SS E.A. Bryan",
+  "SS Quinault Victory",
+  "post office",
+  "main street"
+ ],
+ "themes": [
+  "disaster",
+  "racial/Black history",
+  "WWII munitions explosion"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 57.9,
+  "y": 240.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

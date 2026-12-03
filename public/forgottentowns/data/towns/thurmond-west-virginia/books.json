@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "town": "thurmond-west-virginia",
+ "books": [
+  {
+   "id": "thurmond-west-virginia-where-the-steam-trains-stopped",
+   "title": "Where the Steam Trains Stopped",
+   "subtitle": "Thurmond and the Lost Coal Towns of West Virginia's New River Gorge",
+   "series": "Forgotten Towns, Book Two",
+   "placeholder": false,
+   "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced history of Thurmond, the C&O railroad boomtown of West Virginia's New River Gorge, and the coal towns around it. It out-earned Cincinnati and Richmond in 1910, then faded when the railroads switched to diesel. EPUB and illustrated PDF, with public-domain archive pictures.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
+   "cover": {
+    "style": "image",
+    "image": "assets/covers/thurmond-west-virginia.jpg",
+    "palette": "burgundy"
+   }
+  },
+  {
+   "id": "thurmond-west-virginia-02",
+   "title": "Walking Main Street in Thurmond",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "thurmond-west-virginia-03",
+   "title": "Voices of Thurmond",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

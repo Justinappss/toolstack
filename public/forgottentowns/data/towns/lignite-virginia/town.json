@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lignite-virginia",
+ "name": "Lignite",
+ "state": "Virginia",
+ "region": "Botetourt County (George Washington National Forest)",
+ "kind": "town",
+ "summary": "Allegheny Ore and Iron Company town abandoned in the early 1920s when Great Lakes iron outcompeted it; concrete ruins remain.",
+ "landmarks": [
+  "75 company houses",
+  "multi-story commissary",
+  "ore washer walls",
+  "brick kilns",
+  "bridge piers"
+ ],
+ "themes": [
+  "company town",
+  "mining town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 807.4,
+  "y": 300.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

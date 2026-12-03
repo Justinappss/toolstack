@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "gary-indiana",
+ "name": "Gary",
+ "state": "Indiana",
+ "region": "Lake County",
+ "kind": "town",
+ "summary": "US Steel-built city that reached 175,000 and was Michael Jackson's birthplace; whole blocks emptied as steel declined.",
+ "landmarks": [
+  "City Methodist Church",
+  "auditorium where the Jackson 5 performed",
+  "steel plant"
+ ],
+ "themes": [
+  "company town",
+  "union town",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 638.3,
+  "y": 230.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

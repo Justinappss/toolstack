@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "catamount-massachusetts",
+ "name": "Catamount",
+ "state": "Massachusetts",
+ "region": "Franklin County (Colrain)",
+ "kind": "town",
+ "summary": "Remote mountain village where, in 1812, a teacher first flew the American flag over a schoolhouse, starting a nationwide tradition.",
+ "landmarks": [
+  "stone marker at schoolhouse site",
+  "schoolhouse",
+  "schoolhouse flag"
+ ],
+ "themes": [
+  "isolated town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "cQrtZnfl0Yw",
+   "title": "12 Massachusetts Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-24",
+   "url": "https://www.youtube.com/watch?v=cQrtZnfl0Yw",
+   "scope": "compilation"
+  },
+  {
+   "id": "YPmEkrNrmlI",
+   "title": "The Mountain Town That Flew America's First Schoolhouse Flag 🇺🇸 mountain",
+   "kind": "short",
+   "published": "2026-10-04",
+   "url": "https://www.youtube.com/watch?v=YPmEkrNrmlI",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 887.0,
+  "y": 163.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ma"
+ },
+ "mapState": "ma"
+}

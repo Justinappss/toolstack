@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "amboy-california",
+ "name": "Amboy",
+ "state": "California",
+ "region": "San Bernardino County",
+ "kind": "town",
+ "summary": "Roy Crowell's 1938 Mojave stop; Albert Okura bought the town in 2005, the cafe reopened in 2008 and the neon was relit in 2019.",
+ "landmarks": [
+  "Roy's Motel & Cafe",
+  "neon boomerang sign",
+  "gas station",
+  "cabins",
+  "Roy's Motel",
+  "cafe"
+ ],
+ "themes": [
+  "highway/Route 66",
+  "isolated town",
+  "ghost town",
+  "bypassed-by-interstate"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  },
+  {
+   "id": "MJgmhg8_bL0",
+   "title": "16 Forbidden Route 66 Motels They Don't Want You to Find",
+   "kind": "long",
+   "published": "2026-10-16",
+   "url": "https://www.youtube.com/watch?v=MJgmhg8_bL0",
+   "scope": "compilation"
+  },
+  {
+   "id": "b1slk3rSSFI",
+   "title": "Why You're NOT Allowed to Stay at This Famous Desert Motel Anymore 🛑 #Shorts",
+   "kind": "short",
+   "published": "2026-10-18",
+   "url": "https://www.youtube.com/watch?v=b1slk3rSSFI",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 138.3,
+  "y": 345.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

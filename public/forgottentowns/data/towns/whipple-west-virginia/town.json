@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "whipple-west-virginia",
+ "name": "Whipple",
+ "state": "West Virginia",
+ "region": "Fayette County",
+ "kind": "town",
+ "summary": "An 1890 company store paid miners in scrip, had a doctor upstairs and a basement mortuary for miners killed underground.",
+ "landmarks": [
+  "Whipple Company Store",
+  "company doctor's office",
+  "basement mortuary",
+  "company scrip tokens"
+ ],
+ "themes": [
+  "one-building control",
+  "coal town",
+  "company town",
+  "mining town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "CBAYOGqIf8g",
+   "title": "The Mining Town Store Built With A Basement Mortuary 🏚️",
+   "kind": "short",
+   "published": "2026-09-27",
+   "url": "https://www.youtube.com/watch?v=CBAYOGqIf8g",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 761.1,
+  "y": 295.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

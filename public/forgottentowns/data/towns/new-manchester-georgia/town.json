@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "new-manchester-georgia",
+ "name": "New Manchester",
+ "state": "Georgia",
+ "region": "Douglas County",
+ "kind": "town",
+ "summary": "Union troops burned the mill in 1864 and sent about 300 women workers north charged with treason; brick shell stands.",
+ "landmarks": [
+  "five-story brick mill shell",
+  "waterwheel",
+  "Sweetwater Creek State Park"
+ ],
+ "themes": [
+  "company town",
+  "fire",
+  "Civil War"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "a7pU0FYaO9I",
+   "title": "13 Ghost Towns in Georgia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-05-22",
+   "url": "https://www.youtube.com/watch?v=a7pU0FYaO9I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 701.1,
+  "y": 396.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "ga"
+ },
+ "mapState": "ga"
+}

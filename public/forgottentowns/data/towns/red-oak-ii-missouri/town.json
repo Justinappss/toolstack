@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "red-oak-ii-missouri",
+ "name": "Red Oak II",
+ "state": "Missouri",
+ "region": "Jasper County",
+ "kind": "town",
+ "summary": "Artist Lowell Davis moved his dying hometown's buildings to his Carthage farm and rebuilt them over 20 years.",
+ "landmarks": [
+  "general store",
+  "gas station",
+  "blacksmith shop",
+  "church",
+  "schoolhouse"
+ ],
+ "themes": [
+  "moved town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 526.1,
+  "y": 330.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

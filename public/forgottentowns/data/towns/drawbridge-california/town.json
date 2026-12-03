@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "drawbridge-california",
+ "name": "Drawbridge",
+ "state": "California",
+ "region": "Santa Clara County",
+ "kind": "town",
+ "summary": "Roadless, train-only Bay Area town of Prohibition speakeasies and brothels, now sinking into the salt marsh; illegal to visit.",
+ "landmarks": [
+  "bridge tender's cabin",
+  "hunting cabins",
+  "railroad tracks"
+ ],
+ "themes": [
+  "railroad town",
+  "isolated town",
+  "crime/lawless"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  },
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 56.4,
+  "y": 270.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

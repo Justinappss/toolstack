@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "bellefonte-alabama",
+ "books": [
+  {
+   "id": "bellefonte-alabama-01",
+   "title": "The Story of Bellefonte",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "bellefonte-alabama-02",
+   "title": "Walking Main Street in Bellefonte",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "bellefonte-alabama-03",
+   "title": "Voices of Bellefonte",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "normanville-minnesota",
+ "books": [
+  {
+   "id": "normanville-minnesota-01",
+   "title": "The Story of Normanville",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "normanville-minnesota-02",
+   "title": "Walking Main Street in Normanville",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "normanville-minnesota-03",
+   "title": "Voices of Normanville",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "church"
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "desdemona-texas",
+ "name": "Desdemona",
+ "state": "Texas",
+ "region": "Eastland County",
+ "kind": "town",
+ "summary": "Quiet farm town once called Hogtown; a 1918 oil strike swelled it to about 15,000, and it crashed by 1922.",
+ "landmarks": [
+  "oil derricks",
+  "boarding houses"
+ ],
+ "themes": [
+  "oil boom",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 444.8,
+  "y": 438.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

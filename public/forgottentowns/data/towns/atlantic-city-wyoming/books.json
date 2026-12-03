@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "atlantic-city-wyoming",
+ "books": [
+  {
+   "id": "atlantic-city-wyoming-01",
+   "title": "The Story of Atlantic City",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "atlantic-city-wyoming-02",
+   "title": "Walking Main Street in Atlantic City",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "atlantic-city-wyoming-03",
+   "title": "Voices of Atlantic City",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

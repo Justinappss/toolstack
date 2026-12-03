@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "barboursville-virginia",
+ "name": "Barboursville",
+ "state": "Virginia",
+ "region": "Orange County",
+ "kind": "town",
+ "summary": "Jefferson-designed 1822 mansion of Governor James Barbour; it burned on Christmas Day 1884 and the ruins stand in a vineyard.",
+ "landmarks": [
+  "Barboursville Mansion ruins",
+  "octagonal drawing room",
+  "brick arches",
+  "vineyard"
+ ],
+ "themes": [
+  "fire"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 803.5,
+  "y": 278.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "goodrich-minnesota",
+ "name": "Goodrich",
+ "state": "Minnesota",
+ "region": "Wadena County",
+ "kind": "town",
+ "summary": "Farming town of about 150 that died when its branch rail line was abandoned and the creamery couldn't ship.",
+ "landmarks": [
+  "creamery",
+  "school",
+  "general store",
+  "church",
+  "post office"
+ ],
+ "themes": [
+  "railroad town",
+  "rail line abandoned"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 512.9,
+  "y": 122.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

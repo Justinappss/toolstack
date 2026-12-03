@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "knockemstiff-ohio",
+ "books": [
+  {
+   "id": "knockemstiff-ohio-01",
+   "title": "The Story of Knockemstiff",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "knockemstiff-ohio-02",
+   "title": "Walking Main Street in Knockemstiff",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "knockemstiff-ohio-03",
+   "title": "Voices of Knockemstiff",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  }
+ ]
+}

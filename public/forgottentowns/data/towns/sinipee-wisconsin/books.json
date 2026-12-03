@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "sinipee-wisconsin",
+ "books": [
+  {
+   "id": "sinipee-wisconsin-01",
+   "title": "The Story of Sinipee",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "sinipee-wisconsin-02",
+   "title": "Walking Main Street in Sinipee",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "sinipee-wisconsin-03",
+   "title": "Voices of Sinipee",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "river"
+   }
+  }
+ ]
+}

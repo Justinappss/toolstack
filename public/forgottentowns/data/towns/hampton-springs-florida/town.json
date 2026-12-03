@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "hampton-springs-florida",
+ "name": "Hampton Springs",
+ "state": "Florida",
+ "region": "Taylor County",
+ "kind": "town",
+ "summary": "1909 150-room luxury sulfur-springs resort with its own rail spur; concrete ruins remain in the pines after a fire.",
+ "landmarks": [
+  "Hampton Springs Hotel",
+  "casino",
+  "ballroom",
+  "sulfur springs",
+  "private railroad spur"
+ ],
+ "themes": [
+  "ghost town",
+  "resort town",
+  "fire",
+  "abandoned attraction"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 739.5,
+  "y": 483.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

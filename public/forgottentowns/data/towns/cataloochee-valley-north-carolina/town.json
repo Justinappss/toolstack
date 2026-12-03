@@ -1,0 +1,72 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "cataloochee-valley-north-carolina",
+ "name": "Cataloochee Valley",
+ "state": "North Carolina",
+ "region": "Haywood County",
+ "kind": "town",
+ "summary": "Largest Smokies community by 1910 and refused the loggers; descendants still hold an August reunion at Palmer's Chapel.",
+ "landmarks": [
+  "Palmer's Chapel",
+  "Beech Grove School",
+  "Cove Creek Gap gravel road",
+  "apple orchards"
+ ],
+ "themes": [
+  "military/government seizure",
+  "national park displacement",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "pkbYcEGXakc",
+   "title": "9 Smoky Mountain Ghost Towns I Bet You Don’t Know Exist!!",
+   "kind": "long",
+   "published": "2026-04-03",
+   "url": "https://www.youtube.com/watch?v=pkbYcEGXakc",
+   "scope": "compilation"
+  },
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 727.7,
+  "y": 351.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

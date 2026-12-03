@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bourne-oregon",
+ "name": "Bourne",
+ "state": "Oregon",
+ "region": "Baker County",
+ "kind": "town",
+ "summary": "After its gold ran out, a con man kept it alive by selling fake mine stock to London and New York investors.",
+ "landmarks": [
+  "F. Wallace White mansion",
+  "North Pole mine",
+  "Eureka and Excelsior mine",
+  "printing press",
+  "Eureka and Excelsior",
+  "Cracker Creek"
+ ],
+ "themes": [
+  "mining town",
+  "fraud",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 161.6,
+  "y": 125.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

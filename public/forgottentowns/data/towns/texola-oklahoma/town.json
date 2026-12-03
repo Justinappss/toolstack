@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "texola-oklahoma",
+ "name": "Texola",
+ "state": "Oklahoma",
+ "region": "Beckham County",
+ "kind": "town",
+ "summary": "Surveyed eight times on the 100th meridian, unsure if Oklahoma or Texas; Route 66 town bypassed by I-40 in 1975.",
+ "landmarks": [
+  "1910 one-room territorial jail",
+  "1930s Magnolia gas station",
+  "bar with 'There is no place like Texola' sign"
+ ],
+ "themes": [
+  "highway/Route 66",
+  "ghost town",
+  "border dispute"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 431.6,
+  "y": 372.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

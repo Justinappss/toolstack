@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "enfield-massachusetts",
+ "name": "Enfield",
+ "state": "Massachusetts",
+ "region": "Hampshire County",
+ "kind": "town",
+ "summary": "Largest Quabbin town; held a farewell ball on April 27, 1938 before dissolution; its town hall now lies under the reservoir.",
+ "landmarks": [
+  "Enfield Town Hall",
+  "Main Street",
+  "horse-drawn fire engine"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "cQrtZnfl0Yw",
+   "title": "12 Massachusetts Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-24",
+   "url": "https://www.youtube.com/watch?v=cQrtZnfl0Yw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 865.9,
+  "y": 169.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ma"
+ },
+ "mapState": "ma"
+}

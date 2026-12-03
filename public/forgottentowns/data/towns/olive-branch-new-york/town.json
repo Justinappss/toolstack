@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "olive-branch-new-york",
+ "name": "Olive Branch",
+ "state": "New York",
+ "region": "Catskill Mountains",
+ "kind": "town",
+ "summary": "One of the Catskill communities demolished and flooded for New York City's drinking water; some graves were left underwater.",
+ "landmarks": [
+  "Ashokan Reservoir",
+  "cemeteries"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5cnP5we0-M",
+   "title": "NYC Flooded Their Towns for Drinking Water 💧",
+   "kind": "short",
+   "published": "2026-08-22",
+   "url": "https://www.youtube.com/watch?v=O5cnP5we0-M",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 849.2,
+  "y": 156.7,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

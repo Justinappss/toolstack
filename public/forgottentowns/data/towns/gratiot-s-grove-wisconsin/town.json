@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "gratiot-s-grove-wisconsin",
+ "name": "Gratiot's Grove",
+ "state": "Wisconsin",
+ "region": "Lafayette County",
+ "kind": "town",
+ "summary": "Lead-smelting settlement from 1825; Henry Gratiot's stone house from about 1828 is Wisconsin's second oldest structure and now a B&B.",
+ "landmarks": [
+  "Henry Gratiot stone house (bed and breakfast)",
+  "lead smelting furnaces"
+ ],
+ "themes": [
+  "mining town",
+  "lead"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "kG-k_9O1OTE",
+   "title": "13 Wisconsin REAL Ghost Towns You’ve Never Heard Of!!",
+   "kind": "long",
+   "published": "2026-03-19",
+   "url": "https://www.youtube.com/watch?v=kG-k_9O1OTE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 583.4,
+  "y": 205.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "wi"
+ },
+ "mapState": "wi"
+}

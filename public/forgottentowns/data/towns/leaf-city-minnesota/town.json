@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "leaf-city-minnesota",
+ "name": "Leaf City",
+ "state": "Minnesota",
+ "region": "Norman County",
+ "kind": "town",
+ "summary": "Red River Valley settlement of about 75 that waited for a railroad that never came; the prairie took it back.",
+ "landmarks": [
+  "post office"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 490.4,
+  "y": 106.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

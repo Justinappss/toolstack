@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "buncom-oregon",
+ "name": "Buncom",
+ "state": "Oregon",
+ "region": "Jackson County",
+ "kind": "town",
+ "summary": "1851 gold camp whose founders banned saloons; historical society keeps three buildings standing with a May festival.",
+ "landmarks": [
+  "three surviving buildings",
+  "Sterling Creek"
+ ],
+ "themes": [
+  "mining town",
+  "preserved/living ghost town",
+  "no saloon",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 71.2,
+  "y": 154.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

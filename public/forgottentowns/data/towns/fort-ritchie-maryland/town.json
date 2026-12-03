@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "fort-ritchie-maryland",
+ "name": "Fort Ritchie",
+ "state": "Maryland",
+ "region": "Washington County",
+ "kind": "town",
+ "summary": "Closed intelligence base where families stayed on for nearly two decades until forced out in 2017; the whole town sits behind a fence.",
+ "landmarks": [
+  "base housing",
+  "school",
+  "locked fence"
+ ],
+ "themes": [
+  "military base",
+  "Cold War"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 804.5,
+  "y": 252.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "moscow-indiana",
+ "name": "Moscow",
+ "state": "Indiana",
+ "region": "Rush County",
+ "kind": "town",
+ "summary": "A 2008 EF3 tornado destroyed the town and its 1886 covered bridge in about 30 seconds; the site is now a memorial park.",
+ "landmarks": [
+  "1886 covered bridge",
+  "memorial park",
+  "Flatrock River"
+ ],
+ "themes": [
+  "disaster",
+  "tornado"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 673.9,
+  "y": 267.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

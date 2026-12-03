@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "supai-arizona",
+ "name": "Supai",
+ "state": "Arizona",
+ "region": "floor of the Grand Canyon",
+ "kind": "town",
+ "summary": "Havasupai capital 8 miles below the Grand Canyon rim; the only US place where mail is still delivered by mule.",
+ "landmarks": [
+  "Havasu Falls",
+  "mule mail delivery",
+  "8-mile trail",
+  "helicopter access"
+ ],
+ "themes": [
+  "isolated town",
+  "tribal capital"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 207.1,
+  "y": 377.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

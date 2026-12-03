@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "hanksville-utah",
+ "books": [
+  {
+   "id": "hanksville-utah-01",
+   "title": "The Story of Hanksville",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "hanksville-utah-02",
+   "title": "Walking Main Street in Hanksville",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "hanksville-utah-03",
+   "title": "Voices of Hanksville",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "church"
+   }
+  }
+ ]
+}

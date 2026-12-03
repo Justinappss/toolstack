@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "shokan-new-york",
+ "name": "Shokan",
+ "state": "New York",
+ "region": "Catskill Mountains",
+ "kind": "town",
+ "summary": "Catskill community taken by eminent domain and flooded; part of the more than 2,000 people displaced between 1905 and 1964.",
+ "landmarks": [
+  "Ashokan Reservoir",
+  "cemeteries"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5cnP5we0-M",
+   "title": "NYC Flooded Their Towns for Drinking Water 💧",
+   "kind": "short",
+   "published": "2026-08-22",
+   "url": "https://www.youtube.com/watch?v=O5cnP5we0-M",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 810.3,
+  "y": 155.8,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "catskill-reservoir-communities-new-york",
+ "name": "Catskill Reservoir Communities",
+ "state": "New York",
+ "region": "Ulster & Delaware Counties",
+ "kind": "town",
+ "summary": "New York City flooded eight Catskill valleys from 1905 to 1964; old roads resurface during droughts.",
+ "landmarks": [
+  "Ashokan Reservoir",
+  "Pepacton Reservoir",
+  "Cannonsville Reservoir",
+  "stone foundations",
+  "relocated cemeteries"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "QTuVcb7gwmc",
+   "title": "13 Upstate New York Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-06-22",
+   "url": "https://www.youtube.com/watch?v=QTuVcb7gwmc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 847.4,
+  "y": 191.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "barthell-kentucky",
+ "name": "Barthell",
+ "state": "Kentucky",
+ "region": "McCreary County",
+ "kind": "town",
+ "summary": "Stearns' first coal camp (1902); its restored miners' cabins now rent by the night as Barthell Coal Camp.",
+ "landmarks": [
+  "restored miners' cabins",
+  "mine tipple"
+ ],
+ "themes": [
+  "coal town",
+  "company town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 698.0,
+  "y": 329.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lafarge-valley-wisconsin",
+ "name": "LaFarge Valley",
+ "state": "Wisconsin",
+ "region": "Vernon County",
+ "kind": "town",
+ "summary": "149 farm families removed by eminent domain for a dam abandoned in 1978; the lake never existed but the intake tower remains.",
+ "landmarks": [
+  "110-foot concrete intake tower",
+  "Kickapoo Valley Reserve Visitor Center",
+  "Kickapoo River"
+ ],
+ "themes": [
+  "military/government seizure",
+  "abandoned dam"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "kG-k_9O1OTE",
+   "title": "13 Wisconsin REAL Ghost Towns You’ve Never Heard Of!!",
+   "kind": "long",
+   "published": "2026-03-19",
+   "url": "https://www.youtube.com/watch?v=kG-k_9O1OTE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 587.1,
+  "y": 181.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "wi"
+ },
+ "mapState": "wi"
+}

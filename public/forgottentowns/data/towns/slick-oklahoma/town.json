@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "slick-oklahoma",
+ "name": "Slick",
+ "state": "Oklahoma",
+ "region": "Creek County",
+ "kind": "town",
+ "summary": "A 1920 oil strike made a 5,000-person town within a year; it emptied when the oil ran out in the 1930s.",
+ "landmarks": [
+  "street grid",
+  "standing walls",
+  "rusted water tower"
+ ],
+ "themes": [
+  "oil boom",
+  "boomtown",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 499.0,
+  "y": 341.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

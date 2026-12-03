@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "riverton-tennessee",
+ "name": "Riverton",
+ "state": "Tennessee",
+ "region": "Humphreys County",
+ "kind": "town",
+ "summary": "Tennessee River farm town flooded by TVA's Kentucky Dam in 1944; families got set condemnation prices with no appeal.",
+ "landmarks": [
+  "Kentucky Dam",
+  "Kentucky Lake",
+  "Tennessee River"
+ ],
+ "themes": [
+  "drowned town",
+  "flooded/reservoir",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 642.2,
+  "y": 350.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

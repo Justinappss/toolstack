@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ruby-arizona",
+ "name": "Ruby",
+ "state": "Arizona",
+ "region": "Santa Cruz County",
+ "kind": "town",
+ "summary": "Its general store was robbed twice in 1920–21 with everyone inside killed; one manhunt used Arizona's first police airplane.",
+ "landmarks": [
+  "general store",
+  "1916 schoolhouse",
+  "jail"
+ ],
+ "themes": [
+  "mining town",
+  "crime/lawless"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Z6j3BqP0Ufk",
+   "title": "12 Ghost Towns in Arizona They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-17",
+   "url": "https://www.youtube.com/watch?v=Z6j3BqP0Ufk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 220.8,
+  "y": 435.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lamine-missouri",
+ "name": "Lamine",
+ "state": "Missouri",
+ "region": "Cooper County",
+ "kind": "town",
+ "summary": "Missouri River town rebuilt after six floods, then bought out and abandoned after the 1993 Great Flood.",
+ "landmarks": [
+  "ferry crossing",
+  "mill",
+  "post office"
+ ],
+ "themes": [
+  "disaster",
+  "flood"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 552.0,
+  "y": 286.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

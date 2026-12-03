@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "the-dalles-oregon",
+ "name": "The Dalles",
+ "state": "Oregon",
+ "region": null,
+ "kind": "town",
+ "summary": "Site of the 1984 salmonella poisoning of 751 people, the largest biological attack on American soil, aimed at an election.",
+ "landmarks": [
+  "salad bars at 10 restaurants"
+ ],
+ "themes": [
+  "crime/lawless",
+  "epidemic/disease",
+  "bioterror"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hc9iC6hW-h4",
+   "title": "They Took Over a Town Council. Then Poisoned 751 People to Win an Election.",
+   "kind": "short",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=hc9iC6hW-h4",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 95.2,
+  "y": 118.0,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

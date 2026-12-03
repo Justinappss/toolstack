@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "freeborn-minnesota",
+ "books": [
+  {
+   "id": "freeborn-minnesota-01",
+   "title": "The Story of Freeborn",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "freeborn-minnesota-02",
+   "title": "Walking Main Street in Freeborn",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "freeborn-minnesota-03",
+   "title": "Voices of Freeborn",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "airdrie-kentucky",
+ "name": "Airdrie",
+ "state": "Kentucky",
+ "region": "Muhlenberg County",
+ "kind": "town",
+ "summary": "A Scottish nobleman's iron town from 1855 whose furnace never made iron worth selling; the ruins are mentioned in Prine's 'Paradise'.",
+ "landmarks": [
+  "55-ft iron furnace stack",
+  "stone machinery house"
+ ],
+ "themes": [
+  "ghost town",
+  "iron furnace"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 650.9,
+  "y": 323.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

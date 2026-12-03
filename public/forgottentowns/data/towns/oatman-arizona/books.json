@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "oatman-arizona",
+ "books": [
+  {
+   "id": "oatman-arizona-01",
+   "title": "The Story of Oatman",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "oatman-arizona-02",
+   "title": "Walking Main Street in Oatman",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "oatman-arizona-03",
+   "title": "Voices of Oatman",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  }
+ ]
+}

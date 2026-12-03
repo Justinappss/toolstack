@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "andersonville-south-carolina",
+ "name": "Andersonville",
+ "state": "South Carolina",
+ "region": "Anderson County",
+ "kind": "town",
+ "summary": "River-confluence town wrecked by floods in 1840 and 1852, bypassed by railroads, now 60-90 ft under Lake Hartwell.",
+ "landmarks": [
+  "Lake Hartwell",
+  "Cemetery Island",
+  "40-room hotel"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 737.0,
+  "y": 373.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "central-mine-michigan",
+ "name": "Central Mine",
+ "state": "Michigan",
+ "region": "Keweenaw County",
+ "kind": "town",
+ "summary": "Cornish copper-mining town closed in 1898; descendants maintain its 1868 church and hold a century-old July reunion.",
+ "landmarks": [
+  "1868 Methodist Episcopal Church",
+  "mine captain's stone house",
+  "engine house",
+  "workers' homes",
+  "Methodist Episcopal Church (1868)"
+ ],
+ "themes": [
+  "mining town",
+  "homecoming",
+  "preserved/living ghost town",
+  "copper"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "YOZkgaRiGN4",
+   "title": "12 Ghost Towns in Michigan They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-01",
+   "url": "https://www.youtube.com/watch?v=YOZkgaRiGN4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 619.7,
+  "y": 119.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "mi"
+ },
+ "mapState": "mi"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "portlock-alaska",
+ "name": "Portlock",
+ "state": "Alaska",
+ "region": "Kenai Peninsula",
+ "kind": "town",
+ "summary": "Alutiiq cannery town abandoned by 1950 amid Nantiinaq Bigfoot legends; really doomed by the highway it couldn't reach.",
+ "landmarks": [
+  "salmon cannery",
+  "Port Chatham cove",
+  "post office"
+ ],
+ "themes": [
+  "isolated town",
+  "Bigfoot legend",
+  "bypassed by highway"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 185.6,
+  "y": 546.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

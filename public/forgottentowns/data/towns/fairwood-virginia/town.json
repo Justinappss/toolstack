@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "fairwood-virginia",
+ "name": "Fairwood",
+ "state": "Virginia",
+ "region": "Grayson County",
+ "kind": "town",
+ "summary": "Lumber town near Mount Rogers whose sawmill cut 80,000 feet a day; abandoned once the forest was clear-cut by the mid-1920s.",
+ "landmarks": [
+  "sawmill",
+  "narrow gauge railroad grade",
+  "concrete foundations",
+  "railway bridge piers"
+ ],
+ "themes": [
+  "company town",
+  "logging"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 754.8,
+  "y": 322.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

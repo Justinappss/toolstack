@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "glenville-north-carolina",
+ "name": "Glenville",
+ "state": "North Carolina",
+ "region": "Jackson County",
+ "kind": "town",
+ "summary": "Named in the channel's videos; the available text gives no further detail.",
+ "landmarks": [],
+ "themes": [
+  "ghost town"
+ ],
+ "confidence": "listed-only",
+ "videos": [
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 721.0,
+  "y": 362.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

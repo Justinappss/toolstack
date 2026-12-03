@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "acron-florida",
+ "name": "Acron",
+ "state": "Florida",
+ "region": "Lake County",
+ "kind": "town",
+ "summary": "Ocala National Forest farming town where Walt Disney's mother taught school and his parents married; ceased to exist.",
+ "landmarks": [
+  "two-story log building (school, church, meeting hall)"
+ ],
+ "themes": [
+  "ghost town",
+  "farming-timber"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 772.5,
+  "y": 497.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

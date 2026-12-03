@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "calico-california",
+ "name": "Calico",
+ "state": "California",
+ "region": "San Bernardino County",
+ "kind": "town",
+ "summary": "Silver rush town restored by Knott's Berry Farm founder Walter Knott and donated to San Bernardino County in 1966.",
+ "landmarks": [
+  "Silver King Mine",
+  "narrow gauge railroad",
+  "Wells Fargo office"
+ ],
+ "themes": [
+  "mining town",
+  "preserved/living ghost town",
+  "boomtown",
+  "restored"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  },
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  },
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 118.8,
+  "y": 341.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

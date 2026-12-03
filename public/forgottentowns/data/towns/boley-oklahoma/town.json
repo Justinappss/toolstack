@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "boley-oklahoma",
+ "name": "Boley",
+ "state": "Oklahoma",
+ "region": "Okfuskee County",
+ "kind": "town",
+ "summary": "Largest self-governing all-Black town in America by 1911, with a federally chartered Black-owned bank; bankrupt in 1939.",
+ "landmarks": [
+  "Farmers and Merchants Bank",
+  "Pecan Street",
+  "Memorial Day rodeo"
+ ],
+ "themes": [
+  "racial/Black history",
+  "crime/lawless"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 491.5,
+  "y": 369.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

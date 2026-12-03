@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "kennecott-alaska",
+ "name": "Kennecott",
+ "state": "Alaska",
+ "region": "Copper River Census Area",
+ "kind": "town",
+ "summary": "Glacier-edge copper company town abandoned in 1938 with tools left behind; its 14-story mill still stands.",
+ "landmarks": [
+  "14-story red mill",
+  "Kennicott Glacier",
+  "five mines",
+  "workshop tools"
+ ],
+ "themes": [
+  "company town",
+  "mining town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 207.9,
+  "y": 530.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

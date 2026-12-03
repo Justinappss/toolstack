@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "frenchtown-maryland",
+ "name": "Frenchtown",
+ "state": "Maryland",
+ "region": "Cecil County",
+ "kind": "town",
+ "summary": "Key Philadelphia-Washington crossing, burned by the British in 1813 and then made obsolete by a new canal.",
+ "landmarks": [
+  "docks",
+  "warehouses",
+  "riverside marker"
+ ],
+ "themes": [
+  "war",
+  "transport crossing"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 825.7,
+  "y": 241.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

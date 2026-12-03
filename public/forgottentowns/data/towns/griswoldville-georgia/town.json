@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "griswoldville-georgia",
+ "name": "Griswoldville",
+ "state": "Georgia",
+ "region": "Jones County",
+ "kind": "town",
+ "summary": "Confederate arms factory burned by Sherman's cavalry in November 1864; days later teenage boys and old men marched into Union breastworks.",
+ "landmarks": [
+  "Confederate arms factory"
+ ],
+ "themes": [
+  "fire",
+  "Civil War"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "a7pU0FYaO9I",
+   "title": "13 Ghost Towns in Georgia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-05-22",
+   "url": "https://www.youtube.com/watch?v=a7pU0FYaO9I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 724.8,
+  "y": 408.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "ga"
+ },
+ "mapState": "ga"
+}

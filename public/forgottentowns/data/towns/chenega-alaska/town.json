@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "chenega-alaska",
+ "name": "Chenega",
+ "state": "Alaska",
+ "region": "Prince William Sound",
+ "kind": "town",
+ "summary": "1964 tsunami killed 23 of 68 villagers; survivors rebuilt Chenega Bay in 1984, then hit by the Exxon Valdez oil.",
+ "landmarks": [
+  "schoolhouse"
+ ],
+ "themes": [
+  "disaster",
+  "moved town",
+  "tsunami"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 188.9,
+  "y": 527.4,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

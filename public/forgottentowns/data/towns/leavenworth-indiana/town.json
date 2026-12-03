@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "leavenworth-indiana",
+ "name": "Leavenworth",
+ "state": "Indiana",
+ "region": "Crawford County",
+ "kind": "town",
+ "summary": "Ohio River port abandoned after the 1937 flood and rebuilt on the bluffs; old foundations surface in dry summers.",
+ "landmarks": [
+  "stone foundations",
+  "Main Street pavement",
+  "ferry",
+  "warehouses"
+ ],
+ "themes": [
+  "moved town",
+  "drowned town",
+  "disaster"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 660.4,
+  "y": 298.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

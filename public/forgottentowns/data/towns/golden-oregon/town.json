@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "golden-oregon",
+ "name": "Golden",
+ "state": "Oregon",
+ "region": "Josephine County",
+ "kind": "town",
+ "summary": "Introduced as unlike typical Oregon ghost towns of foundations and cemeteries; the 11-second clip cuts off mid-sentence.",
+ "landmarks": [
+  "Campbellite church",
+  "original pews",
+  "Coyote Creek",
+  "Campbellite church (1892)",
+  "school",
+  "general store"
+ ],
+ "themes": [
+  "mining town",
+  "preserved/living ghost town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  },
+  {
+   "id": "dCZLibIDBIQ",
+   "title": "Forgotten Towns Live Stream",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=dCZLibIDBIQ",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 58.0,
+  "y": 152.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

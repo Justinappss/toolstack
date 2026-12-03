@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "stanton-arizona",
+ "name": "Stanton",
+ "state": "Arizona",
+ "region": "Yavapai County",
+ "kind": "town",
+ "summary": "Rich Hill gold was plentiful; the town's problem was a man who decided all of it was his.",
+ "landmarks": [
+  "Rich Hill"
+ ],
+ "themes": [
+  "mining town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Z6j3BqP0Ufk",
+   "title": "12 Ghost Towns in Arizona They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-17",
+   "url": "https://www.youtube.com/watch?v=Z6j3BqP0Ufk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 189.8,
+  "y": 360.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

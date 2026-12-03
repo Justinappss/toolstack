@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "iditarod-alaska",
+ "name": "Iditarod",
+ "state": "Alaska",
+ "region": "Yukon-Koyukuk Census Area",
+ "kind": "town",
+ "summary": "Gold rush hub that gave the sled race its name; residents moved buildings to Flat, disincorporated in 1931.",
+ "landmarks": [
+  "concrete bank vault",
+  "Mitchell's Hotel ruins",
+  "race checkpoint cabin"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "moved town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 179.4,
+  "y": 505.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "antelope-oregon",
+ "name": "Antelope",
+ "state": "Oregon",
+ "region": "Wasco County",
+ "kind": "town",
+ "summary": "Rajneesh followers out-voted the residents, took over the town council and renamed Antelope the city of Rajneesh in 1984.",
+ "landmarks": [
+  "Rajneesh ranch (now Christian youth camp)",
+  "airstrip",
+  "town council"
+ ],
+ "themes": [
+  "utopian/religious colony",
+  "crime/lawless",
+  "cult"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  },
+  {
+   "id": "hc9iC6hW-h4",
+   "title": "They Took Over a Town Council. Then Poisoned 751 People to Win an Election.",
+   "kind": "short",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=hc9iC6hW-h4",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 111.3,
+  "y": 102.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

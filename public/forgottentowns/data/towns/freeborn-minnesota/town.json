@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "freeborn-minnesota",
+ "name": "Freeborn",
+ "state": "Minnesota",
+ "region": "Freeborn County",
+ "kind": "town",
+ "summary": "Railroad-bypassed farm town; a county museum map marks dead towns like it with red lights.",
+ "landmarks": [
+  "creamery",
+  "store",
+  "school",
+  "church",
+  "Freeborn County Historical Museum map"
+ ],
+ "themes": [
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 539.3,
+  "y": 186.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "proctor-north-carolina",
+ "name": "Proctor",
+ "state": "North Carolina",
+ "region": "Swain County",
+ "kind": "town",
+ "summary": "Cleared for wartime Fontana Dam; the promised return road stopped after 6 miles at the 'Road to Nowhere' tunnel.",
+ "landmarks": [
+  "Ritter lumber mill",
+  "Fontana Dam",
+  "Road to Nowhere tunnel",
+  "Hazel Creek",
+  "Ritter Lumber Mill ruins",
+  "26 cemeteries"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "military/government seizure",
+  "isolated town",
+  "drowned town",
+  "logging"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  },
+  {
+   "id": "pkbYcEGXakc",
+   "title": "9 Smoky Mountain Ghost Towns I Bet You Don’t Know Exist!!",
+   "kind": "long",
+   "published": "2026-04-03",
+   "url": "https://www.youtube.com/watch?v=pkbYcEGXakc",
+   "scope": "compilation"
+  },
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 779.8,
+  "y": 323.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

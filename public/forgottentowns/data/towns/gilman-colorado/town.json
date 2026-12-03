@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "gilman-colorado",
+ "name": "Gilman",
+ "state": "Colorado",
+ "region": "Eagle County",
+ "kind": "town",
+ "summary": "Zinc and lead town on a 600-ft cliff; the EPA ordered everyone out within 24 hours in 1984 over contamination.",
+ "landmarks": [
+  "600-ft cliff above Eagle River",
+  "multi-story cliffside homes",
+  "mines"
+ ],
+ "themes": [
+  "mining town",
+  "toxic contamination"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  },
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 317.9,
+  "y": 266.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

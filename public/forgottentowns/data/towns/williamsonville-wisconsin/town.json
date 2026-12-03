@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "williamsonville-wisconsin",
+ "name": "Williamsonville",
+ "state": "Wisconsin",
+ "region": "Door County",
+ "kind": "town",
+ "summary": "Hit by a 'tornado of fire' from the Peshtigo fire on October 8, 1871; 59 of its 76 residents died and it was never rebuilt.",
+ "landmarks": [
+  "county park",
+  "historical marker",
+  "well",
+  "potato field"
+ ],
+ "themes": [
+  "fire",
+  "disaster"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "kG-k_9O1OTE",
+   "title": "13 Wisconsin REAL Ghost Towns You’ve Never Heard Of!!",
+   "kind": "long",
+   "published": "2026-03-19",
+   "url": "https://www.youtube.com/watch?v=kG-k_9O1OTE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 632.2,
+  "y": 152.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "wi"
+ },
+ "mapState": "wi"
+}

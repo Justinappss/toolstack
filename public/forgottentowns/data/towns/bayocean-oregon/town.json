@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bayocean-oregon",
+ "name": "Bayocean",
+ "state": "Oregon",
+ "region": "Tillamook County",
+ "kind": "town",
+ "summary": "Resort sold as the 'Atlantic City of the West'; a jetty shifted currents and the whole town fell into the Pacific.",
+ "landmarks": [
+  "hotel",
+  "natatorium",
+  "bowling alley",
+  "theater",
+  "garage",
+  "heated saltwater pool (natatorium)"
+ ],
+ "themes": [
+  "resort town",
+  "disaster",
+  "coastal erosion",
+  "erosion"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 75.2,
+  "y": 85.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

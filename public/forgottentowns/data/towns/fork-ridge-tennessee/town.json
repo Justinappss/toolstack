@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "fork-ridge-tennessee",
+ "name": "Fork Ridge",
+ "state": "Tennessee",
+ "region": "Hancock County",
+ "kind": "town",
+ "summary": "Ridge-top farm community left behind when 1930s Highway 33 ran through the valley bottoms instead.",
+ "landmarks": [
+  "Highway 33",
+  "church",
+  "school"
+ ],
+ "themes": [
+  "isolated town",
+  "bypassed by highway"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 736.9,
+  "y": 336.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "davis-mine-village-massachusetts",
+ "books": [
+  {
+   "id": "davis-mine-village-massachusetts-01",
+   "title": "The Story of Davis Mine Village",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "davis-mine-village-massachusetts-02",
+   "title": "Walking Main Street in Davis Mine Village",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "davis-mine-village-massachusetts-03",
+   "title": "Voices of Davis Mine Village",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "river"
+   }
+  }
+ ]
+}

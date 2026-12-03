@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "drowned-hamlets-of-the-adirondacks-new-york",
+ "name": "Drowned Hamlets of the Adirondacks",
+ "state": "New York",
+ "region": "Hamilton & St. Lawrence Counties",
+ "kind": "town",
+ "summary": "Conifer, Brandreth, Sabattis and others were quietly flooded, partly at the urging of wealthy sporting clubs.",
+ "landmarks": [
+  "stone walls",
+  "bridge abutments",
+  "Raquette River",
+  "Oswegatchie River"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "QTuVcb7gwmc",
+   "title": "13 Upstate New York Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-06-22",
+   "url": "https://www.youtube.com/watch?v=QTuVcb7gwmc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 829.0,
+  "y": 141.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

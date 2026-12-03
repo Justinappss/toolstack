@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "garnet-montana",
+ "name": "Garnet",
+ "state": "Montana",
+ "region": "Granite County",
+ "kind": "town",
+ "summary": "BLM-preserved gold camp left as it was after 1912 and 1934 fires; reachable only by snowmobile in winter.",
+ "landmarks": [
+  "J.R. Wells Hotel",
+  "main street",
+  "cabins",
+  "mine buildings"
+ ],
+ "themes": [
+  "mining town",
+  "fire",
+  "isolated town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 233.1,
+  "y": 102.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "mt"
+ },
+ "mapState": "mt"
+}

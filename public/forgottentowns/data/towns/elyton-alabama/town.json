@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "elyton-alabama",
+ "name": "Elyton",
+ "state": "Alabama",
+ "region": "Jefferson County",
+ "kind": "town",
+ "summary": "Jefferson County seat lost to Birmingham in an 1873 vote won with free trains, bands and a barbecue; absorbed into Birmingham in 1910.",
+ "landmarks": [
+  "Tuscaloosa Avenue and Center Street corner"
+ ],
+ "themes": [
+  "county seat moved",
+  "absorbed by city"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 662.9,
+  "y": 403.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

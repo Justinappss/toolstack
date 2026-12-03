@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "hamburg-missouri",
+ "name": "Hamburg",
+ "state": "Missouri",
+ "region": "St. Charles County",
+ "kind": "town",
+ "summary": "Erased in 1940 for the largest US explosives plant, later a uranium site with a sealed nuclear waste mound.",
+ "landmarks": [
+  "Weldon Spring Ordnance Works",
+  "Weldon Spring waste mound"
+ ],
+ "themes": [
+  "military/government seizure",
+  "German immigrant",
+  "radioactive contamination"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 578.3,
+  "y": 291.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

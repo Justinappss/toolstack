@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "aladdin-city-florida",
+ "name": "Aladdin City",
+ "state": "Florida",
+ "region": "Miami-Dade County",
+ "kind": "town",
+ "summary": "D.P. Davis's 1925 Arabian Nights-themed city that collapsed with the 1926 land boom before streets were paved.",
+ "landmarks": [
+  "Moorish-style buildings",
+  "prefabricated homes"
+ ],
+ "themes": [
+  "ghost town",
+  "boomtown",
+  "hurricane/storm",
+  "land boom"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 805.6,
+  "y": 561.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

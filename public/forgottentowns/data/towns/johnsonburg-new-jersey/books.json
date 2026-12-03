@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "johnsonburg-new-jersey",
+ "books": [
+  {
+   "id": "johnsonburg-new-jersey-01",
+   "title": "The Story of Johnsonburg",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "johnsonburg-new-jersey-02",
+   "title": "Walking Main Street in Johnsonburg",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "johnsonburg-new-jersey-03",
+   "title": "Voices of Johnsonburg",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  }
+ ]
+}

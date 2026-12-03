@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "manzanar-california",
+ "name": "Manzanar",
+ "state": "California",
+ "region": "Inyo County",
+ "kind": "town",
+ "summary": "Orchard town drained by LA's aqueduct, abandoned by 1929, then used to confine over 10,000 Japanese Americans in 1942.",
+ "landmarks": [
+  "Los Angeles Aqueduct",
+  "fruit orchards",
+  "barbed wire and guard towers",
+  "tarpaper barracks",
+  "orchards",
+  "barbed wire"
+ ],
+ "themes": [
+  "military/government seizure",
+  "internment",
+  "water diversion",
+  "WWII incarceration"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  },
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 84.3,
+  "y": 305.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

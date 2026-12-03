@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bosler-wyoming",
+ "name": "Bosler",
+ "state": "Wyoming",
+ "region": "Albany County",
+ "kind": "town",
+ "summary": "Ranching and railroad town killed when Interstate 80 was routed 30 miles south of it.",
+ "landmarks": [
+  "Bosler Consolidated School",
+  "mercantile",
+  "post office"
+ ],
+ "themes": [
+  "railroad town",
+  "interstate bypass"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 338.7,
+  "y": 223.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

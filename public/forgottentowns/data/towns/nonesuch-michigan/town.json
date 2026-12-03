@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "nonesuch-michigan",
+ "name": "Nonesuch",
+ "state": "Michigan",
+ "region": "Ontonagon County (Porcupine Mountains)",
+ "kind": "town",
+ "summary": "Michigan's most remote ghost town: an 1867 copper camp in the Porcupine Mountains, abandoned by the mid-1870s.",
+ "landmarks": [
+  "Nonesuch mine ruins",
+  "Porcupine Mountains Wilderness State Park"
+ ],
+ "themes": [
+  "mining town",
+  "isolated town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "YOZkgaRiGN4",
+   "title": "12 Ghost Towns in Michigan They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-01",
+   "url": "https://www.youtube.com/watch?v=YOZkgaRiGN4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 678.1,
+  "y": 177.5,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "mi"
+ },
+ "mapState": "mi"
+}

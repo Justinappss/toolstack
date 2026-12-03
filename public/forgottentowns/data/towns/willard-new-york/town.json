@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "willard-new-york",
+ "name": "Willard",
+ "state": "New York",
+ "region": "Seneca County",
+ "kind": "town",
+ "summary": "Asylum closed in 1995 after 126 years; workers found 427 patients' suitcases in the attic, packed at admission and never claimed.",
+ "landmarks": [
+  "Willard Asylum",
+  "427 suitcases",
+  "granite buildings",
+  "bowling alley",
+  "theater",
+  "Willard Asylum for the Chronic Insane"
+ ],
+ "themes": [
+  "asylum",
+  "institution village",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "QTuVcb7gwmc",
+   "title": "13 Upstate New York Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-06-22",
+   "url": "https://www.youtube.com/watch?v=QTuVcb7gwmc",
+   "scope": "compilation"
+  },
+  {
+   "id": "MnU9mrhl6m0",
+   "title": "427 Suitcases Were Found in an Abandoned Asylum Attic #shorts",
+   "kind": "short",
+   "published": "2026-08-21",
+   "url": "https://www.youtube.com/watch?v=MnU9mrhl6m0",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 799.3,
+  "y": 179.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

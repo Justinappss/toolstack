@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "buckland-virginia",
+ "name": "Buckland",
+ "state": "Virginia",
+ "region": "Prince William County",
+ "kind": "town",
+ "summary": "Virginia's first inland turnpike town (1798), bypassed by railroads and Route 29; wagon ruts remain in the Broad Run riverbed.",
+ "landmarks": [
+  "three-story stone gristmill",
+  "stone houses",
+  "wagon ruts in Broad Run riverbed"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "turnpike"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 810.5,
+  "y": 266.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

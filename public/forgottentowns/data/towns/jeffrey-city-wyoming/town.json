@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "jeffrey-city-wyoming",
+ "name": "Jeffrey City",
+ "state": "Wyoming",
+ "region": "Central Wyoming",
+ "kind": "town",
+ "summary": "Cold War uranium boomtown of 4,000 with a new million-dollar high school, emptied within months when uranium collapsed.",
+ "landmarks": [
+  "high school with Olympic pool",
+  "apartment complexes",
+  "empty suburban street grid",
+  "million-dollar high school",
+  "uranium mines",
+  "paved roads to nowhere"
+ ],
+ "themes": [
+  "boomtown",
+  "mining town",
+  "uranium",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  },
+  {
+   "id": "wljCzh3BRtU",
+   "title": "What Happened to Jeffrey City? #mystery #history #abandoned",
+   "kind": "short",
+   "published": "2026-09-13",
+   "url": "https://www.youtube.com/watch?v=wljCzh3BRtU",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 331.5,
+  "y": 181.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

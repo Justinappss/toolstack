@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "deadwood-south-dakota",
+ "books": [
+  {
+   "id": "deadwood-south-dakota-01",
+   "title": "The Story of Deadwood",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "deadwood-south-dakota-02",
+   "title": "Walking Main Street in Deadwood",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "deadwood-south-dakota-03",
+   "title": "Voices of Deadwood",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "church"
+   }
+  }
+ ]
+}

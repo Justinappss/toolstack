@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "kempton-maryland",
+ "name": "Kempton",
+ "state": "Maryland",
+ "region": "Garrett County",
+ "kind": "town",
+ "summary": "Coal company town paid in scrip; 1950 one-week closure notice, and leftover company coins were dumped down the mine shaft.",
+ "landmarks": [
+  "company store ruins",
+  "mine shaft"
+ ],
+ "themes": [
+  "coal town",
+  "company town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 777.3,
+  "y": 254.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

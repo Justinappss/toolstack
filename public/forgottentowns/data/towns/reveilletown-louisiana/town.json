@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "reveilletown-louisiana",
+ "name": "Reveilletown",
+ "state": "Louisiana",
+ "region": "Iberville Parish",
+ "kind": "town",
+ "summary": "Founded in the 1870s by freed people; Georgia Gulf pollution forced a buyout, and the cemetery now sits inside the plant.",
+ "landmarks": [
+  "church",
+  "cemetery inside Georgia Gulf plant"
+ ],
+ "themes": [
+  "racial/Black history",
+  "industrial buyout"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 586.1,
+  "y": 476.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "palo-pinto-texas",
+ "name": "Palo Pinto",
+ "state": "Texas",
+ "region": "Palo Pinto County",
+ "kind": "town",
+ "summary": "Frontier county seat bypassed by the Texas and Pacific Railroad in 1880; commerce moved to Strawn and Mineral Wells.",
+ "landmarks": [
+  "courthouse (gone)",
+  "jail",
+  "hotels",
+  "saloons"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "county seat loss"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 455.9,
+  "y": 414.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

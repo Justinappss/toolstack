@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "richfield-kansas",
+ "name": "Richfield",
+ "state": "Kansas",
+ "region": "Morton County",
+ "kind": "town",
+ "summary": "Built a stone courthouse before the county seat vote, then lost in Morton County's county seat wars; about 40 residents.",
+ "landmarks": [
+  "two-story stone courthouse"
+ ],
+ "themes": [
+  "crime/lawless",
+  "county-seat-war"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 396.5,
+  "y": 328.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

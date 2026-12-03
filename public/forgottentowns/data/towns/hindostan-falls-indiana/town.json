@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "hindostan-falls-indiana",
+ "name": "Hindostan Falls",
+ "state": "Indiana",
+ "region": "Martin County",
+ "kind": "town",
+ "summary": "Frontier town of about 1,200 that lost 138+ to disease in three months around 1820; the treasurer's buried coins were never found.",
+ "landmarks": [
+  "falls",
+  "mill sites",
+  "mass graves"
+ ],
+ "themes": [
+  "epidemic/disease",
+  "buried treasure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 653.5,
+  "y": 289.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

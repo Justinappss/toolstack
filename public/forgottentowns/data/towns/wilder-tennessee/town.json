@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "wilder-tennessee",
+ "name": "Wilder",
+ "state": "Tennessee",
+ "region": "Fentress County",
+ "kind": "town",
+ "summary": "Early-1930s strike town where union organizer Barney Graham was shot dead at the company store.",
+ "landmarks": [
+  "company store",
+  "hillside tent camps"
+ ],
+ "themes": [
+  "coal town",
+  "union town",
+  "company town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "9PMG2_W29Po",
+   "title": "12 Appalachia Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-04-18",
+   "url": "https://www.youtube.com/watch?v=9PMG2_W29Po",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 674.2,
+  "y": 344.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

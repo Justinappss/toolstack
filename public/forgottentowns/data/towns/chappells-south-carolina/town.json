@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "chappells-south-carolina",
+ "name": "Chappells",
+ "state": "South Carolina",
+ "region": "Newberry County",
+ "kind": "town",
+ "summary": "Saluda River cotton town hit by an 1884 tornado, fires and a 1928 flood, then bypassed by a new highway bridge.",
+ "landmarks": [
+  "Saluda River ferry crossing",
+  "railroad depot",
+  "brick storefronts on old Main Street",
+  "post office"
+ ],
+ "themes": [
+  "disaster",
+  "fire",
+  "highway/Route 66"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 756.2,
+  "y": 375.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

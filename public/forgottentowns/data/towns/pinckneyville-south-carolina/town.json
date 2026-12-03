@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "pinckneyville-south-carolina",
+ "name": "Pinckneyville",
+ "state": "South Carolina",
+ "region": "Union County",
+ "kind": "town",
+ "summary": "Planned 'Charleston of the Upstate' district capital, abolished after nine years; Taylor was buried facing his feuding neighbor McMahan's house.",
+ "landmarks": [
+  "lone chimney",
+  "foundation stones",
+  "DAR marker (1936)",
+  "Taylor's grave",
+  "brick courthouse",
+  "jail"
+ ],
+ "themes": [
+  "ghost town",
+  "isolated town",
+  "abolished district capital",
+  "feud"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  },
+  {
+   "id": "BcKFd9EaVas",
+   "title": "The Town That Burned in a Family Feud #Shorts #History #ForgottenTowns",
+   "kind": "short",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=BcKFd9EaVas",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 754.5,
+  "y": 367.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

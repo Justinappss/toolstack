@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "yellow-dog-village-pennsylvania",
+ "name": "Yellow Dog Village",
+ "state": "Pennsylvania",
+ "region": "Armstrong County, near Worthington",
+ "kind": "town",
+ "summary": "Limestone company village evacuated December 2011 after its water system failed; homes left intact with furniture and toys.",
+ "landmarks": [
+  "craftsman homes with front porches",
+  "private drinking water system",
+  "craftsman multifamily homes",
+  "private water system"
+ ],
+ "themes": [
+  "company town",
+  "mining town",
+  "preserved/living ghost town",
+  "water contamination"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 769.1,
+  "y": 226.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

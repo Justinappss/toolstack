@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "moonville-ohio",
+ "name": "Moonville",
+ "state": "Ohio",
+ "region": "Vinton County (Zaleski State Forest)",
+ "kind": "town",
+ "summary": "Roadless coal town reachable only by railroad tracks; 26 deaths near its tunnel and a lantern ghost led to a 1980 signal.",
+ "landmarks": [
+  "Moonville tunnel",
+  "cemetery",
+  "railroad tracks",
+  "general store",
+  "saloon"
+ ],
+ "themes": [
+  "coal town",
+  "railroad town",
+  "isolated town",
+  "ghost-legend"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UlOzUTNATo0",
+   "title": "12 Forgotten Ohio Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-05",
+   "url": "https://www.youtube.com/watch?v=UlOzUTNATo0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 724.7,
+  "y": 245.9,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "oh"
+ },
+ "mapState": "oh"
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "gravel-switch-kentucky",
+ "name": "Gravel Switch",
+ "state": "Kentucky",
+ "region": "Marion County",
+ "kind": "town",
+ "summary": "Fading community built around reputedly the smallest active post office in the U.S., open since 1851.",
+ "landmarks": [
+  "post office (since 1851)",
+  "grain elevator"
+ ],
+ "themes": [
+  "ghost town",
+  "railroad gone"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 682.4,
+  "y": 312.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

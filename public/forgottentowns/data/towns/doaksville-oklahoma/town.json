@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "doaksville-oklahoma",
+ "name": "Doaksville",
+ "state": "Oklahoma",
+ "region": "Choctaw County",
+ "kind": "town",
+ "summary": "Choctaw Nation capital and largest Indian Territory city, where Stand Watie made the last Confederate general's surrender in 1865.",
+ "landmarks": [
+  "Fort Towson cemetery stone stairs",
+  "walking trail",
+  "hotel, jail and store foundations",
+  "trading post"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "ghost town",
+  "Native American capital"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 505.3,
+  "y": 401.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "jamestown-virginia",
+ "name": "Jamestown",
+ "state": "Virginia",
+ "region": "James City County",
+ "kind": "town",
+ "summary": "First permanent English settlement (1607); it survived the Starving Time but was abandoned when the capital moved in 1699.",
+ "landmarks": [
+  "fort",
+  "brick state houses",
+  "church"
+ ],
+ "themes": [
+  "ghost town",
+  "colonial"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 829.0,
+  "y": 286.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

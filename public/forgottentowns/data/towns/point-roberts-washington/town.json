@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "point-roberts-washington",
+ "name": "Point Roberts",
+ "state": "Washington",
+ "region": "peninsula below the 49th parallel",
+ "kind": "town",
+ "summary": "US peninsula reachable only through Canada; students cross two borders daily, and residents were stranded during COVID.",
+ "landmarks": [
+  "small marina",
+  "beaches on Strait of Georgia",
+  "US-Canada border"
+ ],
+ "themes": [
+  "isolated town",
+  "border enclave"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 133.7,
+  "y": 58.5,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wa"
+ },
+ "mapState": "wa"
+}

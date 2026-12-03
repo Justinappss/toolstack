@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "swansea-arizona",
+ "name": "Swansea",
+ "state": "Arizona",
+ "region": "La Paz County",
+ "kind": "town",
+ "summary": "Named in the channel's videos; the available text gives no further detail.",
+ "landmarks": [],
+ "themes": [
+  "ghost town"
+ ],
+ "confidence": "listed-only",
+ "videos": [
+  {
+   "id": "Z6j3BqP0Ufk",
+   "title": "12 Ghost Towns in Arizona They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-17",
+   "url": "https://www.youtube.com/watch?v=Z6j3BqP0Ufk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 172.2,
+  "y": 377.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

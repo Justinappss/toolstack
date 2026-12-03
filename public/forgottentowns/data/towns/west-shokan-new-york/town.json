@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "west-shokan-new-york",
+ "name": "West Shokan",
+ "state": "New York",
+ "region": "Catskill Mountains",
+ "kind": "town",
+ "summary": "Catskill valley community bought under eminent domain and flooded for New York City's reservoir system.",
+ "landmarks": [
+  "Ashokan Reservoir",
+  "cemeteries"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5cnP5we0-M",
+   "title": "NYC Flooded Their Towns for Drinking Water 💧",
+   "kind": "short",
+   "published": "2026-08-22",
+   "url": "https://www.youtube.com/watch?v=O5cnP5we0-M",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 811.7,
+  "y": 187.9,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

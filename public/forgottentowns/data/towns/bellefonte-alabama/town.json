@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bellefonte-alabama",
+ "name": "Bellefonte",
+ "state": "Alabama",
+ "region": "Jackson County",
+ "kind": "town",
+ "summary": "County seat that refused the railroad in 1849 and lost to Scottsboro; an unfinished nuclear plant stands two miles away.",
+ "landmarks": [
+  "lone brick chimney",
+  "cemetery",
+  "Bellefonte Nuclear Generating Station"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "county seat moved"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 676.3,
+  "y": 375.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

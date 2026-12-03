@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "phoenix-arizona",
+ "name": "Phoenix",
+ "state": "Arizona",
+ "region": "Maricopa County",
+ "kind": "town",
+ "summary": "Grew from a farming settlement that fed Vulture City; Grand Avenue still follows the old grain route.",
+ "landmarks": [
+  "Hohokam canals",
+  "Grand Avenue"
+ ],
+ "themes": [
+  "irrigation",
+  "Hohokam"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Z6j3BqP0Ufk",
+   "title": "12 Ghost Towns in Arizona They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-17",
+   "url": "https://www.youtube.com/watch?v=Z6j3BqP0Ufk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 197.4,
+  "y": 390.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

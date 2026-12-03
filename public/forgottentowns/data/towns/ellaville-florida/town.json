@@ -1,0 +1,57 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ellaville-florida",
+ "name": "Ellaville",
+ "state": "Florida",
+ "region": "Madison County",
+ "kind": "town",
+ "summary": "Governor George Franklin Drew's Suwannee River sawmill town, named after a woman he enslaved; flooded out, post office closed 1942.",
+ "landmarks": [
+  "mill flywheel",
+  "old bridge",
+  "river store shell",
+  "Drew's riverbank mansion"
+ ],
+ "themes": [
+  "ghost town",
+  "fire",
+  "disaster",
+  "sawmill"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 734.0,
+  "y": 465.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

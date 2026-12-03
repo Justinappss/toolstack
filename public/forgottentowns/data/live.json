@@ -1,0 +1,55 @@
+{
+ "schema": 1,
+ "generated": "2026-12-03T02:26:10",
+ "live": {
+  "calumet-michigan": {
+   "dir": "calumet-keweenaw-michigan",
+   "page": "books/calumet-keweenaw-michigan/",
+   "buy": "https://forgottentowns.gumroad.com/l/calumet-keweenaw-michigan",
+   "title": "When Copper Was King: Calumet, the Italian Hall and the Lost Mining Towns of Michigan&#x27;s Keweenaw",
+   "price": "£7.99",
+   "source": "book page"
+  },
+  "elkmont-tennessee": {
+   "dir": "elkmont-great-smoky-mountains",
+   "page": "books/elkmont-great-smoky-mountains/",
+   "buy": "https://forgottentowns.gumroad.com/l/elkmont-great-smoky-mountains",
+   "title": "Where the Fireflies Keep Time: Elkmont, the Lumber Town and the Lost Summer Colonies of the Great Smoky Mountains",
+   "price": "£7.99",
+   "source": "book page"
+  },
+  "hazel-creek-north-carolina": {
+   "dir": "proctor-hazel-creek-north-carolina",
+   "page": "books/proctor-hazel-creek-north-carolina/",
+   "buy": "https://forgottentowns.gumroad.com/l/proctor-hazel-creek-north-carolina",
+   "title": "The Promised Road",
+   "price": "£7.99",
+   "source": "book page"
+  },
+  "proctor-north-carolina": {
+   "dir": "proctor-hazel-creek-north-carolina",
+   "page": "books/proctor-hazel-creek-north-carolina/",
+   "buy": "https://forgottentowns.gumroad.com/l/proctor-hazel-creek-north-carolina",
+   "title": "The Promised Road",
+   "price": "£7.99",
+   "source": "book page"
+  },
+  "thurber-texas": {
+   "dir": "thurber-texas",
+   "page": "books/thurber-texas/",
+   "buy": "https://forgottentowns.gumroad.com/l/thurber-texas",
+   "title": "Under the Smokestack",
+   "price": "£7.99",
+   "source": "book page"
+  },
+  "thurmond-west-virginia": {
+   "dir": "thurmond-west-virginia",
+   "page": "books/thurmond-west-virginia/",
+   "buy": "https://forgottentowns.gumroad.com/l/thurmond-west-virginia",
+   "title": "Where the Steam Trains Stopped",
+   "price": "£7.99",
+   "source": "book page"
+  }
+ },
+ "pending": []
+}

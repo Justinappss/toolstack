@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "cheniere-caminada-louisiana",
+ "name": "Cheniere Caminada",
+ "state": "Louisiana",
+ "region": "Jefferson Parish",
+ "kind": "town",
+ "summary": "Oyster fishing village where the 1893 storm surge killed 779 of 1,471 residents; its church bell is still in use.",
+ "landmarks": [
+  "church bell",
+  "church",
+  "schoolhouse",
+  "cemetery"
+ ],
+ "themes": [
+  "hurricane/storm",
+  "disaster",
+  "fishing village"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 609.7,
+  "y": 492.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

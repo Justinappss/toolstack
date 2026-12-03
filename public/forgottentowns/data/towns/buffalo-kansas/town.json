@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "buffalo-kansas",
+ "name": "Buffalo",
+ "state": "Kansas",
+ "region": "Wilson County",
+ "kind": "town",
+ "summary": "Main street of mostly empty two-story limestone 1870s-80s buildings; among Kansas's largest groups of intact ghost-town architecture.",
+ "landmarks": [
+  "two-story limestone commercial buildings",
+  "main street"
+ ],
+ "themes": [
+  "preserved/living ghost town",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 501.7,
+  "y": 322.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

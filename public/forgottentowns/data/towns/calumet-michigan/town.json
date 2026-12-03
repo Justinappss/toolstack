@@ -1,0 +1,68 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "calumet-michigan",
+ "name": "Calumet",
+ "state": "Michigan",
+ "region": "Houghton County",
+ "kind": "town",
+ "summary": "Christmas Eve 1913 false 'Fire' cry at Italian Hall during a copper strike killed 73, 59 children; candles still lit yearly.",
+ "landmarks": [
+  "Italian Hall archway",
+  "opera house",
+  "Calumet and Hecla mine shafts",
+  "Italian Hall",
+  "Italian Hall entrance archway",
+  "underground mine shafts"
+ ],
+ "themes": [
+  "mining town",
+  "union town",
+  "massacre",
+  "disaster",
+  "company town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "YOZkgaRiGN4",
+   "title": "12 Ghost Towns in Michigan They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-01",
+   "url": "https://www.youtube.com/watch?v=YOZkgaRiGN4",
+   "scope": "compilation"
+  },
+  {
+   "id": "OqijU2UE1-g",
+   "title": "The Christmas Eve Massacre No One Was Ever Charged For #shorts",
+   "kind": "short",
+   "published": "2026-08-30",
+   "url": "https://www.youtube.com/watch?v=OqijU2UE1-g",
+   "scope": "single"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 607.6,
+  "y": 111.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "mi"
+ },
+ "mapState": "mi"
+}

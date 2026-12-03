@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "independence-colorado",
+ "name": "Independence",
+ "state": "Colorado",
+ "region": "Independence Pass",
+ "kind": "town",
+ "summary": "Founded July 4, 1879; trapped by an 1899 blizzard, residents made skis from their house siding to escape to Aspen.",
+ "landmarks": [
+  "three saloons",
+  "two hotels",
+  "The Independence Miner newspaper"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 345.9,
+  "y": 275.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

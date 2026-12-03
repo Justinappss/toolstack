@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "taft-louisiana",
+ "name": "Taft",
+ "state": "Louisiana",
+ "region": "St. Charles Parish",
+ "kind": "town",
+ "summary": "Church moved to Hahnville in 1963; the cemetery left behind is ringed by chemical plants; zero residents by 2000.",
+ "landmarks": [
+  "Our Lady of the Most Holy Rosary church (moved 1963)",
+  "cemetery",
+  "ferry crossing"
+ ],
+ "themes": [
+  "industrial buyout",
+  "chemical corridor"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 601.7,
+  "y": 492.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

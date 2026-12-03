@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "oscarville-georgia",
+ "name": "Oscarville",
+ "state": "Georgia",
+ "region": "Forsyth County",
+ "kind": "town",
+ "summary": "Prosperous Black community driven out by white mobs in 1912, then flooded under Lake Lanier for Buford Dam.",
+ "landmarks": [
+  "Lake Lanier",
+  "Buford Dam",
+  "unrelocated cemeteries"
+ ],
+ "themes": [
+  "racial/Black history",
+  "drowned town",
+  "flooded/reservoir"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "a7pU0FYaO9I",
+   "title": "13 Ghost Towns in Georgia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-05-22",
+   "url": "https://www.youtube.com/watch?v=a7pU0FYaO9I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 711.2,
+  "y": 383.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ga"
+ },
+ "mapState": "ga"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ludlow-colorado",
+ "name": "Ludlow",
+ "state": "Colorado",
+ "region": "Las Animas County",
+ "kind": "town",
+ "summary": "1914 Ludlow Massacre: guards and the National Guard fired on and burned the strikers' tent colony, killing 20.",
+ "landmarks": [
+  "tent colony",
+  "Ludlow railway station",
+  "cellar pit",
+  "memorial"
+ ],
+ "themes": [
+  "coal town",
+  "union town",
+  "massacre"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 357.9,
+  "y": 322.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

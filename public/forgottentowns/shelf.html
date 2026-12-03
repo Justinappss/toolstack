@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head><base href="/forgottentowns/">
+<meta charset="utf-8">
+<title>Town shelf · Forgotten Towns</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#0b1730">
+<link rel="icon" href="shared/img/emblem.svg" type="image/svg+xml">
+<link rel="preload" href="shared/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/map.css">
+<link rel="stylesheet" href="assets/css/shelf.css">
+<link rel="stylesheet" href="assets/css/v3.css">
+</head>
+<body class="page-shelf">
+<a class="skip" href="#books">Skip to the books</a>
+<header class="bar">
+  <a class="brand" href="index.html" aria-label="Forgotten Towns, back to the map room">
+    <img src="shared/img/emblem.svg" alt="" width="44" height="44">
+    <span><b>Forgotten Towns</b><i>E-book shelves from America's vanished places</i></span>
+  </a>
+  <a class="btn btn-ghost" id="bar-back" href="index.html"><span aria-hidden="true">←</span> Back to the map</a>
+</header>
+
+<main id="main">
+  <section class="scene" aria-labelledby="town-h">
+    <div class="wall" aria-hidden="true"></div>
+    <div class="lamp" aria-hidden="true"></div>
+    <div class="scene-grid">
+      <div class="side">
+        <div class="head glass">
+          <a class="btn btn-gold btn-wide" id="back-top" href="index.html"><span aria-hidden="true">←</span> <span id="back-top-t">Back to the map</span></a>
+          <p class="kicker" id="kicker">Forgotten Towns</p>
+          <h1 id="town-h" tabindex="-1">Loading the shelf…</h1>
+          <p class="sum" id="sum"></p>
+          <ul class="chips" id="chips" aria-label="Themes"></ul>
+        </div>
+        <div class="detail glass" id="detail" tabindex="-1" aria-live="polite">
+          <p class="pick" id="pick">Choose a book on the shelf to read about it.</p>
+        </div>
+      </div>
+      <div class="casewrap">
+        <div class="case" id="case">
+          <div class="crown" aria-hidden="true"><span id="crown-t">Forgotten Towns</span></div>
+          <div class="cell cell-top" aria-hidden="true">
+            <div class="props" id="props"></div>
+            <div class="board"><i class="front"></i></div>
+          </div>
+          <div class="cell cell-main">
+            <p class="plaque" id="plaque"></p>
+            <ul class="shelf-row" id="books" role="list" aria-label="E-books on this shelf"></ul>
+            <div class="board"><i class="front"></i></div>
+          </div>
+          <div class="plinth" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="below" aria-labelledby="about-h">
+    <div class="wrap">
+      <h2 id="about-h">About this town</h2>
+      <div class="two">
+        <div>
+          <p id="about-sum" class="big"></p>
+          <h3>Places and scenes</h3><ul class="chips" id="lm"></ul>
+          <h3>Where it appears on the channel</h3><ul class="vids" id="vids"></ul>
+          <p class="hint" id="geo-note"></p>
+        </div>
+        <aside class="note glass">
+          <h3>About these e-books</h3>
+          <p id="note-text"></p>
+          <p class="hint">Forgotten Towns is an e-book shop. Titles are reading e-books made for phones, tablets and e-readers.</p>
+        </aside>
+      </div>
+      <p class="end"><a class="btn btn-gold" id="back-bottom" href="index.html"><span aria-hidden="true">←</span> Back to the map</a></p>
+    </div>
+  </section>
+</main>
+<div id="about-slot"></div>
+<p id="live" class="sr" role="status" aria-live="polite"></p>
+<script src="vendor/gsap.min.js"></script>
+<script type="module" src="assets/js/shelf.js"></script>
+</body>
+</html>

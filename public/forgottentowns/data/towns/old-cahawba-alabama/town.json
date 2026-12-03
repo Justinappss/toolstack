@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "old-cahawba-alabama",
+ "name": "Old Cahawba",
+ "state": "Alabama",
+ "region": "Dallas County",
+ "kind": "town",
+ "summary": "Alabama's first state capital, built on a ceremonial mound and abandoned as capital after floods; Castle Morgan prisoners later died on the Sultana.",
+ "landmarks": [
+  "original street grid",
+  "Castle Morgan",
+  "Native American ceremonial mound",
+  "Greek Revival mansions"
+ ],
+ "themes": [
+  "ghost town",
+  "state capital",
+  "Civil War prison"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 661.6,
+  "y": 431.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

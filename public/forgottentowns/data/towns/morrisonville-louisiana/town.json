@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "morrisonville-louisiana",
+ "name": "Morrisonville",
+ "state": "Louisiana",
+ "region": "Ascension Parish",
+ "kind": "town",
+ "summary": "Freedmen's town bought out by Dow Chemical from 1989 to 1993; only the church cemetery remains, ringed by Dow facilities.",
+ "landmarks": [
+  "Nazarene Baptist Church cemetery",
+  "open-sided wooden shelter",
+  "historical marker"
+ ],
+ "themes": [
+  "racial/Black history",
+  "industrial buyout"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 594.4,
+  "y": 477.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

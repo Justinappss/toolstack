@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "feltville-new-jersey",
+ "name": "Feltville",
+ "state": "New Jersey",
+ "region": "Union County",
+ "kind": "town",
+ "summary": "Built in 1844 by David Felt ('King David'); emptied after he retired and locals called it the deserted village.",
+ "landmarks": [
+  "printing factory",
+  "two dams",
+  "church",
+  "school",
+  "Wong reservation"
+ ],
+ "themes": [
+  "company town",
+  "resort town",
+  "deserted village"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "wXksASHOAM4",
+   "title": "13 New Jersey Towns That Were Slowly Abandoned",
+   "kind": "long",
+   "published": "2026-02-25",
+   "url": "https://www.youtube.com/watch?v=wXksASHOAM4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 853.4,
+  "y": 213.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "nj"
+ },
+ "mapState": "nj"
+}

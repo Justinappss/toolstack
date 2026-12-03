@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "old-shawneetown-illinois",
+ "name": "Old Shawneetown",
+ "state": "Illinois",
+ "region": null,
+ "kind": "town",
+ "summary": "Oldest white settlement in Illinois, which fought the Ohio River for over a century.",
+ "landmarks": [],
+ "themes": [
+  "river flooding"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "f04r5CCC7qY",
+   "title": "12 Illinois Ghost Towns You’re Not Supposed to Know About!!",
+   "kind": "long",
+   "published": "2026-04-28",
+   "url": "https://www.youtube.com/watch?v=f04r5CCC7qY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 592.0,
+  "y": 278.9,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "il"
+ },
+ "mapState": "il"
+}

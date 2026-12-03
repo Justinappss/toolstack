@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "cerro-gordo-california",
+ "name": "Cerro Gordo",
+ "state": "California",
+ "region": "Inyo County",
+ "kind": "town",
+ "summary": "Remote silver camp whose wealth helped build early Los Angeles; miles of tunnels still run beneath the surviving buildings.",
+ "landmarks": [
+  "American Hotel",
+  "underground mine tunnels",
+  "22 buildings",
+  "silver mine tunnels",
+  "saloons"
+ ],
+ "themes": [
+  "mining town",
+  "crime/lawless",
+  "fire",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  },
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  },
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 105.6,
+  "y": 300.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

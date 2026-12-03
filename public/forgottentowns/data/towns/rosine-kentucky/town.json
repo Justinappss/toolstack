@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "rosine-kentucky",
+ "name": "Rosine",
+ "state": "Kentucky",
+ "region": "Ohio County",
+ "kind": "town",
+ "summary": "Birthplace of Bill Monroe and bluegrass; now a few dozen residents, with his grave under an oak on the hillside.",
+ "landmarks": [
+  "Bill Monroe's grave",
+  "Jerusalem Ridge Amphitheater",
+  "gas station",
+  "cemetery on the hill"
+ ],
+ "themes": [
+  "ghost town",
+  "music history"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 656.0,
+  "y": 309.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

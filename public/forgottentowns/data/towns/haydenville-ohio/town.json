@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "haydenville-ohio",
+ "name": "Haydenville",
+ "state": "Ohio",
+ "region": "Hocking County",
+ "kind": "town",
+ "summary": "Named in the channel's videos; the available text gives no further detail.",
+ "landmarks": [],
+ "themes": [
+  "ghost town"
+ ],
+ "confidence": "listed-only",
+ "videos": [
+  {
+   "id": "UlOzUTNATo0",
+   "title": "12 Forgotten Ohio Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-05",
+   "url": "https://www.youtube.com/watch?v=UlOzUTNATo0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 724.1,
+  "y": 263.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "oh"
+ },
+ "mapState": "oh"
+}

@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "jawbone-flats-oregon",
+ "books": [
+  {
+   "id": "jawbone-flats-oregon-01",
+   "title": "The Story of Jawbone Flats",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "jawbone-flats-oregon-02",
+   "title": "Walking Main Street in Jawbone Flats",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "jawbone-flats-oregon-03",
+   "title": "Voices of Jawbone Flats",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "church"
+   }
+  }
+ ]
+}

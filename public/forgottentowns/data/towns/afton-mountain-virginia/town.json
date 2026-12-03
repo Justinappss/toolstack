@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "afton-mountain-virginia",
+ "name": "Afton Mountain",
+ "state": "Virginia",
+ "region": "Augusta County (Rockfish Gap)",
+ "kind": "town",
+ "summary": "1960s–70s mountaintop tourist stop that emptied after Interstate 64 cut through the mountain instead of over it.",
+ "landmarks": [
+  "Howard Johnson's",
+  "Holiday Inn",
+  "motels",
+  "Blue Ridge Tunnel",
+  "bypassed motels"
+ ],
+ "themes": [
+  "abandoned attraction",
+  "bypassed by interstate",
+  "bypassed motels"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 804.3,
+  "y": 290.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

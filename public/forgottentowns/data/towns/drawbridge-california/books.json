@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "drawbridge-california",
+ "books": [
+  {
+   "id": "drawbridge-california-01",
+   "title": "The Story of Drawbridge",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "drawbridge-california-02",
+   "title": "Walking Main Street in Drawbridge",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "drawbridge-california-03",
+   "title": "Voices of Drawbridge",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  }
+ ]
+}

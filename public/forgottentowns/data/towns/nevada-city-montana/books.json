@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "nevada-city-montana",
+ "books": [
+  {
+   "id": "nevada-city-montana-01",
+   "title": "The Story of Nevada City",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "nevada-city-montana-02",
+   "title": "Walking Main Street in Nevada City",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "nevada-city-montana-03",
+   "title": "Voices of Nevada City",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

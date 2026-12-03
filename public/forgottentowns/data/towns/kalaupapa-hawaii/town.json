@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "kalaupapa-hawaii",
+ "name": "Kalaupapa",
+ "state": "Hawaii",
+ "region": "northern coast of Molokai",
+ "kind": "town",
+ "summary": "Leprosy exile colony where more than 8,000 were sent for life; now a national historical park with fewer than 20 residents.",
+ "landmarks": [
+  "sea cliffs",
+  "26-switchback trail",
+  "national historical park",
+  "churches"
+ ],
+ "themes": [
+  "epidemic/disease",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 302.3,
+  "y": 584.2,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "hi"
+ },
+ "mapState": "hi"
+}

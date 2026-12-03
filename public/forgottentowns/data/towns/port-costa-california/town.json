@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "port-costa-california",
+ "name": "Port Costa",
+ "state": "California",
+ "region": "Contra Costa County",
+ "kind": "town",
+ "summary": "Busiest Pacific grain port in 1879 on the Carquinez Strait, collapsed by 1913; about 200 residents remain.",
+ "landmarks": [
+  "grain warehouses",
+  "Bull Valley Roadhouse",
+  "Victorian commercial buildings"
+ ],
+ "themes": [
+  "preserved/living ghost town",
+  "grain port"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 66.5,
+  "y": 285.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

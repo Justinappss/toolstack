@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "west-boylston-massachusetts",
+ "name": "West Boylston",
+ "state": "Massachusetts",
+ "region": "Worcester County",
+ "kind": "town",
+ "summary": "Mill town flooded for the Wachusett Reservoir from 1896, decades before the Quabbin; a lone stone church stands above the water.",
+ "landmarks": [
+  "old stone church (1892)",
+  "Wachusett Reservoir",
+  "Route 140"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "cQrtZnfl0Yw",
+   "title": "12 Massachusetts Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-24",
+   "url": "https://www.youtube.com/watch?v=cQrtZnfl0Yw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 882.6,
+  "y": 167.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ma"
+ },
+ "mapState": "ma"
+}

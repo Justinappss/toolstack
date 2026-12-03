@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "walpack-center-new-jersey",
+ "books": [
+  {
+   "id": "walpack-center-new-jersey-01",
+   "title": "The Story of Walpack Center",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "walpack-center-new-jersey-02",
+   "title": "Walking Main Street in Walpack Center",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "walpack-center-new-jersey-03",
+   "title": "Voices of Walpack Center",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "mine"
+   }
+  }
+ ]
+}

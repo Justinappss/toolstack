@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ricketts-pennsylvania",
+ "name": "Ricketts",
+ "state": "Pennsylvania",
+ "region": "Sullivan and Wyoming counties, Ganoga Lake",
+ "kind": "town",
+ "summary": "Civil War colonel's 1890 logging town; mill closed 1913, ruins now inside Ricketts Glen State Park.",
+ "landmarks": [
+  "sawmill",
+  "clothespin factories",
+  "company store",
+  "Ricketts Glen State Park"
+ ],
+ "themes": [
+  "company town",
+  "railroad town",
+  "logging"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 818.5,
+  "y": 196.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

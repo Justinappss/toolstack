@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "old-st-stephens-alabama",
+ "name": "Old St. Stephens",
+ "state": "Alabama",
+ "region": "Washington County",
+ "kind": "town",
+ "summary": "Alabama Territory's first assembly met here on a Tombigbee bluff; it lost capital status in 1819 and was empty by the 1850s.",
+ "landmarks": [
+  "Douglas Hotel on High Street",
+  "limestone bluff",
+  "archaeological site"
+ ],
+ "themes": [
+  "epidemic/disease",
+  "bypassed by railroad",
+  "territorial capital"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 643.0,
+  "y": 453.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

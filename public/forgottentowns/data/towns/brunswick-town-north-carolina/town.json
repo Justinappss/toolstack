@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "brunswick-town-north-carolina",
+ "name": "Brunswick Town",
+ "state": "North Carolina",
+ "region": "Brunswick County (Cape Fear River)",
+ "kind": "town",
+ "summary": "North Carolina's first colonial capital (1726), whose residents blocked the Stamp Act in 1765; ruins in a state park.",
+ "landmarks": [
+  "colonial chimney stacks",
+  "Civil War earthworks",
+  "royal governor's house"
+ ],
+ "themes": [
+  "ghost town",
+  "colonial",
+  "Stamp-Act"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "1nE7wiYk4m4",
+   "title": "12 Forgotten NC Ghost Towns They Don't Want You To Find!",
+   "kind": "long",
+   "published": "2026-05-27",
+   "url": "https://www.youtube.com/watch?v=1nE7wiYk4m4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 799.6,
+  "y": 333.5,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "nc"
+ },
+ "mapState": "nc"
+}

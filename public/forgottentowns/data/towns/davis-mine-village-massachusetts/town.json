@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "davis-mine-village-massachusetts",
+ "name": "Davis Mine Village",
+ "state": "Massachusetts",
+ "region": "Franklin County (Rowe)",
+ "kind": "town",
+ "summary": "The largest pyrite mine in Massachusetts; the mine collapsed in 1911 and 150 cellar holes and a blacksmith shop remain.",
+ "landmarks": [
+  "150 cellar holes",
+  "blacksmith shop",
+  "tramway"
+ ],
+ "themes": [
+  "mining town",
+  "company town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "cQrtZnfl0Yw",
+   "title": "12 Massachusetts Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-24",
+   "url": "https://www.youtube.com/watch?v=cQrtZnfl0Yw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 881.3,
+  "y": 171.9,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ma"
+ },
+ "mapState": "ma"
+}

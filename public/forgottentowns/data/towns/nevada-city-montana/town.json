@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "nevada-city-montana",
+ "name": "Nevada City",
+ "state": "Montana",
+ "region": "Madison County",
+ "kind": "town",
+ "summary": "Gold rush site rebuilt by Charles Bovey from buildings moved out of many dying towns: a ghost town made of ghost towns.",
+ "landmarks": [
+  "hotel",
+  "cabins",
+  "small railroad"
+ ],
+ "themes": [
+  "mining town",
+  "moved town",
+  "museum"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 242.9,
+  "y": 113.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "mt"
+ },
+ "mapState": "mt"
+}

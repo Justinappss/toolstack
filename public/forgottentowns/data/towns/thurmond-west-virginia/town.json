@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "thurmond-west-virginia",
+ "name": "Thurmond",
+ "state": "West Virginia",
+ "region": "Fayette County",
+ "kind": "town",
+ "summary": "C&O steam-servicing hub that out-earned Cincinnati and Richmond in 1910; it collapsed when railroads switched to diesel, and five people live there now.",
+ "landmarks": [
+  "depot visitor center",
+  "Dun Glen Hotel",
+  "water towers",
+  "engine house",
+  "Dun Glen hotel",
+  "old depot"
+ ],
+ "themes": [
+  "railroad town",
+  "preserved/living ghost town",
+  "boomtown",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "9PMG2_W29Po",
+   "title": "12 Appalachia Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-04-18",
+   "url": "https://www.youtube.com/watch?v=9PMG2_W29Po",
+   "scope": "compilation"
+  },
+  {
+   "id": "R7Efx8IilYI",
+   "title": "The Town With a 14-Year Non-Stop Poker Game 🃏",
+   "kind": "short",
+   "published": "2026-09-26",
+   "url": "https://www.youtube.com/watch?v=R7Efx8IilYI",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 748.5,
+  "y": 284.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

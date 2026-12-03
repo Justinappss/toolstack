@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "camp-nelson-kentucky",
+ "name": "Camp Nelson",
+ "state": "Kentucky",
+ "region": "Jessamine County",
+ "kind": "town",
+ "summary": "Union depot where more than 10,000 enslaved men enlisted as USCT for freedom; 102 expelled family members died of exposure in 1864.",
+ "landmarks": [
+  "limestone palisade",
+  "Kentucky River cliffs",
+  "limestone bluff",
+  "cemetery (800+ Union soldiers)"
+ ],
+ "themes": [
+  "racial/Black history",
+  "Civil War"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  },
+  {
+   "id": "s6Kah840wEo",
+   "title": "The Frontier Church Leader Who Secretly Ran a River Pirate Gang #shorts",
+   "kind": "short",
+   "published": "2026-09-16",
+   "url": "https://www.youtube.com/watch?v=s6Kah840wEo",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 693.3,
+  "y": 304.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

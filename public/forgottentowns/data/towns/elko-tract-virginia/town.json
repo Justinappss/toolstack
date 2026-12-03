@@ -1,0 +1,59 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "elko-tract-virginia",
+ "name": "Elko Tract",
+ "state": "Virginia",
+ "region": "Henrico County",
+ "kind": "town",
+ "summary": "WWII decoy city built to draw bombers away from Richmond, later plumbed for a hospital that was never built; it never had residents.",
+ "landmarks": [
+  "paved street grid",
+  "fire hydrants",
+  "sewer grates",
+  "dummy airfield",
+  "grid of paved empty streets",
+  "fire hydrants and sewer grates"
+ ],
+ "themes": [
+  "decoy/WWII",
+  "never-inhabited",
+  "ghost town",
+  "planned hospital"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "q-R_FYJpVs0",
+   "title": "The Fake City Built to Fool German Bombers #shorts",
+   "kind": "short",
+   "published": "2026-08-27",
+   "url": "https://www.youtube.com/watch?v=q-R_FYJpVs0",
+   "scope": "single"
+  },
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 818.9,
+  "y": 292.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

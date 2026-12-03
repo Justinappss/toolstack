@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "normanville-minnesota",
+ "name": "Normanville",
+ "state": "Minnesota",
+ "region": "Norman County",
+ "kind": "town",
+ "summary": "The second Norman County town near Leaf City to die waiting for a railroad that never came.",
+ "landmarks": [
+  "post office",
+  "school"
+ ],
+ "themes": [
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 500.4,
+  "y": 100.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

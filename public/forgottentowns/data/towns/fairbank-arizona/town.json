@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "fairbank-arizona",
+ "name": "Fairbank",
+ "state": "Arizona",
+ "region": "Cochise County",
+ "kind": "town",
+ "summary": "Tombstone's nearest railroad stop; it saw one of the Old West's last train robberies, by the Burt Alvord gang in 1900.",
+ "landmarks": [
+  "schoolhouse",
+  "Adobe Mercantile",
+  "outhouses",
+  "Wells Fargo office",
+  "San Pedro River depot"
+ ],
+ "themes": [
+  "railroad town",
+  "crime/lawless"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Z6j3BqP0Ufk",
+   "title": "12 Ghost Towns in Arizona They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-17",
+   "url": "https://www.youtube.com/watch?v=Z6j3BqP0Ufk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 230.8,
+  "y": 428.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

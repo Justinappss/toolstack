@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "bayou-chene-louisiana",
+ "books": [
+  {
+   "id": "bayou-chene-louisiana-01",
+   "title": "The Story of Bayou Chene",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "bayou-chene-louisiana-02",
+   "title": "Walking Main Street in Bayou Chene",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "bayou-chene-louisiana-03",
+   "title": "Voices of Bayou Chene",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "rails"
+   }
+  }
+ ]
+}

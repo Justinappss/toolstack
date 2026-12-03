@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "port-crescent-michigan",
+ "name": "Port Crescent",
+ "state": "Michigan",
+ "region": "Huron County (Saginaw Bay)",
+ "kind": "town",
+ "summary": "Saginaw Bay sawmill town of over 1,000, wrecked by repeated storms, fires and the shifting shoreline; now a state park.",
+ "landmarks": [
+  "Port Crescent State Park",
+  "docks",
+  "hotels",
+  "sawmill"
+ ],
+ "themes": [
+  "hurricane/storm",
+  "fire",
+  "sawmill"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "YOZkgaRiGN4",
+   "title": "12 Ghost Towns in Michigan They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-01",
+   "url": "https://www.youtube.com/watch?v=YOZkgaRiGN4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 664.4,
+  "y": 186.7,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "mi"
+ },
+ "mapState": "mi"
+}

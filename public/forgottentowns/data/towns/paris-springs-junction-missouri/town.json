@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "paris-springs-junction-missouri",
+ "name": "Paris Springs Junction",
+ "state": "Missouri",
+ "region": "Lawrence County",
+ "kind": "town",
+ "summary": "Route 66 stop bypassed in 1959, rebuilt by hand by Gary Turner, who gave every visitor a free soda.",
+ "landmarks": [
+  "Gay Parita service station",
+  "1926 Pierce-Arrow",
+  "garage"
+ ],
+ "themes": [
+  "highway/Route 66",
+  "preserved/living ghost town",
+  "highway bypass"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 534.9,
+  "y": 332.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

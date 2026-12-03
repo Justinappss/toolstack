@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bayou-chene-louisiana",
+ "name": "Bayou Chene",
+ "state": "Louisiana",
+ "region": "St. Martin Parish",
+ "kind": "town",
+ "summary": "Boat-only Atchafalaya community that survived the 1927 flood but not flood-control projects; now under about 12 ft of silt.",
+ "landmarks": [
+  "church",
+  "school",
+  "post office",
+  "stilt homes"
+ ],
+ "themes": [
+  "isolated town",
+  "flooded/reservoir",
+  "drowned town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 580.7,
+  "y": 485.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

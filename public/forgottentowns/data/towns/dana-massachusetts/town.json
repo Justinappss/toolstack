@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "dana-massachusetts",
+ "name": "Dana",
+ "state": "Massachusetts",
+ "region": "Hampshire County",
+ "kind": "town",
+ "summary": "The only Quabbin town you can still visit: a town common with foundations and paved streets running straight into the reservoir.",
+ "landmarks": [
+  "town common",
+  "stone foundations",
+  "memorial markers",
+  "paved streets running into the reservoir"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "cQrtZnfl0Yw",
+   "title": "12 Massachusetts Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-24",
+   "url": "https://www.youtube.com/watch?v=cQrtZnfl0Yw",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 870.8,
+  "y": 170.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "ma"
+ },
+ "mapState": "ma"
+}

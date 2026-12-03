@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "braden-tennessee",
+ "name": "Braden",
+ "state": "Tennessee",
+ "region": "Fayette County",
+ "kind": "town",
+ "summary": "1850s cotton town missed by an L&N main line laid 2 miles away to avoid a curve.",
+ "landmarks": [
+  "Louisville and Nashville Railroad",
+  "branch spur",
+  "cotton gin",
+  "tiny post office building"
+ ],
+ "themes": [
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 614.6,
+  "y": 371.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

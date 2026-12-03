@@ -1,0 +1,67 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "rawsonville-michigan",
+ "name": "Rawsonville",
+ "state": "Michigan",
+ "region": "Washtenaw County",
+ "kind": "town",
+ "summary": "Civil War-era sawmill town flooded in 1925 by Detroit Edison's dam; its ruins resurfaced during the 2012 drought.",
+ "landmarks": [
+  "Belleville Lake",
+  "hydroelectric dam",
+  "old mill walls",
+  "historical marker",
+  "general store"
+ ],
+ "themes": [
+  "drowned town",
+  "flooded/reservoir",
+  "bypassed by railroad",
+  "sawmill",
+  "sawmill town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "YOZkgaRiGN4",
+   "title": "12 Ghost Towns in Michigan They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-01",
+   "url": "https://www.youtube.com/watch?v=YOZkgaRiGN4",
+   "scope": "compilation"
+  },
+  {
+   "id": "--n0DD33bQs",
+   "title": "There's a Ghost Town at the Bottom of This Lake #shorts",
+   "kind": "short",
+   "published": "2026-09-01",
+   "url": "https://www.youtube.com/watch?v=--n0DD33bQs",
+   "scope": "single"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 693.6,
+  "y": 206.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "mi"
+ },
+ "mapState": "mi"
+}

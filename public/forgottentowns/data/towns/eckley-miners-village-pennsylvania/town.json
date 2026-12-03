@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "eckley-miners-village-pennsylvania",
+ "name": "Eckley Miners' Village",
+ "state": "Pennsylvania",
+ "region": "Luzern County, near Hazelton",
+ "kind": "town",
+ "summary": "1854 coal patch town kept intact for the 1968 filming of The Molly Maguires; over 50 historic structures survive.",
+ "landmarks": [
+  "wooden double houses",
+  "superintendents' Victorian homes",
+  "company store",
+  "wooden coal breaker",
+  "museum",
+  "miners' double houses"
+ ],
+ "themes": [
+  "coal town",
+  "company town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 788.5,
+  "y": 209.4,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

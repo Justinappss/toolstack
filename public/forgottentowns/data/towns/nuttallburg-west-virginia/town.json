@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "nuttallburg-west-virginia",
+ "name": "Nuttallburg",
+ "state": "West Virginia",
+ "region": "Fayette County",
+ "kind": "town",
+ "summary": "Coal town reachable only by more than 800 stairs into the New River Gorge; the iron tipple and miners' safety notices remain.",
+ "landmarks": [
+  "iron tipple",
+  "800+ stairs",
+  "40 coke ovens",
+  "posted safety notices",
+  "company store",
+  "80 coal processing furnaces"
+ ],
+ "themes": [
+  "coal town",
+  "isolated town",
+  "company town",
+  "racial/Black history"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "9PMG2_W29Po",
+   "title": "12 Appalachia Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-04-18",
+   "url": "https://www.youtube.com/watch?v=9PMG2_W29Po",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 758.6,
+  "y": 288.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

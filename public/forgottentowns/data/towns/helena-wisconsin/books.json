@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "helena-wisconsin",
+ "books": [
+  {
+   "id": "helena-wisconsin-01",
+   "title": "The Story of Helena",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "helena-wisconsin-02",
+   "title": "Walking Main Street in Helena",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "helena-wisconsin-03",
+   "title": "Voices of Helena",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "river"
+   }
+  }
+ ]
+}

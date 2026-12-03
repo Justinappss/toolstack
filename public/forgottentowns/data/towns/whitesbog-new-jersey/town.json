@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "whitesbog-new-jersey",
+ "name": "Whitesbog",
+ "state": "New Jersey",
+ "region": "Burlington County",
+ "kind": "town",
+ "summary": "Birthplace of the first cultivated highbush blueberry (1916), bred by Elizabeth Coleman White.",
+ "landmarks": [
+  "cranberry company town",
+  "blueberry festival"
+ ],
+ "themes": [
+  "company town",
+  "agriculture"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "wXksASHOAM4",
+   "title": "13 New Jersey Towns That Were Slowly Abandoned",
+   "kind": "long",
+   "published": "2026-02-25",
+   "url": "https://www.youtube.com/watch?v=wXksASHOAM4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 850.4,
+  "y": 222.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "nj"
+ },
+ "mapState": "nj"
+}

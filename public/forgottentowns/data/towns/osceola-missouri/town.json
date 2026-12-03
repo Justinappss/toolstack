@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "osceola-missouri",
+ "name": "Osceola",
+ "state": "Missouri",
+ "region": "St. Clair County",
+ "kind": "town",
+ "summary": "Looted and burned in 1861 by Union forces under James Lane, with nine men put to death in the square.",
+ "landmarks": [
+  "courthouse",
+  "public square",
+  "bank"
+ ],
+ "themes": [
+  "fire",
+  "massacre",
+  "Civil War"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 535.4,
+  "y": 311.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

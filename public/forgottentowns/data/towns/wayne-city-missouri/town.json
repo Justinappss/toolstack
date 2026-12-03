@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "wayne-city-missouri",
+ "name": "Wayne City",
+ "state": "Missouri",
+ "region": "Wayne County",
+ "kind": "town",
+ "summary": "Shawnee, then French, then American trading hub, bypassed by railroads; it lost the county seat in 1872.",
+ "landmarks": [
+  "cemetery",
+  "courthouse",
+  "mill"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "trading post"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 590.0,
+  "y": 333.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

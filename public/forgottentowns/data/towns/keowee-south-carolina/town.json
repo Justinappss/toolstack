@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "keowee-south-carolina",
+ "name": "Keowee",
+ "state": "South Carolina",
+ "region": null,
+ "kind": "town",
+ "summary": "The chapter title says it was erased twice, two centuries apart; there is no transcript text for this chapter.",
+ "landmarks": [],
+ "themes": [
+  "erased twice"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 770.0,
+  "y": 382.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

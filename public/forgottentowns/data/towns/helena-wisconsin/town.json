@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "helena-wisconsin",
+ "name": "Helena",
+ "state": "Wisconsin",
+ "region": "Iowa County",
+ "kind": "town",
+ "summary": "Wisconsin River lead town; the country's best preserved lead shot tower outlasted the railroad bypass and the dam flooding.",
+ "landmarks": [
+  "Helena shot tower",
+  "tunnel at tower base",
+  "Tower Hill State Park"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "flooded/reservoir"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "kG-k_9O1OTE",
+   "title": "13 Wisconsin REAL Ghost Towns You’ve Never Heard Of!!",
+   "kind": "long",
+   "published": "2026-03-19",
+   "url": "https://www.youtube.com/watch?v=kG-k_9O1OTE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 602.1,
+  "y": 203.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "wi"
+ },
+ "mapState": "wi"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "pullman-illinois",
+ "name": "Pullman",
+ "state": "Illinois",
+ "region": "south side of Chicago",
+ "kind": "town",
+ "summary": "George Pullman's 'most perfect town'; wage cuts sparked the 1894 national strike; courts declared the company town illegal in 1898.",
+ "landmarks": [
+  "hotel",
+  "library",
+  "parks",
+  "shops"
+ ],
+ "themes": [
+  "company town",
+  "union town",
+  "strike"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "f04r5CCC7qY",
+   "title": "12 Illinois Ghost Towns You’re Not Supposed to Know About!!",
+   "kind": "long",
+   "published": "2026-04-28",
+   "url": "https://www.youtube.com/watch?v=f04r5CCC7qY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 610.7,
+  "y": 288.3,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "il"
+ },
+ "mapState": "il"
+}

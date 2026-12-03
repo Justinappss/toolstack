@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "indian-ridge-resort-missouri",
+ "name": "Indian Ridge Resort",
+ "state": "Missouri",
+ "region": "Stone County",
+ "kind": "town",
+ "summary": "$1.6 billion Branson luxury resort abandoned after the 2008 crash; its concrete shells went viral on TikTok.",
+ "landmarks": [
+  "concrete resort shells",
+  "empty pools",
+  "Highway 76",
+  "Table Rock Lake"
+ ],
+ "themes": [
+  "abandoned attraction",
+  "resort town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 541.7,
+  "y": 340.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

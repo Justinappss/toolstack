@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "glenrio-texas-new-mexico",
+ "name": "Glenrio",
+ "state": "Texas / New Mexico",
+ "region": null,
+ "kind": "town",
+ "summary": "Town straddling the Texas–New Mexico line, with bars on the New Mexico side and fuel on the dry Texas side; bypassed in September 1973.",
+ "landmarks": [
+  "State Line Cafe",
+  "State Line Bar",
+  "Texas Longhorn Motel"
+ ],
+ "themes": [
+  "highway/Route 66",
+  "ghost town",
+  "state line"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "MJgmhg8_bL0",
+   "title": "16 Forbidden Route 66 Motels They Don't Want You to Find",
+   "kind": "long",
+   "published": "2026-10-16",
+   "url": "https://www.youtube.com/watch?v=MJgmhg8_bL0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 418.6,
+  "y": 470.9,
+  "precision": "state-jitter",
+  "note": "Straddles the Texas-New Mexico line; shown in Texas.",
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

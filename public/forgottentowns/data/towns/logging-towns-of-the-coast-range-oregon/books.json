@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "logging-towns-of-the-coast-range-oregon",
+ "books": [
+  {
+   "id": "logging-towns-of-the-coast-range-oregon-01",
+   "title": "The Story of Logging Towns of the Coast Range",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "logging-towns-of-the-coast-range-oregon-02",
+   "title": "Walking Main Street in Logging Towns of the Coast Range",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "logging-towns-of-the-coast-range-oregon-03",
+   "title": "Voices of Logging Towns of the Coast Range",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "church"
+   }
+  }
+ ]
+}

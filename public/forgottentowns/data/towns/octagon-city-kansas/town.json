@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "octagon-city-kansas",
+ "name": "Octagon City",
+ "state": "Kansas",
+ "region": "Allen County",
+ "kind": "town",
+ "summary": "1856 vegetarian abolitionist utopia planned around octagonal buildings; none were built, most settlers left that summer.",
+ "landmarks": [
+  "windowless log cabin"
+ ],
+ "themes": [
+  "utopian/religious colony",
+  "epidemic/disease"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 509.2,
+  "y": 315.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

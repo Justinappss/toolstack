@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "buford-wyoming",
+ "name": "Buford",
+ "state": "Wyoming",
+ "region": "along Interstate 80",
+ "kind": "town",
+ "summary": "1860s railroad outpost at 8,000 ft, down to one resident; the whole town sold at auction in 2012 for $900,000.",
+ "landmarks": [
+  "gas station",
+  "store",
+  "post office"
+ ],
+ "themes": [
+  "railroad town",
+  "one-man town",
+  "population of one"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  },
+  {
+   "id": "x34HrZYRrQ4",
+   "title": "The Smallest Town in America Has a Population of 1 #shorts",
+   "kind": "short",
+   "published": "2026-09-11",
+   "url": "https://www.youtube.com/watch?v=x34HrZYRrQ4",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 321.9,
+  "y": 183.3,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "loyston-tennessee",
+ "name": "Loyston",
+ "state": "Tennessee",
+ "region": "Union County",
+ "kind": "town",
+ "summary": "Clinch River Valley town drowned by New Deal Norris Dam by 1936; more than 5,000 graves were relocated.",
+ "landmarks": [
+  "Norris Dam",
+  "Norris Lake (Loyston Sea)",
+  "church",
+  "relocated graves"
+ ],
+ "themes": [
+  "drowned town",
+  "flooded/reservoir",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 697.3,
+  "y": 356.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

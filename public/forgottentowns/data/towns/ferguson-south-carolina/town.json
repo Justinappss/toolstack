@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ferguson-south-carolina",
+ "name": "Ferguson",
+ "state": "South Carolina",
+ "region": "Orangeburg County",
+ "kind": "town",
+ "summary": "Cypress-logging company town of 2,500 paid in scrip; Lake Marion drowned it in 1941 and its brick kiln still stands above water.",
+ "landmarks": [
+  "brick kiln on Ferguson Island",
+  "Lake Marion",
+  "mill on the Santee River",
+  "company store"
+ ],
+ "themes": [
+  "company town",
+  "flooded/reservoir",
+  "drowned town",
+  "logging"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 773.5,
+  "y": 392.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

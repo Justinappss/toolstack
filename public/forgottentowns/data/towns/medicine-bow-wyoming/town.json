@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "medicine-bow-wyoming",
+ "name": "Medicine Bow",
+ "state": "Wyoming",
+ "region": "Carbon County",
+ "kind": "town",
+ "summary": "Inspired Owen Wister's The Virginian; its 1911 Virginian Hotel is said to be haunted by the 'Woman in Beige'.",
+ "landmarks": [
+  "Virginian Hotel",
+  "stockyards",
+  "saloon"
+ ],
+ "themes": [
+  "railroad town",
+  "haunted"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 319.2,
+  "y": 220.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "dyea-alaska",
+ "name": "Dyea",
+ "state": "Alaska",
+ "region": "Skagway Borough",
+ "kind": "town",
+ "summary": "Klondike gateway port hit by the 1898 Palm Sunday avalanche, then bypassed by the White Pass railroad.",
+ "landmarks": [
+  "slide cemetery",
+  "wharf pilings",
+  "Chilkoot Trail",
+  "building foundations"
+ ],
+ "themes": [
+  "boomtown",
+  "disaster",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 242.3,
+  "y": 540.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

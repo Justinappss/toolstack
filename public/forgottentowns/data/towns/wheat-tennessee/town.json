@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "wheat-tennessee",
+ "name": "Wheat",
+ "state": "Tennessee",
+ "region": "Roane County",
+ "kind": "town",
+ "summary": "About 1,000 families were given weeks to leave in 1942 for the Manhattan Project's Oak Ridge facility; one church remains.",
+ "landmarks": [
+  "George Jones Memorial Baptist Church",
+  "cemetery",
+  "Oak Ridge uranium enrichment facility",
+  "peach orchards",
+  "college"
+ ],
+ "themes": [
+  "military/government seizure",
+  "Manhattan Project"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 682.7,
+  "y": 355.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

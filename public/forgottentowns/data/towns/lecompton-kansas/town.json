@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lecompton-kansas",
+ "name": "Lecompton",
+ "state": "Kansas",
+ "region": "Douglas County",
+ "kind": "town",
+ "summary": "Territorial capital where the fraudulent pro-slavery Lecompton Constitution was written in 1857; Constitution Hall still open for tours.",
+ "landmarks": [
+  "Constitution Hall",
+  "Lecompton jail"
+ ],
+ "themes": [
+  "Bleeding-Kansas",
+  "territorial-capital"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 509.2,
+  "y": 293.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

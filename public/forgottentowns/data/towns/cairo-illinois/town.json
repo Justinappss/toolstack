@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "cairo-illinois",
+ "name": "Cairo",
+ "state": "Illinois",
+ "region": "Ohio-Mississippi confluence",
+ "kind": "town",
+ "summary": "River city of 15,000 in 1920, bypassed by railroads and torn by unrest after a 1967 death; lost nearly 90% of its people.",
+ "landmarks": [
+  "Victorian homes",
+  "riverfront",
+  "post office",
+  "Cairo police station"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "racial/Black history",
+  "civil unrest"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "f04r5CCC7qY",
+   "title": "12 Illinois Ghost Towns You’re Not Supposed to Know About!!",
+   "kind": "long",
+   "published": "2026-04-28",
+   "url": "https://www.youtube.com/watch?v=f04r5CCC7qY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 613.2,
+  "y": 274.8,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "il"
+ },
+ "mapState": "il"
+}

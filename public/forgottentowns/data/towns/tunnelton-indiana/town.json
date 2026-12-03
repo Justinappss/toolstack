@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "tunnelton-indiana",
+ "name": "Tunnelton",
+ "state": "Indiana",
+ "region": "Lawrence County",
+ "kind": "town",
+ "summary": "Town around a dark, curved railroad tunnel dug through a graveyard; residents ambushed would-be robbers inside in 1882.",
+ "landmarks": [
+  "railroad tunnel",
+  "Underground Railroad stop"
+ ],
+ "themes": [
+  "railroad town",
+  "crime/lawless",
+  "racial/Black history"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 653.9,
+  "y": 277.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

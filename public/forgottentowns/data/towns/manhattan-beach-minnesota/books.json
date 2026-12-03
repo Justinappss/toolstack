@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "manhattan-beach-minnesota",
+ "books": [
+  {
+   "id": "manhattan-beach-minnesota-01",
+   "title": "The Story of Manhattan Beach",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "manhattan-beach-minnesota-02",
+   "title": "Walking Main Street in Manhattan Beach",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "manhattan-beach-minnesota-03",
+   "title": "Voices of Manhattan Beach",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "church"
+   }
+  }
+ ]
+}

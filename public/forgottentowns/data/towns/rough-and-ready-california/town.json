@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "rough-and-ready-california",
+ "name": "Rough and Ready",
+ "state": "California",
+ "region": "Nevada County",
+ "kind": "town",
+ "summary": "Gold camp that seceded in 1850 as the Great Republic of Rough and Ready, then rejoined to celebrate the 4th of July.",
+ "landmarks": [
+  "post office",
+  "saloon"
+ ],
+ "themes": [
+  "mining town",
+  "secession"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 77.5,
+  "y": 253.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

@@ -1,0 +1,35 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "brandreth-new-york",
+ "name": "Brandreth",
+ "state": "New York",
+ "region": "Adirondacks; Raquette and Oswegatchie rivers",
+ "kind": "town",
+ "summary": "Adirondack community flooded with almost no documentation or legal challenge; its remoteness kept the displacement out of public view.",
+ "landmarks": [],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UdkyGiM8d10",
+   "title": "They drowned these towns for a rich man's fishing trip #Adirondacks #GhostTowns",
+   "kind": "short",
+   "published": "2026-08-23",
+   "url": "https://www.youtube.com/watch?v=UdkyGiM8d10",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 820.0,
+  "y": 158.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "vulture-city-arizona",
+ "name": "Vulture City",
+ "state": "Arizona",
+ "region": "Maricopa County",
+ "kind": "town",
+ "summary": "Its 5,000 miners needed grain, so Jack Swilling re-dug Hohokam canals, which started Phoenix.",
+ "landmarks": [
+  "assay office",
+  "hanging tree",
+  "Vulture mine"
+ ],
+ "themes": [
+  "ghost town",
+  "mining town",
+  "founding of Phoenix"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Z6j3BqP0Ufk",
+   "title": "12 Ghost Towns in Arizona They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-17",
+   "url": "https://www.youtube.com/watch?v=Z6j3BqP0Ufk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 186.1,
+  "y": 388.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

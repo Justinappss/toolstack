@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "nome-beach-camps-alaska",
+ "name": "Nome Beach Camps",
+ "state": "Alaska",
+ "region": "Seward Peninsula",
+ "kind": "town",
+ "summary": "30-mile beach tent city where anyone could dig gold on public ground; briefly Alaska's largest city.",
+ "landmarks": [
+  "30-mile beach tent city",
+  "Anvil Creek",
+  "Wyatt Earp's saloon"
+ ],
+ "themes": [
+  "boomtown",
+  "mining town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "2ehjCH8X0Do",
+   "title": "12 Forgotten Alaska Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-16",
+   "url": "https://www.youtube.com/watch?v=2ehjCH8X0Do",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 142.7,
+  "y": 524.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

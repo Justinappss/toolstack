@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "vienna-alabama",
+ "name": "Vienna",
+ "state": "Alabama",
+ "region": "Sumter County",
+ "kind": "town",
+ "summary": "Tombigbee cotton landing bypassed by the Mobile and Ohio Railroad; the river shifted course and no buildings remain.",
+ "landmarks": [
+  "steamboat landing",
+  "Tombigbee River"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "river cotton port"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 641.0,
+  "y": 427.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

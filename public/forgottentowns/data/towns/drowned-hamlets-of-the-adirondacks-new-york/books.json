@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "drowned-hamlets-of-the-adirondacks-new-york",
+ "books": [
+  {
+   "id": "drowned-hamlets-of-the-adirondacks-new-york-01",
+   "title": "The Story of Drowned Hamlets of the Adirondacks",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "drowned-hamlets-of-the-adirondacks-new-york-02",
+   "title": "Walking Main Street in Drowned Hamlets of the Adirondacks",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "drowned-hamlets-of-the-adirondacks-new-york-03",
+   "title": "Voices of Drowned Hamlets of the Adirondacks",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "mine"
+   }
+  }
+ ]
+}

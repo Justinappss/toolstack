@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "south-pass-city-wyoming",
+ "name": "South Pass City",
+ "state": "Wyoming",
+ "region": "Fremont County",
+ "kind": "town",
+ "summary": "Saloon keeper William Bright's 1869 women's suffrage bill came from here; Esther Morris became the first woman judge.",
+ "landmarks": [
+  "23 original buildings (state historic site)"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown",
+  "women's suffrage"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 305.2,
+  "y": 181.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

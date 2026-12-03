@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "golden-pond-kentucky",
+ "name": "Golden Pond",
+ "state": "Kentucky",
+ "region": "Trigg County",
+ "kind": "town",
+ "summary": "Town rebuilt twice after fires, then removed by TVA eminent domain for Land Between the Lakes; the last residents left in 1969.",
+ "landmarks": [
+  "concrete mounting blocks",
+  "visitor center with planetarium",
+  "US Route 68"
+ ],
+ "themes": [
+  "military/government seizure",
+  "fire"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 624.2,
+  "y": 339.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

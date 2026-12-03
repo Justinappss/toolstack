@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "hagadorn-corners-new-york",
+ "name": "Hagadorn Corners",
+ "state": "New York",
+ "region": "Madison County",
+ "kind": "town",
+ "summary": "Typical crossroads hamlet that faded as schools, the store and the church consolidated elsewhere.",
+ "landmarks": [
+  "former church building",
+  "road intersection"
+ ],
+ "themes": [
+  "rural hamlet",
+  "service consolidation"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "QTuVcb7gwmc",
+   "title": "13 Upstate New York Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-06-22",
+   "url": "https://www.youtube.com/watch?v=QTuVcb7gwmc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 820.8,
+  "y": 169.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

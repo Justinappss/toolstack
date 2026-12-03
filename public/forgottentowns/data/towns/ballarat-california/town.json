@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ballarat-california",
+ "name": "Ballarat",
+ "state": "California",
+ "region": "Inyo County",
+ "kind": "town",
+ "summary": "Death Valley mining supply town now with one resident; the Manson family hid nearby at Barker Ranch in 1969.",
+ "landmarks": [
+  "adobe ruins",
+  "Barker Ranch",
+  "trailer store"
+ ],
+ "themes": [
+  "mining town",
+  "isolated town",
+  "crime/lawless"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 125.0,
+  "y": 304.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

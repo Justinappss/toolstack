@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bishop-hill-illinois",
+ "name": "Bishop Hill",
+ "state": "Illinois",
+ "region": "Henry County",
+ "kind": "town",
+ "summary": "Swedish communal colony of Eric Janson, shot dead in a courthouse in 1850; dissolved in 1861; brick buildings survive.",
+ "landmarks": [
+  "brick buildings",
+  "church",
+  "dugouts",
+  "Henry County Courthouse"
+ ],
+ "themes": [
+  "utopian/religious colony",
+  "Swedish immigrants"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "f04r5CCC7qY",
+   "title": "12 Illinois Ghost Towns You’re Not Supposed to Know About!!",
+   "kind": "long",
+   "published": "2026-04-28",
+   "url": "https://www.youtube.com/watch?v=f04r5CCC7qY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 593.4,
+  "y": 235.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "il"
+ },
+ "mapState": "il"
+}

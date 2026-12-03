@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "indianola-texas",
+ "name": "Indianola",
+ "state": "Texas",
+ "region": "Calhoun County",
+ "kind": "town",
+ "summary": "Once Texas's second-largest city and a German immigrant port; destroyed by hurricanes in 1875 and 1886.",
+ "landmarks": [
+  "wharves",
+  "customs houses",
+  "concrete foundations at low tide",
+  "historical marker"
+ ],
+ "themes": [
+  "hurricane/storm",
+  "fire",
+  "port"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 485.5,
+  "y": 523.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

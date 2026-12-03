@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "crystal-colorado",
+ "name": "Crystal",
+ "state": "Colorado",
+ "region": "Gunnison County",
+ "kind": "town",
+ "summary": "Canyon silver town that fell from 500 people to zero after 1893; its 1893 Crystal Mill still hangs over the river.",
+ "landmarks": [
+  "Crystal Mill"
+ ],
+ "themes": [
+  "mining town",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 309.8,
+  "y": 287.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

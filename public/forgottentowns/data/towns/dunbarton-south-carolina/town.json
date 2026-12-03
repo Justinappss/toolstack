@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "dunbarton-south-carolina",
+ "name": "Dunbarton",
+ "state": "South Carolina",
+ "region": "Barnwell County",
+ "kind": "town",
+ "summary": "Ellenton's 300-resident neighbor, cleared within 15 months for the 1950 Savannah River site; now off-limits federal land.",
+ "landmarks": [
+  "Savannah River site"
+ ],
+ "themes": [
+  "military/government seizure",
+  "Cold War nuclear"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 762.6,
+  "y": 397.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

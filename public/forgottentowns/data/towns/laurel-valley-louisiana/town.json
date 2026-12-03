@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "laurel-valley-louisiana",
+ "name": "Laurel Valley",
+ "state": "Louisiana",
+ "region": "Lafourche Parish",
+ "kind": "town",
+ "summary": "Sugar plantation where 60 cabins built by enslaved people still stand and the mill machinery is untouched since 1926.",
+ "landmarks": [
+  "60 cypress cabins",
+  "sugar mill machinery",
+  "rusting railroad tracks"
+ ],
+ "themes": [
+  "racial/Black history",
+  "preserved/living ghost town",
+  "plantation"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 608.5,
+  "y": 502.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

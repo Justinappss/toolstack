@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "town": "thurber-texas",
+ "books": [
+  {
+   "id": "thurber-texas-under-the-smokestack",
+   "title": "Under the Smokestack",
+   "subtitle": "A Walk Through Thurber, Texas, the Coal Company Town That Became a Ghost Town",
+   "series": "Forgotten Towns, Book One",
+   "placeholder": false,
+   "status": "available",
+   "price": "£7.99",
+   "format": "E-book (EPUB and illustrated 85-page PDF), about 20,700 words",
+   "blurb": "Beside Interstate 20, west of Fort Worth, a tall brick smokestack stands almost alone. A hundred years ago it rose over one of the busiest towns in Texas. Thurber was built by a coal company, inside a fence, and the company owned every house, store and saloon in it. Families came from Italy, Poland, Britain, Ireland, Mexico and many other places to dig coal and fire bricks. In 1903 they made Thurber a union town. This book walks you around Thurber's square as it stood around 1918, one stop at a time, in a warm, unhurried storyteller's voice, drawn from museum, university and state records.",
+   "chapters": [
+    "The Stack Beside the Highway",
+    "Black Rocks in a Well",
+    "The Store That Sold Everything",
+    "Hills of Many Tongues",
+    "When the Whistle Blew",
+    "The Day the Town Walked Out: 1903",
+    "Opera Nights and the Glorious Fourth",
+    "Red Brick and Black Gold",
+    "The Long Goodbye, and What Remains"
+   ],
+   "note": "Available now. Reader’s Edition from £7.99 (EPUB and PDF). Collector’s Edition £11.99 adds the Map & Archive Pack.",
+   "cover": {
+    "style": "image",
+    "image": "assets/covers/thurber-texas.jpg",
+    "palette": "burgundy"
+   },
+   "url": "books/thurber-texas/",
+   "buy": "https://forgottentowns.gumroad.com/l/thurber-texas"
+  }
+ ]
+}

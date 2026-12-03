@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "clinton-lake-communities-kansas",
+ "name": "Clinton Lake Communities",
+ "state": "Kansas",
+ "region": "Douglas County (Wakarusa Valley)",
+ "kind": "town",
+ "summary": "Wakarusa Valley farm communities flooded in 1977 by the Army Corps for Clinton Lake; roads resurface in droughts.",
+ "landmarks": [
+  "Clinton Lake",
+  "Bloomington church bell",
+  "old road grid and farmstead foundations"
+ ],
+ "themes": [
+  "drowned town",
+  "flooded/reservoir",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "P6xvIVJS8Jo",
+   "title": "12 Forgotten Kansas Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-29",
+   "url": "https://www.youtube.com/watch?v=P6xvIVJS8Jo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 445.5,
+  "y": 292.4,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ks"
+ },
+ "mapState": "ks"
+}

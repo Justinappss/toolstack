@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "monowi-nebraska",
+ "name": "Monowi",
+ "state": "Nebraska",
+ "region": null,
+ "kind": "town",
+ "summary": "One resident, Elsie Eiler: mayor, clerk and tavern owner, who grants herself a liquor license every year.",
+ "landmarks": [
+  "Monowi Tavern",
+  "Rudy's book library"
+ ],
+ "themes": [
+  "isolated town",
+  "one resident"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 439.4,
+  "y": 239.8,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ne"
+ },
+ "mapState": "ne"
+}

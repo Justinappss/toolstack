@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "frio-town-texas",
+ "name": "Frio Town",
+ "state": "Texas",
+ "region": "Frio County",
+ "kind": "town",
+ "summary": "First Frio County seat; the railroad platted Pearsall instead in 1880 and the seat moved in 1883. Nothing survives.",
+ "landmarks": [
+  "courthouse (demolished)",
+  "post office",
+  "Frio River"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "county seat loss"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 437.2,
+  "y": 514.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "forestville-minnesota",
+ "name": "Forestville",
+ "state": "Minnesota",
+ "region": "Fillmore County",
+ "kind": "town",
+ "summary": "Bypassed by the railroad in 1868; the Magan family bought the whole town, and its store shelves still hold 1910 goods.",
+ "landmarks": [
+  "Magan general store",
+  "two hotels",
+  "sawmill",
+  "distillery",
+  "blacksmith shop"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 559.2,
+  "y": 185.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

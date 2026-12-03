@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "ong-s-hat-new-jersey",
+ "books": [
+  {
+   "id": "ong-s-hat-new-jersey-01",
+   "title": "The Story of Ong's Hat",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "ong-s-hat-new-jersey-02",
+   "title": "Walking Main Street in Ong's Hat",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "mine"
+   }
+  },
+  {
+   "id": "ong-s-hat-new-jersey-03",
+   "title": "Voices of Ong's Hat",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  }
+ ]
+}

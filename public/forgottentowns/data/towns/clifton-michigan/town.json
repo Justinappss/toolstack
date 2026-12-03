@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "clifton-michigan",
+ "name": "Clifton",
+ "state": "Michigan",
+ "region": "Keweenaw County",
+ "kind": "town",
+ "summary": "1845 copper settlement whose stone ruins are being absorbed by the returning Keweenaw forest.",
+ "landmarks": [
+  "stone foundations",
+  "chimney stacks",
+  "smelting works"
+ ],
+ "themes": [
+  "mining town",
+  "company town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "YOZkgaRiGN4",
+   "title": "12 Ghost Towns in Michigan They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-01",
+   "url": "https://www.youtube.com/watch?v=YOZkgaRiGN4",
+   "scope": "compilation"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 592.0,
+  "y": 116.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "mi"
+ },
+ "mapState": "mi"
+}

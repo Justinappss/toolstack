@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "concrete-texas",
+ "name": "Concrete",
+ "state": "Texas",
+ "region": "DeWitt County",
+ "kind": "town",
+ "summary": "Farming community that slowly dissolved after the Guadalupe River flood of 1936.",
+ "landmarks": [
+  "Guadalupe River",
+  "general store",
+  "school",
+  "post office"
+ ],
+ "themes": [
+  "disaster",
+  "river flood"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 471.1,
+  "y": 510.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

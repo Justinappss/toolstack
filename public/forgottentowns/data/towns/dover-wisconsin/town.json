@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "dover-wisconsin",
+ "name": "Dover",
+ "state": "Wisconsin",
+ "region": "Iowa County",
+ "kind": "town",
+ "summary": "British Temperance Emigration Society settlement of about 700 English settlers; the railroad chose Mazomanie and only the cemetery remains.",
+ "landmarks": [
+  "cemetery",
+  "stone marker"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "temperance colony"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "kG-k_9O1OTE",
+   "title": "13 Wisconsin REAL Ghost Towns You’ve Never Heard Of!!",
+   "kind": "long",
+   "published": "2026-03-19",
+   "url": "https://www.youtube.com/watch?v=kG-k_9O1OTE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 591.6,
+  "y": 193.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "wi"
+ },
+ "mapState": "wi"
+}

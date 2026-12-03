@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "randsburg-california",
+ "name": "Randsburg",
+ "state": "California",
+ "region": "Kern County",
+ "kind": "town",
+ "summary": "Gold town of about 100 residents in permanent near-death; its 1896 soda fountain and 1897 saloon are still open.",
+ "landmarks": [
+  "Randsburg Opera House",
+  "White House Saloon",
+  "general store soda fountain"
+ ],
+ "themes": [
+  "mining town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 96.3,
+  "y": 323.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

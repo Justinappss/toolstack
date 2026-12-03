@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "deadwood-south-dakota",
+ "name": "Deadwood",
+ "state": "South Dakota",
+ "region": "Lawrence County",
+ "kind": "town",
+ "summary": "Illegal gold town on Lakota treaty land; Wild Bill's killer was tried twice because the first trial didn't count.",
+ "landmarks": [
+  "Wild Bill Hickok grave",
+  "Calamity Jane grave"
+ ],
+ "themes": [
+  "boomtown",
+  "crime/lawless",
+  "Lakota treaty land"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 375.0,
+  "y": 167.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "sd"
+ },
+ "mapState": "sd"
+}

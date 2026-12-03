@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "dogtown-massachusetts",
+ "name": "Dogtown",
+ "state": "Massachusetts",
+ "region": "Essex County (Cape Ann)",
+ "kind": "town",
+ "summary": "Abandoned village where feral dogs roamed; Depression-era stone cutters carved Roger Babson's motivational phrases into its boulders.",
+ "landmarks": [
+  "cellar holes",
+  "Babson carved boulders"
+ ],
+ "themes": [
+  "ghost town",
+  "witchcraft legend",
+  "witches"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "cQrtZnfl0Yw",
+   "title": "12 Massachusetts Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-24",
+   "url": "https://www.youtube.com/watch?v=cQrtZnfl0Yw",
+   "scope": "compilation"
+  },
+  {
+   "id": "YM5x1AFtReI",
+   "title": "The Ghost Town of Witches & Wild Dogs 🐕🧹 #Shorts",
+   "kind": "short",
+   "published": "2026-10-01",
+   "url": "https://www.youtube.com/watch?v=YM5x1AFtReI",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 880.2,
+  "y": 162.8,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ma"
+ },
+ "mapState": "ma"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "flatwoods-tennessee",
+ "name": "Flatwoods",
+ "state": "Tennessee",
+ "region": "Morgan County",
+ "kind": "town",
+ "summary": "Cumberland Plateau farm community emptied after clear-cut logging and US 27 bypassing it; gone by the 1950s.",
+ "landmarks": [
+  "Stearns Coal and Lumber Company",
+  "US Route 27",
+  "Cumberland Plateau"
+ ],
+ "themes": [
+  "timber bust",
+  "bypassed by highway"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 696.8,
+  "y": 342.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "provincetown-massachusetts",
+ "name": "Provincetown",
+ "state": "Massachusetts",
+ "region": null,
+ "kind": "town",
+ "summary": "Residents floated 30 houses across Provincetown Harbor on barges; the houses stand in the West End with blue-white plaques.",
+ "landmarks": [
+  "Provincetown Harbor",
+  "West End houses",
+  "blue and white plaques",
+  "Long Point Light"
+ ],
+ "themes": [
+  "moved town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "e5gWAdlJk8k",
+   "title": "An Entire Town Floated Across the Ocean in 1850!! 🌊🏠",
+   "kind": "short",
+   "published": "2026-10-02",
+   "url": "https://www.youtube.com/watch?v=e5gWAdlJk8k",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 891.9,
+  "y": 165.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ma"
+ },
+ "mapState": "ma"
+}

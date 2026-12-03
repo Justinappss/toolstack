@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bramwell-west-virginia",
+ "name": "Bramwell",
+ "state": "West Virginia",
+ "region": "Mercer County",
+ "kind": "town",
+ "summary": "Smokeless-coal barons' town with the most millionaires per capita in the country; the 1929 crash ended it but the mansions still stand.",
+ "landmarks": [
+  "Bank of Bramwell",
+  "24-room mansion with copper roof",
+  "brick streets",
+  "train depot"
+ ],
+ "themes": [
+  "coal town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 754.1,
+  "y": 306.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "volcano-california",
+ "name": "Volcano",
+ "state": "California",
+ "region": "Amador County",
+ "kind": "town",
+ "summary": "Gold camp with a telescope, lending library and debating club; considered for state capital in 1854; Old Abe cannon remains.",
+ "landmarks": [
+  "St. George Hotel",
+  "Old Abe cannon",
+  "lending library",
+  "telescope"
+ ],
+ "themes": [
+  "mining town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 75.9,
+  "y": 210.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

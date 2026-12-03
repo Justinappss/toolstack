@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "tascosa-texas",
+ "name": "Tascosa",
+ "state": "Texas",
+ "region": "Oldham County",
+ "kind": "town",
+ "summary": "Panhandle cattle capital with Pat Garrett and Billy the Kid; railroad chose Amarillo. Now Cal Farley's Boys Ranch.",
+ "landmarks": [
+  "Boot Hill Cemetery",
+  "Tascosa Pioneer newspaper",
+  "courthouse",
+  "Jenkins and Dunn Saloon",
+  "Boys Ranch"
+ ],
+ "themes": [
+  "crime/lawless",
+  "bypassed by railroad",
+  "cattle town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 379.8,
+  "y": 366.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

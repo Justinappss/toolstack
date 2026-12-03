@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "cinnabar-montana",
+ "name": "Cinnabar",
+ "state": "Montana",
+ "region": "Park County",
+ "kind": "town",
+ "summary": "End-of-line Yellowstone gateway; Roosevelt's White House for 16 days in 1903, abandoned nine days after he left.",
+ "landmarks": [
+  "railroad depot",
+  "hotel",
+  "outhouse excavation"
+ ],
+ "themes": [
+  "railroad town",
+  "bypassed by railroad",
+  "moved town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 273.8,
+  "y": 130.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "mt"
+ },
+ "mapState": "mt"
+}

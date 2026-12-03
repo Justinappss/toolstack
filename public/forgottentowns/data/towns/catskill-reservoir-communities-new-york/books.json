@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "catskill-reservoir-communities-new-york",
+ "books": [
+  {
+   "id": "catskill-reservoir-communities-new-york-01",
+   "title": "The Story of Catskill Reservoir Communities",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "catskill-reservoir-communities-new-york-02",
+   "title": "Walking Main Street in Catskill Reservoir Communities",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "rails"
+   }
+  },
+  {
+   "id": "catskill-reservoir-communities-new-york-03",
+   "title": "Voices of Catskill Reservoir Communities",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "mine"
+   }
+  }
+ ]
+}

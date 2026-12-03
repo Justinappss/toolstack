@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "mammoth-cave-towns-kentucky",
+ "name": "Mammoth Cave towns",
+ "state": "Kentucky",
+ "region": "Edmonson County",
+ "kind": "town",
+ "summary": "Communities including Proctor cleared by eminent domain for Mammoth Cave National Park in 1941; the Proctor cemetery remains.",
+ "landmarks": [
+  "Proctor cemetery",
+  "Green River",
+  "Mammoth Cave"
+ ],
+ "themes": [
+  "military/government seizure",
+  "national park"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 666.5,
+  "y": 321.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

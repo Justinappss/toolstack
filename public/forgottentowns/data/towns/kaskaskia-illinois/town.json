@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "kaskaskia-illinois",
+ "name": "Kaskaskia",
+ "state": "Illinois",
+ "region": null,
+ "kind": "town",
+ "summary": "Named in the channel's videos; the available text gives no further detail.",
+ "landmarks": [],
+ "themes": [],
+ "confidence": "listed-only",
+ "videos": [
+  {
+   "id": "f04r5CCC7qY",
+   "title": "12 Illinois Ghost Towns You’re Not Supposed to Know About!!",
+   "kind": "long",
+   "published": "2026-04-28",
+   "url": "https://www.youtube.com/watch?v=f04r5CCC7qY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 602.8,
+  "y": 280.6,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "il"
+ },
+ "mapState": "il"
+}

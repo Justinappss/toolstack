@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "relay-maryland",
+ "name": "Relay",
+ "state": "Maryland",
+ "region": "Baltimore County",
+ "kind": "town",
+ "summary": "B&O junction town built around the 1835 Thomas Viaduct, which still carries trains though the town has vanished.",
+ "landmarks": [
+  "Thomas Viaduct",
+  "Viaduct Hotel",
+  "post office"
+ ],
+ "themes": [
+  "railroad town",
+  "Civil War"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 829.8,
+  "y": 250.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "forest-city-minnesota",
+ "name": "Forest City",
+ "state": "Minnesota",
+ "region": "Meeker County",
+ "kind": "town",
+ "summary": "Former county seat bypassed by the railroad in 1869; the seat moved to Litchfield, and the site is unmarked farmland.",
+ "landmarks": [
+  "Meeker County courthouse site"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "county seat loss"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 520.1,
+  "y": 154.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

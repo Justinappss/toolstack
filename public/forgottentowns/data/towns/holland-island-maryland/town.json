@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "holland-island-maryland",
+ "name": "Holland Island",
+ "state": "Maryland",
+ "region": "Dorchester County",
+ "kind": "town",
+ "summary": "Chesapeake island town of 360 eroded away; Stephen White's 15-year fight to save the last house ended in 2010.",
+ "landmarks": [
+  "last standing house",
+  "church",
+  "school",
+  "'Forget-Me-Not' gravestone"
+ ],
+ "themes": [
+  "isolated town",
+  "drowned town",
+  "erosion"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 835.8,
+  "y": 266.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

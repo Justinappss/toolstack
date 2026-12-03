@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "bagby-california",
+ "name": "Bagby",
+ "state": "California",
+ "region": "Mariposa County",
+ "kind": "town",
+ "summary": "Named only in the description list; the supplied text has no details.",
+ "landmarks": [],
+ "themes": [],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 88.4,
+  "y": 270.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

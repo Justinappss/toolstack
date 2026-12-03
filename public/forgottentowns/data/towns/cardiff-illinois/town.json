@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "cardiff-illinois",
+ "name": "Cardiff",
+ "state": "Illinois",
+ "region": "Livingston County",
+ "kind": "town",
+ "summary": "Coal boomtown where a 1903 explosion sealed three miners underground; 80+ buildings were moved to Kankakee as White City.",
+ "landmarks": [
+  "mine waste hills",
+  "historical marker",
+  "White City neighborhood (Kankakee)"
+ ],
+ "themes": [
+  "coal town",
+  "boomtown",
+  "disaster",
+  "moved town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "f04r5CCC7qY",
+   "title": "12 Illinois Ghost Towns You’re Not Supposed to Know About!!",
+   "kind": "long",
+   "published": "2026-04-28",
+   "url": "https://www.youtube.com/watch?v=f04r5CCC7qY",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 620.0,
+  "y": 244.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "il"
+ },
+ "mapState": "il"
+}

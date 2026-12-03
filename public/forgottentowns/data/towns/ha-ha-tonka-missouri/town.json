@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "ha-ha-tonka-missouri",
+ "name": "Ha Ha Tonka",
+ "state": "Missouri",
+ "region": "Camden County",
+ "kind": "town",
+ "summary": "European-style castle whose builder died in a 1906 car accident; it became a hotel and burned in 1968.",
+ "landmarks": [
+  "castle ruins",
+  "water tower",
+  "carriage house",
+  "natural spring",
+  "cave system"
+ ],
+ "themes": [
+  "fire",
+  "resort town",
+  "castle"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 552.8,
+  "y": 311.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "gary-west-virginia",
+ "name": "Gary",
+ "state": "West Virginia",
+ "region": "McDowell County",
+ "kind": "town",
+ "summary": "US Steel built 12 towns for 15,000 people, then shut them within 12 months; unemployment hit 90% by 1983.",
+ "landmarks": [
+  "company office",
+  "McDowell Country Club golf course",
+  "bowling alley",
+  "movie theater",
+  "schools and churches"
+ ],
+ "themes": [
+  "coal town",
+  "company town",
+  "ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "48kSTPR8E80",
+   "title": "10 Abandoned Places in West Virginia I Bet You Don't Know",
+   "kind": "long",
+   "published": "2026-03-20",
+   "url": "https://www.youtube.com/watch?v=48kSTPR8E80",
+   "scope": "compilation"
+  },
+  {
+   "id": "ogC8-mAwRYM",
+   "title": "The US Steel Empire That Shut Down 12 Towns in 12 Months 📉 #Shorts",
+   "kind": "short",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=ogC8-mAwRYM",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 741.0,
+  "y": 300.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "wv"
+ },
+ "mapState": "wv"
+}

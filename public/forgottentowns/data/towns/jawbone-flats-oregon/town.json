@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "jawbone-flats-oregon",
+ "name": "Jawbone Flats",
+ "state": "Oregon",
+ "region": "Marion County",
+ "kind": "town",
+ "summary": "Abandoned mining camp that helped win a 26-year fight to protect the Opal Creek old-growth forest.",
+ "landmarks": [
+  "mining cabins",
+  "wilderness education center",
+  "Opal Creek watershed"
+ ],
+ "themes": [
+  "mining town",
+  "preserved/living ghost town",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "V35hoReabNc",
+   "title": "12 Forgotten Oregon Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-13",
+   "url": "https://www.youtube.com/watch?v=V35hoReabNc",
+   "scope": "compilation"
+  },
+  {
+   "id": "RsTiry70vII",
+   "title": "12 Oregon Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "live",
+   "published": "2026-08-25",
+   "url": "https://www.youtube.com/watch?v=RsTiry70vII",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 88.6,
+  "y": 102.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "or"
+ },
+ "mapState": "or"
+}

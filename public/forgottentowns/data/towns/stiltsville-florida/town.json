@@ -1,0 +1,75 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "stiltsville-florida",
+ "name": "Stiltsville",
+ "state": "Florida",
+ "region": "Miami-Dade County",
+ "kind": "town",
+ "summary": "Lawless stilt-house community in Biscayne Bay a mile off Miami; seven houses saved as landmarks after a 2003 deal.",
+ "landmarks": [
+  "Quarter Deck Club",
+  "seven stilt houses",
+  "Crawfish Eddie Walker's barge",
+  "gambling dens",
+  "private clubs"
+ ],
+ "themes": [
+  "crime/lawless",
+  "hurricane/storm",
+  "national-park",
+  "drowned town",
+  "offshore"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "hggWOXSjfLw",
+   "title": "12 Florida Ghost Towns I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-05-18",
+   "url": "https://www.youtube.com/watch?v=hggWOXSjfLw",
+   "scope": "compilation"
+  },
+  {
+   "id": "BhPS5YxLOhY",
+   "title": "The Lawless Town Built OVER the Ocean 🌊🏠 #Florida #GhostTown #Shorts",
+   "kind": "short",
+   "published": "2026-09-21",
+   "url": "https://www.youtube.com/watch?v=BhPS5YxLOhY",
+   "scope": "single"
+  },
+  {
+   "id": "R_QIsPR_zLw",
+   "title": "The 36 Ghost Towns That Time Forgot: 24/7 Live Stream Event",
+   "kind": "live",
+   "published": "2026-09-25",
+   "url": "https://www.youtube.com/watch?v=R_QIsPR_zLw",
+   "scope": "live-loop"
+  },
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "fGMsP0ugc0k",
+   "title": "America’s Restricted Ghost Towns They Don’t Want You to Find ⚠️ (LIVE 24/7)",
+   "kind": "live",
+   "published": "2026-10-19",
+   "url": "https://www.youtube.com/watch?v=fGMsP0ugc0k",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": 797.6,
+  "y": 546.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "fl"
+ },
+ "mapState": "fl"
+}

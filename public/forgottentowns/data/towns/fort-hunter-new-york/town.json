@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "fort-hunter-new-york",
+ "name": "Fort Hunter",
+ "state": "New York",
+ "region": "Montgomery County",
+ "kind": "town",
+ "summary": "Remains of all three Erie Canal versions sit together beside the Mohawk River.",
+ "landmarks": [
+  "weigh lock building",
+  "guard locks",
+  "Schoharie Creek aqueduct",
+  "canal prism"
+ ],
+ "themes": [
+  "Erie Canal",
+  "canal town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "QTuVcb7gwmc",
+   "title": "13 Upstate New York Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-06-22",
+   "url": "https://www.youtube.com/watch?v=QTuVcb7gwmc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 840.1,
+  "y": 165.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

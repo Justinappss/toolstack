@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "tombstone-arizona",
+ "name": "Tombstone",
+ "state": "Arizona",
+ "region": "Cochise County",
+ "kind": "town",
+ "summary": "Famous gunfight actually happened on a Fremont Street lot, not the OK Corral; the Bird Cage still shows bullet holes.",
+ "landmarks": [
+  "Bird Cage Theatre",
+  "OK Corral",
+  "Fremont Street vacant lot",
+  "eight-year poker table"
+ ],
+ "themes": [
+  "mining town",
+  "crime/lawless",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 235.1,
+  "y": 417.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

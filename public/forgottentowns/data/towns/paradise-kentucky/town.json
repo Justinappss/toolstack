@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "paradise-kentucky",
+ "name": "Paradise",
+ "state": "Kentucky",
+ "region": "Muhlenberg County",
+ "kind": "town",
+ "summary": "Green River town coated in power-plant soot and bulldozed in 1967; immortalized in John Prine's song 'Paradise'.",
+ "landmarks": [
+  "McDougal Cemetery",
+  "TVA coal-fired power plant",
+  "cooling towers",
+  "ferry landing"
+ ],
+ "themes": [
+  "coal town",
+  "power plant"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 647.5,
+  "y": 335.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

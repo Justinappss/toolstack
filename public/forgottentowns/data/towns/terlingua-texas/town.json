@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "terlingua-texas",
+ "name": "Terlingua",
+ "state": "Texas",
+ "region": "Brewster County",
+ "kind": "town",
+ "summary": "Big Bend quicksilver company town worked mostly by Mexican and Mexican-American families; collapsed after WWII and is now tourist ruins.",
+ "landmarks": [
+  "Chisos Mining Company",
+  "company store",
+  "school",
+  "church",
+  "chili cook-off",
+  "cemetery with handmade crosses"
+ ],
+ "themes": [
+  "mining town",
+  "company town",
+  "mercury",
+  "mercury mining"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "PczCb0nRCHY",
+   "title": "Texas Ghost Towns: 12 Places That Don't Exist Anymore",
+   "kind": "long",
+   "published": "2026-03-05",
+   "url": "https://www.youtube.com/watch?v=PczCb0nRCHY",
+   "scope": "compilation"
+  },
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 358.9,
+  "y": 489.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "tx"
+ },
+ "mapState": "tx"
+}

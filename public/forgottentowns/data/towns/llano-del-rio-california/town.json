@@ -1,0 +1,49 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "llano-del-rio-california",
+ "name": "Llano del Rio",
+ "state": "California",
+ "region": "Los Angeles County",
+ "kind": "town",
+ "summary": "Job Harriman's 1914 socialist desert colony of 1,000 that failed without water; its ruins stand along Highway 138.",
+ "landmarks": [
+  "stone ruins",
+  "hotel",
+  "print shop",
+  "sawmill",
+  "Big Rock Creek",
+  "stone silo"
+ ],
+ "themes": [
+  "utopian/religious colony",
+  "water shortage"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "X9BOTlF_MxE",
+   "title": "13 Secret California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-02-22",
+   "url": "https://www.youtube.com/watch?v=X9BOTlF_MxE",
+   "scope": "compilation"
+  },
+  {
+   "id": "nLDgQEDm5j4",
+   "title": "12 Forgotten California Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-05-16",
+   "url": "https://www.youtube.com/watch?v=nLDgQEDm5j4",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 99.8,
+  "y": 348.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "ca"
+ },
+ "mapState": "ca"
+}

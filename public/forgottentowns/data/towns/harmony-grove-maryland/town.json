@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "harmony-grove-maryland",
+ "name": "Harmony Grove",
+ "state": "Maryland",
+ "region": "Frederick County",
+ "kind": "town",
+ "summary": "Mill hamlet left empty for 50 years, then largely demolished for a 1960s highway; the 1878 church still holds services.",
+ "landmarks": [
+  "1878 stone church",
+  "Spring Bank Inn",
+  "grist mill"
+ ],
+ "themes": [
+  "mill town",
+  "highway demolition"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 808.9,
+  "y": 245.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

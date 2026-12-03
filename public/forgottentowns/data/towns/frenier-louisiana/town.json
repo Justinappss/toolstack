@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "frenier-louisiana",
+ "name": "Frenier",
+ "state": "Louisiana",
+ "region": "St. John the Baptist Parish",
+ "kind": "town",
+ "summary": "The 1915 hurricane struck during healer Julia Brown's funeral; the voodoo-curse version was invented in 2015.",
+ "landmarks": [
+  "railroad depot",
+  "cemetery"
+ ],
+ "themes": [
+  "hurricane/storm",
+  "disaster",
+  "folklore"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 602.3,
+  "y": 484.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "claiborne-alabama",
+ "name": "Claiborne",
+ "state": "Alabama",
+ "region": "Monroe County",
+ "kind": "town",
+ "summary": "Largest city in South Alabama at 5,000, hit by yellow fever and cholera; no original structure remains on the site.",
+ "landmarks": [
+  "Masonic lodge (moved to Perdue Hill)",
+  "mansion (moved to Perdue Hill)",
+  "steamboat landings"
+ ],
+ "themes": [
+  "epidemic/disease",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "EdIGphQum-Q",
+   "title": "13 Alabama Ghost Towns They Don’t Want You to Find!!",
+   "kind": "long",
+   "published": "2026-03-22",
+   "url": "https://www.youtube.com/watch?v=EdIGphQum-Q",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 658.4,
+  "y": 448.4,
+  "precision": "county",
+  "note": null,
+  "state_id": "al"
+ },
+ "mapState": "al"
+}

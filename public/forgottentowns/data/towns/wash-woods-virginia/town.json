@@ -1,0 +1,58 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "wash-woods-virginia",
+ "name": "Wash Woods",
+ "state": "Virginia",
+ "region": "Virginia Beach (False Cape State Park)",
+ "kind": "town",
+ "summary": "Founded by 1879 Vandalia shipwreck survivors using the wreck's timber; the 1933 hurricane forced it abandoned, leaving a lone steeple.",
+ "landmarks": [
+  "Vandalia shipwreck",
+  "brick church steeple",
+  "cemetery",
+  "school",
+  "post office"
+ ],
+ "themes": [
+  "hurricane/storm",
+  "isolated town",
+  "disaster",
+  "shipwreck"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "cD2UivR-efc",
+   "title": "A Shipwreck Built This Virginia Town — A Hurricane Erased It #shorts",
+   "kind": "short",
+   "published": "2026-08-29",
+   "url": "https://www.youtube.com/watch?v=cD2UivR-efc",
+   "scope": "single"
+  },
+  {
+   "id": "wA0TXzCds-Y",
+   "title": "🔴 LIVE 24/7: 24 Forgotten Ghost Towns in Michigan & North Carolina | Full History Documentary",
+   "kind": "live",
+   "published": "2026-09-19",
+   "url": "https://www.youtube.com/watch?v=wA0TXzCds-Y",
+   "scope": "live-loop"
+  },
+  {
+   "id": "jMcmN1K983I",
+   "title": "12 Ghost Towns in Virginia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-10-09",
+   "url": "https://www.youtube.com/watch?v=jMcmN1K983I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 815.5,
+  "y": 308.2,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

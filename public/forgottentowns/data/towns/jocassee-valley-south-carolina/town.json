@@ -1,0 +1,47 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "jocassee-valley-south-carolina",
+ "name": "Jocassee Valley",
+ "state": "South Carolina",
+ "region": "Oconee County",
+ "kind": "town",
+ "summary": "Cherokee name meaning 'place of the lost one'; the description calls it a 300-foot drowned valley; the chapter title says residents were never told.",
+ "landmarks": [
+  "Attaculla Lodge",
+  "Mount Carmel Baptist Cemetery",
+  "white picket fence",
+  "Lake Jocassee"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  },
+  {
+   "id": "FVI0nk-yn94",
+   "title": "Why Is There A Church 130ft Underwater? 🪦 #Shorts",
+   "kind": "short",
+   "published": "2026-10-08",
+   "url": "https://www.youtube.com/watch?v=FVI0nk-yn94",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 728.6,
+  "y": 369.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

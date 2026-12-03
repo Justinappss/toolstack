@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "tremont-tennessee",
+ "name": "Tremont",
+ "state": "Tennessee",
+ "region": "Sevier County",
+ "kind": "town",
+ "summary": "Logging camp that kept cutting old-growth trees inside the national park until 1938, four years after it opened.",
+ "landmarks": [
+  "CCC camp ruins",
+  "chimney",
+  "fire hydrant",
+  "Great Smoky Mountains Institute",
+  "skidder cables"
+ ],
+ "themes": [
+  "logging camp",
+  "national park displacement"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "pkbYcEGXakc",
+   "title": "9 Smoky Mountain Ghost Towns I Bet You Don’t Know Exist!!",
+   "kind": "long",
+   "published": "2026-04-03",
+   "url": "https://www.youtube.com/watch?v=pkbYcEGXakc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 704.3,
+  "y": 366.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

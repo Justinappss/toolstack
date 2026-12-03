@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "hanksville-utah",
+ "name": "Hanksville",
+ "state": "Utah",
+ "region": "where the Fremont and Muddy Rivers meet",
+ "kind": "town",
+ "summary": "Town of about 200 in Mars-like desert where NASA tested rover technology; Mars Desert Research Station nearby.",
+ "landmarks": [
+  "Mars Desert Research Station",
+  "Capitol Reef",
+  "Goblin Valley",
+  "Dirty Devil River"
+ ],
+ "themes": [
+  "isolated town",
+  "Mars analog"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 240.8,
+  "y": 246.2,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ut"
+ },
+ "mapState": "ut"
+}

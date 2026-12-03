@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "voree-wisconsin",
+ "name": "Voree",
+ "state": "Wisconsin",
+ "region": "Walworth County",
+ "kind": "town",
+ "summary": "James Strang's breakaway Mormon settlement, the 'Garden of Peace', built on claimed brass plates; Strang died here after being shot in 1856.",
+ "landmarks": [
+  "Mormon Road",
+  "stone temple foundation",
+  "river ferry",
+  "printing press"
+ ],
+ "themes": [
+  "utopian/religious colony"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "kG-k_9O1OTE",
+   "title": "13 Wisconsin REAL Ghost Towns You’ve Never Heard Of!!",
+   "kind": "long",
+   "published": "2026-03-19",
+   "url": "https://www.youtube.com/watch?v=kG-k_9O1OTE",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 617.1,
+  "y": 204.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "wi"
+ },
+ "mapState": "wi"
+}

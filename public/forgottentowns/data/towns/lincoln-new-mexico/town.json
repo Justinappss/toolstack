@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "lincoln-new-mexico",
+ "name": "Lincoln",
+ "state": "New Mexico",
+ "region": "Lincoln County",
+ "kind": "town",
+ "summary": "One-street town where Billy the Kid escaped the courthouse jail in 1881; his bullet hole remains behind Plexiglas.",
+ "landmarks": [
+  "Lincoln County Courthouse",
+  "bullet hole behind Plexiglas",
+  "17 original buildings"
+ ],
+ "themes": [
+  "crime/lawless",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "CFUT9L8ihdk",
+   "title": "13 WILD WEST Ghost Towns You Didn’t Know Still Exist!!",
+   "kind": "long",
+   "published": "2026-04-10",
+   "url": "https://www.youtube.com/watch?v=CFUT9L8ihdk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 325.5,
+  "y": 399.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "nm"
+ },
+ "mapState": "nm"
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "brown-station-new-york",
+ "name": "Brown Station",
+ "state": "New York",
+ "region": "Catskill Mountains",
+ "kind": "town",
+ "summary": "Catskill community bought out, demolished and flooded under New York City's Catskill reservoir system.",
+ "landmarks": [
+  "Ashokan Reservoir",
+  "cemeteries"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5cnP5we0-M",
+   "title": "NYC Flooded Their Towns for Drinking Water 💧",
+   "kind": "short",
+   "published": "2026-08-22",
+   "url": "https://www.youtube.com/watch?v=O5cnP5we0-M",
+   "scope": "single"
+  }
+ ],
+ "geo": {
+  "x": 838.8,
+  "y": 150.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ny"
+ },
+ "mapState": "ny"
+}

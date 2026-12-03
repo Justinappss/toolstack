@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "picher-oklahoma",
+ "name": "Picher",
+ "state": "Oklahoma",
+ "region": "Ottawa County",
+ "kind": "town",
+ "summary": "Toxic mine water poisoned children, a 2008 tornado hit, and the government bought residents out; officially gone by 2009.",
+ "landmarks": [
+  "mine waste piles",
+  "water tower"
+ ],
+ "themes": [
+  "mining town",
+  "disaster",
+  "toxic contamination"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 518.0,
+  "y": 338.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

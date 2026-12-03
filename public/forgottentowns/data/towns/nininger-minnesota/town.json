@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "nininger-minnesota",
+ "name": "Nininger",
+ "state": "Minnesota",
+ "region": "Dakota County",
+ "kind": "town",
+ "summary": "Ignatius Donnelly's promoted river city of nearly 1,000; collapsed after the Panic of 1857 and the railroad choosing Hastings.",
+ "landmarks": [
+  "two markers",
+  "Ignatius Donnelly's mansion (torn down)",
+  "Mississippi River"
+ ],
+ "themes": [
+  "boomtown",
+  "bypassed by railroad",
+  "land speculation"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 543.1,
+  "y": 164.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

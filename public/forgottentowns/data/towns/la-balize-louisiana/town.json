@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "la-balize-louisiana",
+ "name": "La Balize",
+ "state": "Louisiana",
+ "region": "Plaquemines Parish",
+ "kind": "town",
+ "summary": "1699 river-pilot town at the Mississippi mouth, repeatedly wrecked by hurricanes; oldest French settlement in Louisiana.",
+ "landmarks": [
+  "62-ft wooden tower",
+  "rusted iron tomb"
+ ],
+ "themes": [
+  "hurricane/storm",
+  "disaster",
+  "river-pilot town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 619.5,
+  "y": 498.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

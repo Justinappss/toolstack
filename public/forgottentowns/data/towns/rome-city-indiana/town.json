@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "rome-city-indiana",
+ "name": "Rome City",
+ "state": "Indiana",
+ "region": "Noble County",
+ "kind": "town",
+ "summary": "Sylvan Lake town bought out for a state park; only novelist Gene Stratton-Porter's house and the cemetery remain.",
+ "landmarks": [
+  "Gene Stratton-Porter house",
+  "cemetery",
+  "Sylvan Lake"
+ ],
+ "themes": [
+  "resort town",
+  "military/government seizure"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 670.3,
+  "y": 227.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "harrisburg-ohio",
+ "name": "Harrisburg",
+ "state": "Ohio",
+ "region": "Pickaway County",
+ "kind": "town",
+ "summary": "Scioto River village that lost the 1812 state capital choice to Columbus, whose land speculators offered the statehouse site.",
+ "landmarks": [
+  "historical marker",
+  "main street"
+ ],
+ "themes": [
+  "lost-capital-bid",
+  "stagecoach-stop"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UlOzUTNATo0",
+   "title": "12 Forgotten Ohio Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-06-05",
+   "url": "https://www.youtube.com/watch?v=UlOzUTNATo0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 714.6,
+  "y": 261.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "oh"
+ },
+ "mapState": "oh"
+}

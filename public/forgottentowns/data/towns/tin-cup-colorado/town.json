@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "tin-cup-colorado",
+ "name": "Tin Cup",
+ "state": "Colorado",
+ "region": "Gunnison County",
+ "kind": "town",
+ "summary": "Formerly Virginia City; three marshals were shot dead in two years; its cemetery is divided by religion and murder victims.",
+ "landmarks": [
+  "four-section cemetery"
+ ],
+ "themes": [
+  "mining town",
+  "crime/lawless"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "qIt8IPOYUzc",
+   "title": "14 Forgotten Colorado Ghost Towns Frozen in Time",
+   "kind": "long",
+   "published": "2026-10-22",
+   "url": "https://www.youtube.com/watch?v=qIt8IPOYUzc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 299.5,
+  "y": 285.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "co"
+ },
+ "mapState": "co"
+}

@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "hamburg-south-carolina",
+ "name": "Hamburg",
+ "state": "South Carolina",
+ "region": "Aiken County",
+ "kind": "town",
+ "summary": "Railroad terminus rebuilt by freedmen after the Civil War; the 1876 killings of militiamen led to its charter being repealed, and 1929 floods finished it.",
+ "landmarks": [
+  "South Carolina Canal and Railroad terminus",
+  "golf course",
+  "monument to the one white man killed"
+ ],
+ "themes": [
+  "railroad town",
+  "racial/Black history",
+  "massacre"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "dBu9SJ9uPl0",
+   "title": "13 South Carolina Places I Bet You Didn't Know Exist!!!",
+   "kind": "long",
+   "published": "2026-03-14",
+   "url": "https://www.youtube.com/watch?v=dBu9SJ9uPl0",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 758.1,
+  "y": 392.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "sc"
+ },
+ "mapState": "sc"
+}

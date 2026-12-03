@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "monocacy-maryland",
+ "name": "Monocacy",
+ "state": "Maryland",
+ "region": "Frederick County",
+ "kind": "town",
+ "summary": "Oldest European settlement in western Maryland (c.1725); its physical location has never been confirmed.",
+ "landmarks": [
+  "trading post",
+  "mill",
+  "ferry crossing"
+ ],
+ "themes": [
+  "lost location"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "FOnzijSr_es",
+   "title": "12 Maryland Ghost Towns You Were NEVER Meant to Find!!",
+   "kind": "long",
+   "published": "2026-05-11",
+   "url": "https://www.youtube.com/watch?v=FOnzijSr_es",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 820.0,
+  "y": 247.2,
+  "precision": "county",
+  "note": null,
+  "state_id": "md"
+ },
+ "mapState": "md"
+}

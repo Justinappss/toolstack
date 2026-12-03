@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "piedmont-wyoming",
+ "name": "Piedmont",
+ "state": "Wyoming",
+ "region": "southwestern Wyoming",
+ "kind": "town",
+ "summary": "'Hell on wheels' railroad town where unpaid workers took Thomas Durant hostage in 1869; beehive charcoal kilns remain.",
+ "landmarks": [
+  "three stone charcoal kilns",
+  "pioneer cemetery",
+  "wooden homes"
+ ],
+ "themes": [
+  "railroad town",
+  "crime/lawless",
+  "bypassed by railroad"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "7ggwmuFDeUI",
+   "title": "13 Forgotten Wyoming Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-09-10",
+   "url": "https://www.youtube.com/watch?v=7ggwmuFDeUI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 327.8,
+  "y": 200.0,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

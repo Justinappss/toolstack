@@ -1,0 +1,51 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "blue-heron-kentucky",
+ "name": "Blue Heron",
+ "state": "Kentucky",
+ "region": "McCreary County",
+ "kind": "town",
+ "summary": "Stearns coal camp with no road in, closed in 1962; the Park Service rebuilt it as open metal 'ghost structures'.",
+ "landmarks": [
+  "Mine 18",
+  "ghost structures",
+  "company railroad",
+  "one-room school",
+  "steel-frame ghost buildings",
+  "company store outline"
+ ],
+ "themes": [
+  "coal town",
+  "company town",
+  "isolated town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "gELufUoh_CQ",
+   "title": "12 Kentucky Ghost Towns You Won’t Believe Are Still There!",
+   "kind": "long",
+   "published": "2026-03-29",
+   "url": "https://www.youtube.com/watch?v=gELufUoh_CQ",
+   "scope": "compilation"
+  },
+  {
+   "id": "9PMG2_W29Po",
+   "title": "12 Appalachia Ghost Towns I Bet You Don't Know EXIST!!",
+   "kind": "long",
+   "published": "2026-04-18",
+   "url": "https://www.youtube.com/watch?v=9PMG2_W29Po",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 687.5,
+  "y": 327.1,
+  "precision": "county",
+  "note": null,
+  "state_id": "ky"
+ },
+ "mapState": "ky"
+}

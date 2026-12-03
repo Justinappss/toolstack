@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "new-harmony-indiana",
+ "name": "New Harmony",
+ "state": "Indiana",
+ "region": "Posey County",
+ "kind": "town",
+ "summary": "Abandoned by two utopias, Rapp's Harmonists and Robert Owen's experiment; left the first free public school and kindergarten.",
+ "landmarks": [
+  "180+ Harmonist structures",
+  "vineyards",
+  "textile mills"
+ ],
+ "themes": [
+  "utopian/religious colony"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "lkpMgvMBCxI",
+   "title": "12 Indiana Ghost Towns You’re Not Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-05-15",
+   "url": "https://www.youtube.com/watch?v=lkpMgvMBCxI",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 636.8,
+  "y": 306.6,
+  "precision": "county",
+  "note": null,
+  "state_id": "in"
+ },
+ "mapState": "in"
+}

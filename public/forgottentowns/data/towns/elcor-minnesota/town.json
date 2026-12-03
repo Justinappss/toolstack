@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "elcor-minnesota",
+ "name": "Elcor",
+ "state": "Minnesota",
+ "region": "St. Louis County",
+ "kind": "town",
+ "summary": "Iron Range town of about 900 on company land, ordered out in 1955 for a strip mine; ore was dumped on its roads.",
+ "landmarks": [
+  "Corsica mine",
+  "school",
+  "hotel",
+  "tennis courts",
+  "rusted fire hydrant"
+ ],
+ "themes": [
+  "mining town",
+  "company town",
+  "demolished for mine"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 550.0,
+  "y": 99.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

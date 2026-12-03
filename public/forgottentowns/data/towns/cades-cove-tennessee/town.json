@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "cades-cove-tennessee",
+ "name": "Cades Cove",
+ "state": "Tennessee",
+ "region": "Blount County",
+ "kind": "town",
+ "summary": "Two million visitors a year drive through farms condemned for the national park; last residents left by the early 1940s.",
+ "landmarks": [
+  "cable mill",
+  "white steeple churches",
+  "barns",
+  "homesteads",
+  "Primitive Baptist Church",
+  "gristmill"
+ ],
+ "themes": [
+  "military/government seizure",
+  "preserved/living ghost town",
+  "national park displacement"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "UA3B8MN5UrI",
+   "title": "12 Tennessee Places You Were NEVER Meant to Find",
+   "kind": "long",
+   "published": "2026-03-10",
+   "url": "https://www.youtube.com/watch?v=UA3B8MN5UrI",
+   "scope": "compilation"
+  },
+  {
+   "id": "pkbYcEGXakc",
+   "title": "9 Smoky Mountain Ghost Towns I Bet You Don’t Know Exist!!",
+   "kind": "long",
+   "published": "2026-04-03",
+   "url": "https://www.youtube.com/watch?v=pkbYcEGXakc",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 710.7,
+  "y": 350.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "tn"
+ },
+ "mapState": "tn"
+}

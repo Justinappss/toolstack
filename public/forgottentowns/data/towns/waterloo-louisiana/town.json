@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "waterloo-louisiana",
+ "name": "Waterloo",
+ "state": "Louisiana",
+ "region": "Pointe Coupee Parish",
+ "kind": "town",
+ "summary": "River port wrecked by the 1884 flood then burned by arsonists; subdivisions now sit on the buried town.",
+ "landmarks": [
+  "waterfront",
+  "buried bricks and iron hardware"
+ ],
+ "themes": [
+  "disaster",
+  "fire",
+  "river port"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "yxoiGQrwtas",
+   "title": "13 Forgotten Louisiana Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-21",
+   "url": "https://www.youtube.com/watch?v=yxoiGQrwtas",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 577.2,
+  "y": 475.7,
+  "precision": "county",
+  "note": null,
+  "state_id": "la"
+ },
+ "mapState": "la"
+}

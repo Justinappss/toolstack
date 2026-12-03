@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "old-shawneetown-illinois",
+ "books": [
+  {
+   "id": "old-shawneetown-illinois-01",
+   "title": "The Story of Old Shawneetown",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "burgundy",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "old-shawneetown-illinois-02",
+   "title": "Walking Main Street in Old Shawneetown",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "river"
+   }
+  },
+  {
+   "id": "old-shawneetown-illinois-03",
+   "title": "Voices of Old Shawneetown",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "church"
+   }
+  }
+ ]
+}

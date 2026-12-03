@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "hyder-alaska",
+ "name": "Hyder",
+ "state": "Alaska",
+ "region": "end of the Portland Canal",
+ "kind": "town",
+ "summary": "Reachable by road only through Canada; uses Canadian currency and has no US customs checkpoint.",
+ "landmarks": [
+  "road through Stewart, British Columbia",
+  "Fish Creek bear viewing platform",
+  "local bar (getting Hyderized)"
+ ],
+ "themes": [
+  "isolated town",
+  "border enclave"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 161.1,
+  "y": 500.1,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

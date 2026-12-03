@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "mccarthy-alaska",
+ "name": "McCarthy",
+ "state": "Alaska",
+ "region": "Wrangell-St. Elias National Park",
+ "kind": "town",
+ "summary": "Off-grid town of 40-60 beside the abandoned Kennecott mine; cars can't cross the river footbridge, so visitors walk in.",
+ "landmarks": [
+  "Kennecott copper mine",
+  "hand-pulled tram",
+  "footbridge",
+  "Kennecott River"
+ ],
+ "themes": [
+  "mining town",
+  "isolated town",
+  "preserved/living ghost town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 166.7,
+  "y": 479.9,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}

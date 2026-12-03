@@ -1,0 +1,37 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "shackleford-banks-state-not-named",
+ "name": "Shackleford Banks",
+ "state": null,
+ "region": null,
+ "kind": "town",
+ "summary": "The Sanriyako hurricane of August 17, 1899 put the entire island underwater, washing houses off foundations.",
+ "landmarks": [
+  "cemetery",
+  "wells"
+ ],
+ "themes": [
+  "hurricane/storm",
+  "isolated town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  }
+ ],
+ "geo": {
+  "x": null,
+  "y": null,
+  "precision": "none",
+  "note": "State not named in the source video; listed but not pinned.",
+  "state_id": null
+ },
+ "mapState": null
+}

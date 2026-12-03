@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "tangier-island-virginia",
+ "name": "Tangier Island",
+ "state": "Virginia",
+ "region": "Chesapeake Bay",
+ "kind": "town",
+ "summary": "Crabbing island that has lost two-thirds of its land since 1850; residents keep an old dialect and refuse relocation.",
+ "landmarks": [
+  "Crisfield ferry",
+  "crabbing docks",
+  "painted wooden homes",
+  "golf carts"
+ ],
+ "themes": [
+  "isolated town",
+  "erosion"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 787.8,
+  "y": 296.5,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "va"
+ },
+ "mapState": "va"
+}

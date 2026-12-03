@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "woodville-oklahoma",
+ "name": "Woodville",
+ "state": "Oklahoma",
+ "region": "Marshall County",
+ "kind": "town",
+ "summary": "Drowned by Lake Texoma in 1944; resurfaced briefly in the 2011 drought before going under again.",
+ "landmarks": [
+  "cemetery headstones",
+  "school foundation",
+  "Denison Dam",
+  "Lake Texoma"
+ ],
+ "themes": [
+  "flooded/reservoir",
+  "drowned town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "OS2BqmzPplM",
+   "title": "13 Oklahoma Ghost Towns You’re Not Supposed to See!!",
+   "kind": "long",
+   "published": "2026-04-01",
+   "url": "https://www.youtube.com/watch?v=OS2BqmzPplM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 483.3,
+  "y": 401.3,
+  "precision": "county",
+  "note": null,
+  "state_id": "ok"
+ },
+ "mapState": "ok"
+}

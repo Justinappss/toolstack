@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "miner-s-delight-wyoming",
+ "name": "Miner's Delight",
+ "state": "Wyoming",
+ "region": "Fremont County",
+ "kind": "town",
+ "summary": "Originally Hamilton City, renamed by a miner after one rich strike; a few leaning cabins remain.",
+ "landmarks": [
+  "weathered cabins",
+  "post office",
+  "saloons",
+  "small hotel"
+ ],
+ "themes": [
+  "mining town",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "mWlHKcaL-xg",
+   "title": "12 Forgotten Yellowstone Ghost Towns They Don't Want You To Find!!",
+   "kind": "long",
+   "published": "2026-04-23",
+   "url": "https://www.youtube.com/watch?v=mWlHKcaL-xg",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 285.8,
+  "y": 186.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "wy"
+ },
+ "mapState": "wy"
+}

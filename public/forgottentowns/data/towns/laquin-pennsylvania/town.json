@@ -1,0 +1,50 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "laquin-pennsylvania",
+ "name": "Laquin",
+ "state": "Pennsylvania",
+ "region": "Bradford County, Towanda Creek",
+ "kind": "town",
+ "summary": "Founded in 1902 by Central Pennsylvania Lumber Company to cut virgin hemlock; over 2,000 workers and families settled there.",
+ "landmarks": [
+  "sawmill",
+  "hub factory",
+  "chemical plant",
+  "brick kilns",
+  "stone engine foundations"
+ ],
+ "themes": [
+  "logging",
+  "ghost town",
+  "company town",
+  "boomtown"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "VMs3FLTzxmU",
+   "title": "America's Lost Ruins & Submerged Cities: 24/7 Live Stream (PA • FL • NC)",
+   "kind": "live",
+   "published": "2026-09-30",
+   "url": "https://www.youtube.com/watch?v=VMs3FLTzxmU",
+   "scope": "live-loop"
+  },
+  {
+   "id": "IgROU5kEOYM",
+   "title": "12 Forgotten Pennsylvania Ghost Towns They Don't Want You To Find",
+   "kind": "long",
+   "published": "2026-10-06",
+   "url": "https://www.youtube.com/watch?v=IgROU5kEOYM",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 804.4,
+  "y": 195.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "pa"
+ },
+ "mapState": "pa"
+}

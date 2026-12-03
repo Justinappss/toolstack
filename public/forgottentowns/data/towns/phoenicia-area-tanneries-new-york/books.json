@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "town": "phoenicia-area-tanneries-new-york",
+ "books": [
+  {
+   "id": "phoenicia-area-tanneries-new-york-01",
+   "title": "The Story of Phoenicia Area Tanneries",
+   "subtitle": "A history e-book (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "crimson",
+    "motif": "emblem"
+   }
+  },
+  {
+   "id": "phoenicia-area-tanneries-new-york-02",
+   "title": "Walking Main Street in Phoenicia Area Tanneries",
+   "subtitle": "A reading companion (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "amber",
+    "motif": "church"
+   }
+  },
+  {
+   "id": "phoenicia-area-tanneries-new-york-03",
+   "title": "Voices of Phoenicia Area Tanneries",
+   "subtitle": "Memories and local stories (placeholder)",
+   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
+   "placeholder": true,
+   "price": null,
+   "status": "coming-soon",
+   "cover": {
+    "style": "svg",
+    "palette": "gold",
+    "motif": "emblem"
+   }
+  }
+ ]
+}

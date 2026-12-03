@@ -1,0 +1,41 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "sunbury-georgia",
+ "name": "Sunbury",
+ "state": "Georgia",
+ "region": "Liberty County",
+ "kind": "town",
+ "summary": "'Athens of Georgia' port burned by the British in 1778 and 1779; harbor silted and the railroad bypassed it.",
+ "landmarks": [
+  "Fort Morris earthworks",
+  "cemetery",
+  "wharf",
+  "academy"
+ ],
+ "themes": [
+  "ghost town",
+  "fire",
+  "bypassed by railroad",
+  "Revolutionary War"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "a7pU0FYaO9I",
+   "title": "13 Ghost Towns in Georgia They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-05-22",
+   "url": "https://www.youtube.com/watch?v=a7pU0FYaO9I",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 766.4,
+  "y": 429.5,
+  "precision": "county",
+  "note": null,
+  "state_id": "ga"
+ },
+ "mapState": "ga"
+}

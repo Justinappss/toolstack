@@ -1,0 +1,36 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "clifton-city-missouri",
+ "name": "Clifton City",
+ "state": "Missouri",
+ "region": "Moniteau County",
+ "kind": "town",
+ "summary": "Ordinary farming town abandoned after the railroad chose another route; only an unmarked cemetery of about 200 graves remains.",
+ "landmarks": [
+  "Clifton City cemetery"
+ ],
+ "themes": [
+  "bypassed by railroad",
+  "farming community"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 555.4,
+  "y": 297.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

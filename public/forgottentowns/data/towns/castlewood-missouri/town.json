@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "castlewood-missouri",
+ "name": "Castlewood",
+ "state": "Missouri",
+ "region": "St. Louis County",
+ "kind": "town",
+ "summary": "St. Louis's most popular resort, drawing 10,000 people on summer weekends, until the 1935 Meramec flood ended it.",
+ "landmarks": [
+  "stone resort ruins",
+  "Meramec River beach",
+  "Castlewood State Park",
+  "electric railway"
+ ],
+ "themes": [
+  "resort town",
+  "disaster",
+  "flood"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Ih-ii_Y1Ljk",
+   "title": "12 Missouri Ghost Towns No One Was Supposed to Find!!",
+   "kind": "long",
+   "published": "2026-06-07",
+   "url": "https://www.youtube.com/watch?v=Ih-ii_Y1Ljk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 591.8,
+  "y": 296.0,
+  "precision": "county",
+  "note": null,
+  "state_id": "mo"
+ },
+ "mapState": "mo"
+}

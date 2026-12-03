@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "note": "The only non-ebook titles on this map. No prices are stored here; the preview must not show them.",
+  "items": [
+    {
+      "slug": "virginia-field-guide",
+      "title": "The Official Virginia Ghost Towns Field Guide & Highway Companion",
+      "short": "Virginia Field Guide",
+      "kind": "catalog",
+      "placement": "virginia",
+      "sid": "va",
+      "x": 792.0,
+      "y": 300.0,
+      "icon": "guide",
+      "effect": "guide",
+      "href": "https://forgottentowns.gumroad.com/l/virginia-ghost-towns-field-guide",
+      "cover": "assets/catalog/virginia-field-guide.png",
+      "cta": "Open the field guide",
+      "blurb": "A highway companion to Virginia's vanished places, covering the Tidewater coast, the Piedmont, the Blue Ridge, and Southwest coal country. Every town in the guide is real — the history of why it faded, what still stands, and how to get there.",
+      "where": "Virginia · companion to the e-book map"
+    },
+    {
+      "slug": "memory-lane-journal",
+      "title": "The Memory Lane Journal",
+      "subtitle": "A Guided Reminiscence & Cognitive Fitness Workbook",
+      "short": "Memory Lane Journal",
+      "kind": "catalog",
+      "placement": "compass",
+      "icon": "journal",
+      "effect": "lamp",
+      "href": "https://forgottentowns.gumroad.com/l/MemoryLaneJournal",
+      "cover": "assets/catalog/memory-lane-journal.png",
+      "cta": "Open the journal",
+      "blurb": "A quiet companion for your own forgotten places: guided pages to remember the landscapes of your youth, keep your mind sharp, and write down the stories you want the next generation to keep.",
+      "where": "Your own forgotten places · beside the compass rose"
+    }
+  ]
+}

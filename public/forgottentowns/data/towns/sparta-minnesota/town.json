@@ -1,0 +1,39 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "sparta-minnesota",
+ "name": "Sparta",
+ "state": "Minnesota",
+ "region": "St. Louis County",
+ "kind": "town",
+ "summary": "Iron ore was found beneath the town; buildings were moved 2 miles to Gilbert, and the town dissolved by vote in 1911.",
+ "landmarks": [
+  "Ely Lake",
+  "two railroad depots",
+  "school",
+  "main street"
+ ],
+ "themes": [
+  "moved town",
+  "mining town"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "O5o19MoARvo",
+   "title": "13 Ghost Towns in Minnesota You're Not Supposed to Know!",
+   "kind": "long",
+   "published": "2026-03-01",
+   "url": "https://www.youtube.com/watch?v=O5o19MoARvo",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 539.5,
+  "y": 97.9,
+  "precision": "county",
+  "note": null,
+  "state_id": "mn"
+ },
+ "mapState": "mn"
+}

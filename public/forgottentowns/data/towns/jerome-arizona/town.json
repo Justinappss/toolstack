@@ -1,0 +1,40 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "jerome-arizona",
+ "name": "Jerome",
+ "state": "Arizona",
+ "region": "Yavapai County",
+ "kind": "town",
+ "summary": "Mine blasting shook the hillside loose and the jail slid 200 feet; artists later revived the town.",
+ "landmarks": [
+  "sliding jail",
+  "United Verde mine",
+  "movie theater",
+  "J.C. Penney"
+ ],
+ "themes": [
+  "mining town",
+  "preserved/living ghost town",
+  "sliding ground"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "Z6j3BqP0Ufk",
+   "title": "12 Ghost Towns in Arizona They Don't Want You to Find!!",
+   "kind": "long",
+   "published": "2026-06-17",
+   "url": "https://www.youtube.com/watch?v=Z6j3BqP0Ufk",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 201.1,
+  "y": 362.8,
+  "precision": "county",
+  "note": null,
+  "state_id": "az"
+ },
+ "mapState": "az"
+}

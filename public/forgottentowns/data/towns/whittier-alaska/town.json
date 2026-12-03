@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "generated": true,
+ "slug": "whittier-alaska",
+ "name": "Whittier",
+ "state": "Alaska",
+ "region": "Prince William Sound",
+ "kind": "town",
+ "summary": "Most of about 214 residents live in one 14-story tower; the only way in is a shared road-rail tunnel.",
+ "landmarks": [
+  "Begich Towers",
+  "Anton Anderson Memorial Tunnel",
+  "school tunnel"
+ ],
+ "themes": [
+  "isolated town",
+  "WWII military port"
+ ],
+ "confidence": "named",
+ "videos": [
+  {
+   "id": "DWe_zZjDZt8",
+   "title": "12 Most Isolated Towns in the USA (They Refuse to Leave)",
+   "kind": "long",
+   "published": "2026-03-09",
+   "url": "https://www.youtube.com/watch?v=DWe_zZjDZt8",
+   "scope": "compilation"
+  }
+ ],
+ "geo": {
+  "x": 146.8,
+  "y": 481.3,
+  "precision": "state-jitter",
+  "note": null,
+  "state_id": "ak"
+ },
+ "mapState": "ak"
+}
