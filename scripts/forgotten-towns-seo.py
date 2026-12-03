@@ -64,7 +64,7 @@ for st in sorted(by):
             li.append('<li><a href="%s">%s</a> <span>%s</span></li>' % (live[k[0]]['page'].rstrip('/'), esc(t['name']), s))
         else:
             li.append('<li>%s <span>%s</span></li>' % (esc(t['name']), s))
-    rows.append('<section><h3>%s</h3><ul>%s</ul></section>' % (esc(st), ''.join(li)))
+    rows.append('<section><details><summary><h3>%s</h3> <span>%d town%s</span></summary><ul>%s</ul></details></section>' % (esc(st), len(li), '' if len(li) == 1 else 's', ''.join(li)))
 idx = (S + '<section class="seo-index" aria-labelledby="seo-h"><h2 id="seo-h">About Forgotten Towns</h2>'
  '<p>Forgotten Towns is a series of illustrated, fully sourced e-books about vanished American places. Choose a town on the map, or browse the full index below.</p>'
  '<h2>Questions</h2>' + ''.join('<h3>%s</h3><p>%s</p>' % (esc(q), esc(a)) for q, a in faq) +

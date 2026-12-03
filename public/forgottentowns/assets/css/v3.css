@@ -197,7 +197,7 @@
 
 /* --- legend --- */
 .emoji-legend{margin:16px 0 4px;border:1px solid rgba(224,192,106,.4);border-radius:10px;padding:8px 12px;background:rgba(8,18,42,.45)}
-.emoji-legend summary{cursor:pointer;font:700 17px var(--display);color:var(--gold-l);min-height:36px;display:flex;align-items:center}
+.emoji-legend summary{cursor:pointer;font:700 17px var(--display);color:var(--gold-l);min-height:44px;display:flex;align-items:center}
 .em-grid{list-style:none;margin:8px 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:5px 8px;font-size:14px;line-height:1.25}
 .em-grid li{display:flex;align-items:center;gap:8px}
 .em-grid .em{font:20px/1 "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif;width:26px;text-align:center;flex:none}
@@ -241,7 +241,7 @@
 /* the filter control */
 .live-filter{position:absolute;top:14px;right:16px;z-index:4;display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;max-width:min(430px,calc(100% - 32px));padding:8px 10px;border-radius:12px}
 .live-filter .lf-label{font:700 14px var(--display);color:var(--gold-l);margin-right:2px}
-.lf-btn{min-height:40px;padding:6px 14px;border-radius:99px;border:1px solid rgba(224,192,106,.55);background:rgba(8,18,42,.7);color:var(--cream);font:700 15px var(--body);cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:background .25s,box-shadow .25s,color .25s}
+.lf-btn{min-height:44px;padding:6px 14px;border-radius:99px;border:1px solid rgba(224,192,106,.55);background:rgba(8,18,42,.7);color:var(--cream);font:700 15px var(--body);cursor:pointer;display:inline-flex;align-items:center;gap:7px;transition:background .25s,box-shadow .25s,color .25s}
 .lf-btn:hover{background:rgba(36,48,82,.9)}
 .lf-btn[aria-pressed="true"]{background:linear-gradient(135deg,#f2c14a,#e08a1c);color:#2a1604;border-color:#fff1bd;box-shadow:0 0 14px rgba(255,170,40,.65)}
 .lf-btn:focus-visible{outline:2px solid #fff3c4;outline-offset:2px}
@@ -357,4 +357,22 @@
 .seo-index section ul{list-style:none;margin:0;padding:0;columns:2 280px;column-gap:28px}
 .seo-index li{break-inside:avoid;margin:0 0 10px;font-weight:700}
 .seo-index li span{display:block;font-weight:400;font-size:16px;opacity:.8}
-.seo-index a{color:var(--gold-l);text-underline-offset:3px;min-height:44px}
+.seo-index a{color:var(--gold-l);text-underline-offset:3px;display:inline-flex;align-items:center;min-height:44px}
+.seo-index summary{cursor:pointer;min-height:48px;display:flex;align-items:center;gap:10px;border-bottom:1px solid rgba(224,192,106,.3)}
+.seo-index summary::before{content:'▸';color:var(--gold-l)}
+.seo-index details[open] summary::before{content:'▾'}
+.seo-index summary h3{margin:0}
+.seo-index summary span{font-size:16px;opacity:.8;margin-left:auto}
+.seo-index details ul{padding-top:12px}
+
+/* phones: get the map onto the first screen, keep the journal card off it */
+@media (max-width:699px){
+  .panel-top{padding:14px}
+  .panel-top h1{font-size:28px;margin-bottom:10px}
+  .panel-top .lede,.panel-top .search:has(#q:placeholder-shown) .hint{display:none}
+  .app:not([data-view=state]) .stage{height:360px}
+  .live-mark .live-badge.off{display:none}
+  .app[data-view=state] .catalog-float{display:none}
+  .card{max-height:62svh;padding:16px 16px 18px}
+  .card .sum{margin:10px 0 12px}
+}

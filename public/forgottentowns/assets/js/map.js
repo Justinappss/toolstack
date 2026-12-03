@@ -196,6 +196,12 @@ function layoutView(instant) { Object.assign(vb, currentTarget()); apply(); if (
 function nameLabels() {   // hide a 3D state name only when it would collide with another at this scale
   if (cur.view !== 'overview') return;
   const sw = stage.clientWidth, sh = stage.clientHeight;
+  const taken = [], phone = matchMedia('(max-width:699px)').matches;   // phones: drop a LIVE badge that would sit on another
+  [...svg.querySelectorAll('.live-mark')].sort((a, b) => bySlug.get(a.dataset.slug).y - bySlug.get(b.dataset.slug).y).forEach(m => {   // northernmost first, so no dot paints over a kept badge
+    const t = bySlug.get(m.dataset.slug), x = (t.x - vb.x) / vb.w * sw, y = (t.y - vb.y) / vb.h * sh - 22;
+    const bad = phone && taken.some(q => Math.abs(q[0] - x) < 40 && Math.abs(q[1] - y) < 20);
+    m.querySelector('.live-badge').classList.toggle('off', bad); if (!bad) taken.push([x, y]);
+  });
   const ms = [...svg.querySelectorAll('.state-label')].map(m => { const x = stateById.get(m.dataset.id); return { m, x, sx: (x.medal[0] - vb.x) / vb.w * sw, sy: (x.medal[1] - vb.y) / vb.h * sh }; });
   const hit = (a, b) => a[0] < b[0] + b[2] && a[0] + a[2] > b[0] && a[1] < b[1] + b[3] && a[1] + a[3] > b[1];
   const placed = [];
@@ -501,6 +507,11 @@ function openCard(slug, o = {}) {
   card.setAttribute('aria-label', `${t.name}, ${t.state}: preview`);
   hidePinTip(); if (gsap) gsap.killTweensOf(card); if (card.hidden) card.dataset.fresh = '1'; card.hidden = false; positionCard(); cardIn(slug, was);
   if (o.focusLink) { lastFocus = pinEl.get(slug); link.focus(); }
+  if (o.pin && matchMedia('(max-width:699px)').matches) setTimeout(() => {   // phones: bring the tapped pin above the bottom sheet, once the zoom has settled
+    const el = pinEl.get(slug); if (openSlug !== slug || !el) return;
+    const b = (el.querySelector('.core') || el).getBoundingClientRect(), room = innerHeight - card.offsetHeight - 10;
+    if (b.top < 20 || b.bottom > room - 20) scrollBy({ top: b.top - room / 2, behavior: reduced() ? 'auto' : 'smooth' });
+  }, 900);
   if (o.pin) say(`${t.name}, ${t.state}. ${bookLine(t)}. Visit the shelf link is available.`);
 }
 
