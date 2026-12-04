@@ -126,7 +126,7 @@
    "summary": "Alabama's first state capital, built on a ceremonial mound and abandoned as capital after floods; Castle Morgan prisoners later died on the Sultana.",
    "videos": 1,
    "books": 3,
-   "placeholder": true,
+   "placeholder": false,
    "soon": true,
    "note": null
   },
@@ -782,7 +782,7 @@
    "summary": "Gold boomtown kept in 'arrested decay' since 1962; rangers get letters returning stolen rocks blamed on the Bodie curse.",
    "videos": 3,
    "books": 3,
-   "placeholder": true,
+   "placeholder": false,
    "soon": true,
    "note": null
   },
@@ -5390,7 +5390,7 @@
    "summary": "A 1962 trash fire lit an anthracite seam that still burns; the government spent $42 million to condemn the town and demolish 500+ homes.",
    "videos": 5,
    "books": 3,
-   "placeholder": true,
+   "placeholder": false,
    "soon": true,
    "note": null
   },

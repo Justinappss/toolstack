@@ -3,17 +3,19 @@
  "town": "bodie-california",
  "books": [
   {
-   "id": "bodie-california-01",
-   "title": "The Story of Bodie",
-   "subtitle": "A history e-book (placeholder)",
-   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
-   "placeholder": true,
-   "price": null,
+   "id": "bodie-california-the-town-they-left-standing",
+   "title": "The Town They Left Standing",
+   "subtitle": "A Walk Through Bodie, California's High-Desert Gold Camp",
+   "series": "Forgotten Towns, Book Seven",
+   "placeholder": false,
    "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced walk through Bodie, the high-desert gold camp kept in arrested decay: the Standard mill, Main Street, the miners' union, the woodcutters and the narrow-gauge line, the church, the fires and the long watch of the state park. EPUB and illustrated PDF, with public-domain HABS/HAER photographs.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
    "cover": {
-    "style": "svg",
-    "palette": "burgundy",
-    "motif": "mine"
+    "style": "image",
+    "image": "assets/covers/bodie-california.jpg",
+    "palette": "amber"
    }
   },
   {

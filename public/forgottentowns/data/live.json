@@ -51,5 +51,36 @@
    "source": "book page"
   }
  },
- "pending": []
+ "pending": [
+  {
+   "slug": "old-cahawba-alabama",
+   "dir": "old-cahawba-alabama",
+   "page": "books/old-cahawba-alabama/",
+   "buy": "GUMROAD_OLD_CAHAWBA_ALABAMA_URL",
+   "title": "Columns in the Meadow",
+   "price": "£7.99",
+   "source": "book page",
+   "note": "Move into 'live' only after Justin publishes the Gumroad product and the token is replaced with the real URL."
+  },
+  {
+   "slug": "bodie-california",
+   "dir": "bodie-california",
+   "page": "books/bodie-california/",
+   "buy": "GUMROAD_BODIE_CALIFORNIA_URL",
+   "title": "The Town They Left Standing",
+   "price": "£7.99",
+   "source": "book page",
+   "note": "Move into 'live' only after Justin publishes the Gumroad product and the token is replaced with the real URL."
+  },
+  {
+   "slug": "centralia-pennsylvania",
+   "dir": "centralia-pennsylvania",
+   "page": "books/centralia-pennsylvania/",
+   "buy": "GUMROAD_CENTRALIA_PENNSYLVANIA_URL",
+   "title": "The Ground Beneath Them",
+   "price": "£7.99",
+   "source": "book page",
+   "note": "Move into 'live' only after Justin publishes the Gumroad product and the token is replaced with the real URL."
+  }
+ ]
 }

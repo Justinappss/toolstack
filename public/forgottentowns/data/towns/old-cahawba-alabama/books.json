@@ -3,17 +3,19 @@
  "town": "old-cahawba-alabama",
  "books": [
   {
-   "id": "old-cahawba-alabama-01",
-   "title": "The Story of Old Cahawba",
-   "subtitle": "A history e-book (placeholder)",
-   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
-   "placeholder": true,
-   "price": null,
+   "id": "old-cahawba-alabama-columns-in-the-meadow",
+   "title": "Columns in the Meadow",
+   "subtitle": "A Walk Through Old Cahawba, Alabama's First Capital and Lost River Town",
+   "series": "Forgotten Towns, Book Six",
+   "placeholder": false,
    "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced walk through Old Cahawba, Alabama's first state capital: the Mississippian village beneath it, the cotton river town, the enslaved majority, the Castle Morgan prison and the freedmen's town, and the archaeological park today. EPUB and illustrated PDF, with public-domain archive pictures.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
    "cover": {
-    "style": "svg",
-    "palette": "crimson",
-    "motif": "emblem"
+    "style": "image",
+    "image": "assets/covers/old-cahawba-alabama.jpg",
+    "palette": "navy"
    }
   },
   {

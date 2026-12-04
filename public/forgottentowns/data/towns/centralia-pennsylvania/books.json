@@ -3,17 +3,19 @@
  "town": "centralia-pennsylvania",
  "books": [
   {
-   "id": "centralia-pennsylvania-01",
-   "title": "The Story of Centralia",
-   "subtitle": "A history e-book (placeholder)",
-   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
-   "placeholder": true,
-   "price": null,
+   "id": "centralia-pennsylvania-the-ground-beneath-them",
+   "title": "The Ground Beneath Them",
+   "subtitle": "A Walk Through Centralia, Pennsylvania, the Coal Town Above the Fire",
+   "series": "Forgotten Towns, Book Eight",
+   "placeholder": false,
    "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced walk through Centralia, the Pennsylvania coal town above the mine fire that has burned since 1962: the coal, the dump fire, twenty years of trying, the sinkhole, the vote, condemnation and the blue-domed church on the hill. EPUB and illustrated PDF, with public-domain and Creative Commons photographs.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
    "cover": {
-    "style": "svg",
-    "palette": "amber",
-    "motif": "mine"
+    "style": "image",
+    "image": "assets/covers/centralia-pennsylvania.jpg",
+    "palette": "burgundy"
    }
   },
   {
