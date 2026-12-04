@@ -8,7 +8,7 @@ async function main() {
   document.querySelector('#about')?.replaceWith(aboutFooter());
   const q = new URLSearchParams(location.search).get('town') || '';
   if (!SLUG.test(q)) return fail('We could not find that town.');
-  if (q === 'thurber-texas') { location.replace(bookURL('thurber-texas')); return; }
+  if (bookURL(q).startsWith('books/')) { location.replace(bookURL(q)); return; }
   let town, books, stories;
   try {
     [town, books, stories] = await Promise.all([

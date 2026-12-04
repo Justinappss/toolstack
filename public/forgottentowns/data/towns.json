@@ -127,7 +127,7 @@
    "videos": 1,
    "books": 3,
    "placeholder": false,
-   "soon": true,
+   "soon": false,
    "note": null
   },
   {
@@ -783,7 +783,7 @@
    "videos": 3,
    "books": 3,
    "placeholder": false,
-   "soon": true,
+   "soon": false,
    "note": null
   },
   {
@@ -5391,7 +5391,7 @@
    "videos": 5,
    "books": 3,
    "placeholder": false,
-   "soon": true,
+   "soon": false,
    "note": null
   },
   {

@@ -25,9 +25,18 @@ export function s(tag, attrs = {}, ...kids) {
 export const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 export const plural = (n, one, many) => `${n} ${n === 1 ? one : many || one + 's'}`;
 export const shelfURL = (slug) => `shelf.html?town=${encodeURIComponent(slug)}`;
-// Thurber's finished book page is built by another worker at this path. Do not invent a page here.
-export const THURBER_BOOK = 'books/thurber-texas/';
-export const bookURL = (slug) => slug === 'thurber-texas' ? THURBER_BOOK : `book.html?town=${encodeURIComponent(slug)}`;
+// Town slugs that have a finished book page at books/<dir>/.
+// Only Thurber plus Books 6-8 are listed here. Older live books (Calumet, Elkmont,
+// Proctor/Hazel Creek, Thurmond) still fall through to book.html?town= — that
+// pre-existing gap is left as-is because their map slugs do not always match the page dir.
+export const BOOK_PAGES = {
+  'thurber-texas': 'books/thurber-texas/',
+  'old-cahawba-alabama': 'books/old-cahawba-alabama/',
+  'bodie-california': 'books/bodie-california/',
+  'centralia-pennsylvania': 'books/centralia-pennsylvania/',
+};
+export const THURBER_BOOK = BOOK_PAGES['thurber-texas'];
+export const bookURL = (slug) => BOOK_PAGES[slug] || `book.html?town=${encodeURIComponent(slug)}`;
 
 // "3 e-books" wording, honest about placeholders
 export function bookLine(t) {
