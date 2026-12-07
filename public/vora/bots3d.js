@@ -6,7 +6,8 @@ const COLOURS = {
   tally: 0xf59e0b,
   tick: 0x8b5cf6,
   spark: 0xec4899,
-  bolt: 0x94a3b8,
+  bolt: 0x64748b,
+  muddy: 0x1e293b,
 };
 
 const reduce = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -55,7 +56,7 @@ function makeEnv(renderer) {
 }
 
 function studio(scene) {
-  scene.add(new THREE.AmbientLight(0xfff8ef, 0.35));
+  scene.add(new THREE.AmbientLight(0xfff8ef, 0.18));
   scene.add(new THREE.HemisphereLight(0xffffff, 0xd9d2c6, 0.55));
   const key = new THREE.DirectionalLight(0xffffff, 2.4);
   key.position.set(2.4, 4.2, 3.2);
@@ -68,7 +69,48 @@ function studio(scene) {
   scene.add(rim);
 }
 
-export function createBot(colour, simple) {
+function accessory(name, shell, dark) {
+  const group = new THREE.Group();
+  const box = (w, h, d, mat, x, y, z) => {
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+    mesh.position.set(x, y, z);
+    group.add(mesh);
+    return mesh;
+  };
+  if (name === "dot") {
+    const band = new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.035, 8, 20, Math.PI), dark);
+    band.rotation.z = Math.PI;
+    band.position.y = 0.08;
+    group.add(band);
+    box(0.1, 0.16, 0.08, dark, -0.48, -0.02, 0.05);
+    box(0.1, 0.16, 0.08, dark, 0.48, -0.02, 0.05);
+  } else if (name === "pip") {
+    const bubble = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 12), new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.2, clearcoat: 0.4 }));
+    bubble.position.set(0.42, 0.18, 0.28);
+    group.add(bubble);
+  } else if (name === "tally") {
+    box(0.22, 0.3, 0.03, new THREE.MeshPhysicalMaterial({ color: 0xfffaf3, roughness: 0.45 }), 0.46, -0.15, 0.22);
+    box(0.16, 0.04, 0.04, dark, 0.46, -0.05, 0.25);
+  } else if (name === "tick") {
+    box(0.26, 0.22, 0.04, new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.4 }), 0.42, 0.02, 0.2);
+    box(0.26, 0.06, 0.05, shell, 0.42, 0.1, 0.22);
+  } else if (name === "spark") {
+    const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.1, 0), new THREE.MeshStandardMaterial({ color: 0xffd34d, emissive: 0xffd34d, emissiveIntensity: 0.4, roughness: 0.3 }));
+    star.position.set(0.4, 0.28, 0.16);
+    group.add(star);
+  } else if (name === "bolt") {
+    box(0.24, 0.18, 0.02, new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.5 }), 0.4, -0.08, 0.22);
+    box(0.2, 0.16, 0.02, new THREE.MeshPhysicalMaterial({ color: 0xf1f5f9, roughness: 0.5 }), 0.44, -0.12, 0.26);
+  } else if (name === "muddy") {
+    const cap = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12), new THREE.MeshStandardMaterial({ color: 0xf5b942, emissive: 0xf5b942, emissiveIntensity: 0.25, roughness: 0.35 }));
+    cap.position.y = 0.62;
+    group.add(cap);
+  }
+  return group;
+}
+
+export function createBot(name, simple) {
+  const colour = COLOURS[name] || COLOURS.dot;
   const g = geometries(simple);
   const shell = new THREE.MeshPhysicalMaterial({
     color: colour,
@@ -93,7 +135,7 @@ export function createBot(colour, simple) {
     roughness: 0.18,
   });
   const group = new THREE.Group();
-  const shadow = new THREE.Mesh(g.shadow, new THREE.MeshBasicMaterial({ color: 0x1c1915, transparent: true, opacity: 0.16, depthWrite: false }));
+  const shadow = new THREE.Mesh(g.shadow, new THREE.MeshBasicMaterial({ color: 0x1c1915, transparent: true, opacity: 0.28, depthWrite: false }));
   shadow.rotation.x = -Math.PI / 2;
   shadow.position.y = -0.92;
   const body = new THREE.Mesh(g.body, shell);
@@ -127,7 +169,7 @@ export function createBot(colour, simple) {
   const bulb = new THREE.Mesh(g.bulb, eyeMat);
   bulb.position.y = 0.7;
   bulb.scale.setScalar(1.35);
-  headPivot.add(head, visor, eyeL, eyeR, smile, stick, bulb);
+  headPivot.add(head, visor, eyeL, eyeR, smile, stick, bulb, accessory(name, shell, visorMat));
   group.add(shadow, body, armL, armR, headPivot);
   return {
     group,
@@ -176,8 +218,8 @@ function attachPortrait(canvas) {
   const scene = new THREE.Scene();
   scene.environment = makeEnv(renderer);
   studio(scene);
-  const bot = createBot(COLOURS[canvas.dataset.agent] || COLOURS.dot, simple);
-  bot.group.scale.setScalar(1.05);
+  const bot = createBot(canvas.dataset.agent || "dot", simple);
+  bot.group.scale.setScalar(canvas.dataset.view === "lineup" ? 1 : 1.22);
   scene.add(bot.group);
   const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 20);
   camera.position.set(0, 0.08, 2.75);
@@ -308,23 +350,18 @@ export async function mountHero(canvas, hero, root) {
   const scene = new THREE.Scene();
   scene.environment = makeEnv(renderer);
   studio(scene);
-  const camera = new THREE.PerspectiveCamera(38, 1, 0.1, 40);
-  camera.position.set(0, 0.2, 8.4);
-  const names = Object.keys(COLOURS);
-  const count = simple ? 4 : 6;
-  const bots = [];
-  for (let i = 0; i < count; i += 1) {
-    const bot = createBot(COLOURS[names[i % names.length]], simple);
-    bot.group.scale.setScalar(0.72 + (i % 3) * 0.08);
-    bot.home = {
-      radius: 1.15 + (i % 3) * 0.45,
-      y: 0.7 + (i % 3) * 0.45,
-      speed: 0.16 + (i % 4) * 0.03,
-      phase: i * 1.2,
-    };
+  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 40);
+  camera.position.set(0, 0.25, simple ? 7.4 : 8.8);
+  const names = ["dot", "pip", "tally", "tick", "spark", "bolt"];
+  const bots = names.map((name, index) => {
+    const bot = createBot(name, simple);
+    const x = (index - 2.5) * (simple ? 0.92 : 1.08);
+    bot.group.position.set(x, 0, 0);
+    bot.group.scale.setScalar(simple ? 0.58 : 0.82);
+    bot.home = { x, phase: index * 0.7 };
     scene.add(bot.group);
-    bots.push(bot);
-  }
+    return bot;
+  });
   const pointer = { x: 0, y: 0, on: false };
   if (!simple && !reduce()) {
     hero.addEventListener("pointermove", (event) => {
@@ -348,34 +385,19 @@ export async function mountHero(canvas, hero, root) {
   let raf = 0;
   const render = (now) => {
     const t = (now || 0) * 0.001;
-    const bias = simple ? 0.2 : 1.45;
-    bots.forEach((bot, index) => {
-      const h = bot.home;
-      const a = t * h.speed + h.phase;
-      const hx = bias + Math.cos(a) * h.radius * (simple ? 1.2 : 1.65);
-      const hy = 0.35 + Math.sin(a * 1.2) * 0.38 + h.y * 0.25;
-      const hz = Math.sin(a * 0.7) * 0.9;
-      if (!bot.group.userData.ready) {
-        bot.group.position.set(hx, hy, hz);
-        bot.group.userData.ready = true;
-      }
-      bot.group.position.x += (hx - bot.group.position.x) * 0.04;
-      bot.group.position.y += (hy + Math.sin(t * 1.7 + h.phase) * 0.04 - bot.group.position.y) * 0.08;
-      bot.group.position.z += (hz - bot.group.position.z) * 0.04;
-      const follow = pointer.on && index === 0;
-      const aimX = follow ? pointer.x : Math.sin(a) * 0.2;
-      const aimY = follow ? pointer.y * 0.4 : 0;
-      bot.head.rotation.y += (aimX * 0.5 - bot.head.rotation.y) * 0.08;
-      bot.head.rotation.x += (aimY * 0.3 - bot.head.rotation.x) * 0.08;
-      bot.group.rotation.y = Math.sin(a) * 0.35;
-      const blink = !reduce() && Math.sin(t * 0.7 + h.phase) > 0.986;
+    bots.forEach((bot) => {
+      const phase = bot.home.phase;
+      const bob = reduce() ? 0 : Math.sin(t * 1.6 + phase) * 0.045;
+      bot.group.position.x = bot.home.x;
+      bot.group.position.y = bob;
+      bot.group.position.z = 0;
+      const aimX = pointer.on ? pointer.x * 0.35 : Math.sin(t * 0.4 + phase) * 0.08;
+      bot.head.rotation.y += (aimX - bot.head.rotation.y) * 0.08;
+      bot.head.rotation.x += ((pointer.on ? pointer.y * 0.15 : 0) - bot.head.rotation.x) * 0.08;
+      const blink = !reduce() && Math.sin(t * 0.7 + phase) > 0.986;
       bot.eyes.forEach((eye) => { eye.scale.y = blink ? 0.08 : 1; });
     });
-    if (pointer.on && !simple) {
-      camera.position.x += (pointer.x * 0.28 - camera.position.x) * 0.04;
-      camera.position.y += (0.2 + pointer.y * 0.16 - camera.position.y) * 0.04;
-    }
-    camera.lookAt(simple ? 0 : 0.6, 0.1, 0);
+    camera.lookAt(0, 0.05, 0);
     renderer.render(scene, camera);
   };
   render(performance.now());
