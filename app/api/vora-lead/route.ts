@@ -24,7 +24,7 @@ export async function POST(request: Request): Promise<Response> {
     name: s(b.name, 100), business: s(b.business, 120), email: s(b.email, 200), phone: s(b.phone, 30),
     type: s(b.type, 60), notes: s(b.notes, 1000),
     interests: Array.isArray(b.interests) ? b.interests.slice(0, 8).map((x: unknown) => s(x, 40)) : [],
-    consent: b.consent === true, source: "vora-plumber-edition", receivedAt: new Date().toISOString(),
+    consent: b.consent === true, source: "vora", receivedAt: new Date().toISOString(),
   };
   if (!lead.name || !lead.business || !lead.type || !lead.consent || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email))
     return json({ error: "Please check the form and try again." }, 400);
