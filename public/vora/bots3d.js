@@ -249,14 +249,45 @@ function frameCharacter(camera, aspect) {
   camera.updateProjectionMatrix();
 }
 
+const boundsBox = new THREE.Box3();
+const boundsSize = new THREE.Vector3();
+const boundsCenter = new THREE.Vector3();
+
+function frameToBounds(camera, object, aspect) {
+  object.updateWorldMatrix(true, true);
+  boundsBox.setFromObject(object);
+  if (boundsBox.isEmpty()) {
+    frameCharacter(camera, aspect);
+    return;
+  }
+  boundsBox.getSize(boundsSize);
+  boundsBox.getCenter(boundsCenter);
+  const pad = 0.16;
+  const fov = camera.fov * Math.PI / 180;
+  const tan = Math.tan(fov / 2);
+  const fitHeight = boundsSize.y / (1 - pad * 2);
+  const fitWidth = boundsSize.x / (1 - pad * 2);
+  const distance = Math.max(
+    (fitHeight / 2) / tan,
+    (fitWidth / 2) / (tan * Math.max(aspect, 0.25)),
+  );
+  camera.aspect = aspect;
+  camera.position.set(boundsCenter.x, boundsCenter.y, boundsCenter.z + distance);
+  camera.lookAt(boundsCenter.x, boundsCenter.y, boundsCenter.z);
+  camera.near = 0.05;
+  camera.far = distance + boundsSize.z + 12;
+  camera.updateProjectionMatrix();
+}
+
 function renderView(view, now) {
   const aspect = fit(view.renderer, view.canvas);
-  frameCharacter(view.camera, aspect);
   const t = (now || 0) * 0.001;
   const bot = view.bot;
   const breathe = reduce() ? 0 : Math.sin(t * 1.7 + bot.phase) * 0.035;
   bot.group.position.y = breathe;
   bot.group.rotation.z = reduce() ? 0 : Math.sin(t * 1.1 + bot.phase) * 0.03;
+  if (view.canvas.closest(".mascot-panel")) frameToBounds(view.camera, bot.group, aspect);
+  else frameCharacter(view.camera, aspect);
   const aimX = view.pointer.on ? view.pointer.x : 0;
   const aimY = view.pointer.on ? view.pointer.y : 0;
   bot.look.x += (aimX - bot.look.x) * 0.08;
