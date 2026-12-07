@@ -55,7 +55,13 @@
         "name": "VORA AI team",
         "serviceType": "AI team for service businesses",
         "url": "https://toolstack.tech/vora/",
-        "description": "Named AI agents for small businesses that help with reception, enquiries, quotes, bookings, marketing and admin. Early access. Exact capabilities are confirmed during a demo.",
+        "description": "An AI team for small service businesses. Calls answered, quotes sent, bookings made and admin done. Setup is a one-off £1,000. The monthly retainer is quoted on the demo call.",
+        "offers": {
+          "@type": "Offer",
+          "price": "1000",
+          "priceCurrency": "GBP",
+          "description": "One-off setup fee. The monthly retainer is quoted on the demo call and tailored to the business."
+        },
         "provider": { "@id": "https://toolstack.tech/vora/#org" },
         "audience": { "@type": "BusinessAudience", "audienceType": "Service businesses" }
       },
@@ -66,12 +72,12 @@
           {
             "@type": "Question",
             "name": "What is VORA?",
-            "acceptedAnswer": { "@type": "Answer", "text": "VORA is an AI team for service businesses. You get named agents with their own jobs, such as enquiries, quotes, bookings, marketing and admin, rather than one general chatbot." }
+            "acceptedAnswer": { "@type": "Answer", "text": "VORA is an AI team for service businesses. Named agents answer calls, send quotes, make bookings and clear the admin, so you can stay with the customer." }
           },
           {
             "@type": "Question",
             "name": "Who is VORA for?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Service businesses. Plumbers are one example, alongside electricians, cleaners, salons, clinics and others. VORA is built as AI agents for small businesses that handle enquiries, quotes and appointments." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Owners of small service businesses. If your day is spent on jobs, and the calls, quotes and bookings pile up while you are out, VORA is built for you." }
           },
           {
             "@type": "Question",
@@ -91,7 +97,22 @@
           {
             "@type": "Question",
             "name": "How do I request a demo?",
-            "acceptedAnswer": { "@type": "Answer", "text": "VORA is in early access. Use the form on this page and we will be in touch about your request." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Use the form on this page. We read what you send, then call you to talk through the work and quote the monthly retainer. Nothing is set up until you say yes." }
+          },
+          {
+            "@type": "Question",
+            "name": "What does setup cost?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Setup is a one-off fee of £1,000. That covers getting your team in place around the way your business works." }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the monthly retainer?",
+            "acceptedAnswer": { "@type": "Answer", "text": "After setup you pay one monthly retainer. It is quoted on the demo call and tailored to your business. You do not manage a separate bill for the running of the team." }
+          },
+          {
+            "@type": "Question",
+            "name": "How is the monthly invoice set out?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A sample monthly invoice shows two lines, Subscription and usage, and Service time. Both sit inside the retainer. The retainer amount is quoted on your demo, not listed as a fixed figure on this page." }
           }
         ]
       }
@@ -148,8 +169,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="pill">Early access</span> Your business. Your AI team.</p>
           <h1>Meet Your New <em>AI Team.</em></h1>
-          <p class="lede">VORA is an AI team for service businesses. It helps with the enquiries, admin, follow-ups and marketing, while you concentrate on the work.</p>
-          <p class="examples">For plumbers, electricians, cleaners, salons, clinics and other service businesses.</p>
+          <p class="lede">VORA is an AI team for service businesses. Calls get answered, quotes go out, bookings are made and the admin is done, while you stay with the customer.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#team">Meet your AI team</a>
             <a class="btn btn-ghost" href="#demo">Request a demo</a>
@@ -157,7 +177,7 @@
         </div>
         <div class="stage">
           <div class="mock needs">
-            <span class="mono"><i class="pulse" aria-hidden="true"></i> Needs you · sample</span>
+            <span class="mono"><i class="pulse" aria-hidden="true"></i> Waiting on you · sample</span>
             <p id="needs-text">Send a quote for a new enquiry</p>
             <div class="need-actions">
               <button type="button" id="approve">Approve</button>
@@ -166,7 +186,7 @@
             <p class="need-feedback" id="need-feedback" aria-live="polite"></p>
           </div>
           <div class="mock done">
-            <div class="mono dh"><span>Done today · sample</span><span>4 tasks · sample</span></div>
+            <div class="mono dh"><span>Already handled · sample</span><span>4 tasks · sample</span></div>
             <ul class="done-list">
               <li><span>Replied to new enquiries</span><em>Dot</em></li>
               <li><span>Booked jobs into the diary</span><em>Tick</em></li>
@@ -352,7 +372,7 @@
       <div class="wrap idgrid">
         <div class="reveal">
           <p class="eyebrow">Every team member comes with</p>
-          <h2>Hire A Team, Not A Chatbot.</h2>
+          <h2>You Stay In Charge Of What Goes Out.</h2>
           <ul class="ticks">
             <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg><span>A defined job, like enquiries, bookings, invoices or marketing</span></li>
             <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg><span>Your business details, so replies sound like you</span></li>
@@ -390,31 +410,30 @@
 
     <section>
       <div class="wrap center">
-        <p class="eyebrow">Everything a real hire has</p>
-        <h2>Not Just A Chat Box.</h2>
+        <p class="eyebrow">What you notice</p>
+        <h2>The Phone, The Quotes And The Diary Keep Moving.</h2>
         <div class="grid g3 caps" style="margin-top:36px">
-          <article class="card cap reveal"><h3>A workspace of its own</h3><p>Your team works in its own online workspace. Watch the work happen, or step in whenever you like.</p></article>
-          <article class="card cap reveal"><h3>An inbox of its own</h3><p>Forward a job or a request. You get a reply when it's done.</p></article>
-          <article class="card cap reveal"><h3>A number of its own</h3><p>Customers can text or call. Your team picks up, takes the details and passes them on.</p></article>
-          <article class="card cap reveal"><h3>A memory that sticks</h3><p>It remembers your customers, your prices and your way of working, on every channel.</p></article>
-          <article class="card cap soon reveal"><span class="mono">Coming soon</span><h3>A phone of its own</h3><p>Apps, verification codes and the rest, handled like any other task.</p></article>
+          <article class="card cap reveal"><h3>Calls answered</h3><p>Someone picks up, takes the details and passes them to you, even when you are on a job.</p></article>
+          <article class="card cap reveal"><h3>Quotes sent</h3><p>Open quotes get a follow-up, so a possible job does not go quiet by accident.</p></article>
+          <article class="card cap reveal"><h3>Bookings made</h3><p>Requests land in the diary, with a reminder before the visit.</p></article>
+          <article class="card cap reveal"><h3>Admin done</h3><p>Routine notes, invoices and messages are organised so you are not catching up at night.</p></article>
         </div>
-        <p class="note" style="margin-top:18px">Preview. Exact capabilities and availability are confirmed during your demo.</p>
+        <p class="note" style="margin-top:18px">You still approve anything important before it goes out. Exact capabilities are confirmed on your demo.</p>
       </div>
     </section>
 
     <section id="features" style="background:var(--cream)">
       <div class="wrap center">
-        <p class="eyebrow">Features</p>
-        <h2>More Time On The Work. Less Time On The Admin.</h2>
+        <p class="eyebrow">The work</p>
+        <h2>Less Chasing. More Time With Customers.</h2>
         <div class="grid g4" style="margin-top:36px">
-          <article class="card feat reveal" style="--s:#d7f5f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Customer enquiries</h3><p>Help customers get answers and make enquiries.</p></article>
-          <article class="card feat reveal" style="--s:#dbeafe"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><h3>Missed call follow-ups</h3><p>Help capture information from customers who could not reach the business.</p></article>
-          <article class="card feat reveal" style="--s:#fef0cf"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5"/></svg></div><h3>Quote follow-ups</h3><p>Help organise outstanding quotes and remind the business to follow up.</p></article>
-          <article class="card feat reveal" style="--s:#ece5fd"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></div><h3>Appointments</h3><p>Help manage booking requests and appointment reminders.</p></article>
-          <article class="card feat reveal" style="--s:#fce3f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 14a3 3 0 1 0 0 .01M18 6a3 3 0 1 0 0 .01M18 20a3 3 0 1 0 0 .01M8.6 12.5l7-4.5M8.6 15.5l7 4"/></svg></div><h3>Social media</h3><p>Create regular social media content to help maintain an online presence.</p></article>
-          <article class="card feat reveal" style="--s:#fce3f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg></div><h3>Blog content</h3><p>Help produce useful articles and website content.</p></article>
-          <article class="card feat reveal" style="--s:#e4e9ef"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h7l2 2h9v11H3z"/></svg></div><h3>Administration</h3><p>Help organise routine tasks and business information.</p></article>
+          <article class="card feat reveal" style="--s:#dbeafe"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><h3>Answered calls</h3><p>A missed call still gets a reply, with the caller's details saved for you.</p></article>
+          <article class="card feat reveal" style="--s:#fef0cf"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5"/></svg></div><h3>Quotes that go out</h3><p>Outstanding quotes are chased so the work does not stall in your inbox.</p></article>
+          <article class="card feat reveal" style="--s:#ece5fd"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></div><h3>A tidy diary</h3><p>Booking requests are gathered and customers are reminded before they arrive.</p></article>
+          <article class="card feat reveal" style="--s:#d7f5f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>New enquiries logged</h3><p>People who get in touch are greeted and their details are passed to you.</p></article>
+          <article class="card feat reveal" style="--s:#e4e9ef"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h7l2 2h9v11H3z"/></svg></div><h3>Paperwork in order</h3><p>Routine notes and business details stay organised instead of living in your head.</p></article>
+          <article class="card feat reveal" style="--s:#fce3f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 14a3 3 0 1 0 0 .01M18 6a3 3 0 1 0 0 .01M18 20a3 3 0 1 0 0 .01M8.6 12.5l7-4.5M8.6 15.5l7 4"/></svg></div><h3>A post for the week</h3><p>A social update is drafted from the work you have actually done.</p></article>
+          <article class="card feat reveal" style="--s:#fce3f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg></div><h3>A useful article</h3><p>A short piece for your site, written for you to check before it is published.</p></article>
         </div>
       </div>
     </section>
@@ -477,12 +496,14 @@
 
     <section>
       <div class="wrap center">
-        <p class="eyebrow">Built for the work</p>
-        <h2>Jobs, Not Brunch.</h2>
-        <p class="lede">General chatbots plan your weekend. A VORA team works on your business.</p>
-        <div class="vs">
-          <div class="other reveal"><h3>Other chatbots</h3><ul><li>Plan a weekend away</li><li>Find a brunch spot</li><li>Write a birthday poem</li><li>Summarise a podcast</li></ul></div>
-          <div class="ours reveal"><h3>Your VORA team</h3><ul><li>Reply to new enquiries</li><li>Chase overdue invoices</li><li>Keep follow-ups on track</li><li>Draft your weekly posts</li></ul></div>
+        <p class="eyebrow">Your week</p>
+        <h2>You Are On The Job. The Team Is On The Rest.</h2>
+        <p class="lede">The point is simple. Customers get an answer, quotes leave the building, and the diary stays full, without you doing it after hours.</p>
+        <div class="grid g4" style="margin-top:28px;text-align:left">
+          <article class="card cap reveal"><h3>Answer the phone</h3><p>New callers are greeted and their details are written down.</p></article>
+          <article class="card cap reveal"><h3>Send the quote</h3><p>A quiet quote gets a nudge before the customer goes elsewhere.</p></article>
+          <article class="card cap reveal"><h3>Fill the diary</h3><p>A request becomes a booking, with a reminder attached.</p></article>
+          <article class="card cap reveal"><h3>Clear the admin</h3><p>Invoices, notes and follow-ups stop sitting in a pile.</p></article>
         </div>
       </div>
     </section>
@@ -499,22 +520,36 @@
       </div>
     </section>
 
-    <section>
+    <section id="pricing">
       <div class="wrap center">
-        <p class="eyebrow">Who it is for</p>
-        <h2>AI Agents for Small Businesses</h2>
-        <p class="lede">The same team shape fits service businesses that live on enquiries, quotes, bookings and follow-ups. Plumbers are one example, alongside electricians, cleaners, salons, clinics and others.</p>
-        <div class="trades">
-          <button type="button" class="trade" aria-pressed="false"><strong>Plumbers</strong><span>Enquiries, quotes and visit reminders</span></button>
-          <button type="button" class="trade" aria-pressed="false"><strong>Electricians</strong><span>Booking requests and follow-ups</span></button>
-          <button type="button" class="trade" aria-pressed="false"><strong>Cleaners</strong><span>Regular appointments and new enquiries</span></button>
-          <button type="button" class="trade" aria-pressed="false"><strong>Salons</strong><span>Bookings, reminders and social posts</span></button>
-          <button type="button" class="trade" aria-pressed="false"><strong>Clinics</strong><span>Enquiries, appointments and admin</span></button>
-          <button type="button" class="trade" aria-pressed="false"><strong>Landscapers</strong><span>Quotes, schedules and follow-ups</span></button>
-          <button type="button" class="trade" aria-pressed="false"><strong>Heating and cooling</strong><span>Service visits and quote follow-ups</span></button>
-          <button type="button" class="trade" aria-pressed="false"><strong>Other services</strong><span>The day-to-day admin around the work</span></button>
+        <p class="eyebrow">Pricing</p>
+        <h2>One Setup Fee. One Monthly Retainer.</h2>
+        <p class="lede">You pay £1,000 once to set the team up around your business. After that, one monthly retainer covers the subscription and the time we spend looking after it. The retainer is quoted on your demo call.</p>
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <p class="mono">Setup</p>
+            <strong class="fee">£1,000</strong>
+            <p>One-off. We learn how you work, put the team in place, and you approve what goes out.</p>
+            <p class="mono" style="margin-top:18px">Then, each month</p>
+            <p style="margin:8px 0 0;font-weight:750;color:var(--navy)">Monthly retainer: tailored to your business</p>
+            <p class="note">Quoted on the demo call. One amount. You are not left managing a separate running cost.</p>
+          </article>
+          <article class="invoice reveal" aria-label="Sample monthly invoice. Amounts for the retainer are quoted on the demo, not shown here.">
+            <p class="mono">Example invoice · sample</p>
+            <p style="margin:8px 0 0;font-weight:750;color:var(--navy)">VORA · monthly retainer</p>
+            <p class="note">Bill to: your business. This layout is an illustration. The figure is agreed on your demo.</p>
+            <table>
+              <caption class="sr-only">Sample monthly invoice lines</caption>
+              <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+              <tbody>
+                <tr><td>Subscription and usage</td><td>Included in your retainer</td></tr>
+                <tr><td>Service time</td><td>Included in your retainer</td></tr>
+                <tr><td><strong>Monthly retainer</strong></td><td><strong>Tailored to your business</strong></td></tr>
+              </tbody>
+            </table>
+            <p class="note">Setup of £1,000 is invoiced once, separately from this monthly bill.</p>
+          </article>
         </div>
-        <p class="note" style="margin-top:16px">Examples of the kinds of businesses VORA is for. Early access, and we confirm the fit on your demo.</p>
       </div>
     </section>
 
@@ -522,8 +557,12 @@
       <div class="wrap center">
         <p class="eyebrow">Early access</p>
         <h2>Be Among The First To Build Your AI Team.</h2>
-        <p class="lede">We're introducing VORA to selected service businesses and looking for early customers who want to discover how an AI team could help their business.</p>
-        <p style="margin-top:18px"><a class="btn btn-teal" href="#demo-form">Get early access</a></p>
+        <p class="lede">Tell us about your business. We will call you, talk through the calls, quotes and bookings you want handled, and quote the monthly retainer. Nothing is set up until you say yes.</p>
+        <aside class="trust reveal">
+          <h3>Your details stay consistent, which helps local search.</h3>
+          <p>VORA keeps your business name, address and phone number, plus your opening hours, the same on Google and the listings that matter. When those details match, people nearby can find you more easily.</p>
+          <p class="note">After you request a demo, we read what you send and call you to quote the retainer. You decide whether to go ahead.</p>
+        </aside>
         <form class="form" id="demo-form" novalidate>
           <div class="f2">
             <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="100"><div class="err" data-for="name"></div></div>
@@ -532,18 +571,8 @@
             <div class="field"><label for="phone">Phone <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="30"></div>
           </div>
           <div class="field">
-            <label for="type">Type of service business</label>
-            <select id="type" name="type" required>
-              <option value="">Choose one…</option>
-              <option>Plumbing</option>
-              <option>Electrical</option>
-              <option>Cleaning</option>
-              <option>Salon or beauty</option>
-              <option>Clinic or healthcare</option>
-              <option>Heating and cooling</option>
-              <option>Landscaping</option>
-              <option>Another service business</option>
-            </select>
+            <label for="type">Type of business</label>
+            <input type="text" id="type" name="type" required maxlength="60" autocomplete="organization-title" placeholder="For example, a local service business">
             <div class="err" data-for="type"></div>
           </div>
           <fieldset>
@@ -577,12 +606,15 @@
         <p class="eyebrow">FAQ</p>
         <h2>Questions Before You Request A Demo</h2>
         <div class="faqs">
-          <details class="faq reveal"><summary><h3>What is VORA?</h3></summary><p>VORA is an AI team for service businesses. You get named agents with their own jobs, such as enquiries, quotes, bookings, marketing and admin, rather than one general chatbot.</p></details>
-          <details class="faq reveal"><summary><h3>Who is VORA for?</h3></summary><p>Service businesses. Plumbers are one example, alongside electricians, cleaners, salons, clinics and others. VORA is built as AI agents for small businesses that handle enquiries, quotes and appointments.</p></details>
+          <details class="faq reveal"><summary><h3>What is VORA?</h3></summary><p>VORA is an AI team for service businesses. Named agents answer calls, send quotes, make bookings and clear the admin, so you can stay with the customer.</p></details>
+          <details class="faq reveal"><summary><h3>Who is VORA for?</h3></summary><p>Owners of small service businesses. If your day is spent on jobs, and the calls, quotes and bookings pile up while you are out, VORA is built for you.</p></details>
           <details class="faq reveal"><summary><h3>What does the AI receptionist do?</h3></summary><p>Dot is the AI receptionist. Dot greets customers, captures new enquiries, collects contact details and passes the messages on to you.</p></details>
           <details class="faq reveal"><summary><h3>Do I approve what goes out?</h3></summary><p>Yes. You approve the important stuff before it goes out. The team uses your business details so replies can sound like you. Exact capabilities are confirmed during your demo.</p></details>
           <details class="faq reveal"><summary><h3>Is the dashboard on this page a live product?</h3></summary><p>No. It is an illustrative preview with sample data, and a concept, not a live product screen.</p></details>
-          <details class="faq reveal"><summary><h3>How do I request a demo?</h3></summary><p>VORA is in early access. Use the form on this page and we will be in touch about your request.</p></details>
+          <details class="faq reveal"><summary><h3>How do I request a demo?</h3></summary><p>Use the form on this page. We read what you send, then call you to talk through the work and quote the monthly retainer. Nothing is set up until you say yes.</p></details>
+          <details class="faq reveal"><summary><h3>What does setup cost?</h3></summary><p>Setup is a one-off fee of £1,000. That covers getting your team in place around the way your business works.</p></details>
+          <details class="faq reveal"><summary><h3>What is the monthly retainer?</h3></summary><p>After setup you pay one monthly retainer. It is quoted on the demo call and tailored to your business. You do not manage a separate bill for the running of the team.</p></details>
+          <details class="faq reveal"><summary><h3>How is the monthly invoice set out?</h3></summary><p>A sample monthly invoice shows two lines, Subscription and usage, and Service time. Both sit inside the retainer. The retainer amount is quoted on your demo, not listed as a fixed figure on this page.</p></details>
         </div>
       </div>
     </section>
