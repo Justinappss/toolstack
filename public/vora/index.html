@@ -55,12 +55,14 @@
         "name": "VORA AI team",
         "serviceType": "AI team for service businesses",
         "url": "https://toolstack.tech/vora/",
-        "description": "An AI team for small service businesses. Calls answered, quotes sent, bookings made and admin done. Setup is a one-off £1,000. The monthly retainer is quoted on the demo call.",
+        "description": "An AI team for small service businesses. Eight department packages, from £295 setup, and an All-In crew at £1,295 setup and £549 a month. Draft pricing. Nothing goes out without your yes.",
         "offers": {
-          "@type": "Offer",
-          "price": "1000",
+          "@type": "AggregateOffer",
+          "lowPrice": "179",
+          "highPrice": "549",
           "priceCurrency": "GBP",
-          "description": "One-off setup fee. The monthly retainer is quoted on the demo call and tailored to the business."
+          "offerCount": "9",
+          "description": "Monthly prices are draft. Setup is a separate one-off, from £295, or £1,295 for All-In."
         },
         "provider": { "@id": "https://toolstack.tech/vora/#org" },
         "audience": { "@type": "BusinessAudience", "audienceType": "Service businesses" }
@@ -102,12 +104,12 @@
           {
             "@type": "Question",
             "name": "What does setup cost?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Setup is a one-off fee of £1,000. That covers getting your team in place around the way your business works." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Setup is a one-off fee for the package you choose, from £295 for Reputation to £1,295 for All-In. Draft pricing. The monthly fee is shown on each package." }
           },
           {
             "@type": "Question",
             "name": "What is the monthly retainer?",
-            "acceptedAnswer": { "@type": "Answer", "text": "After setup you pay one monthly retainer. It is quoted on the demo call and tailored to your business. You do not manage a separate bill for the running of the team." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Each package has a monthly price that covers Grok Bot Super and the retainer. All-In, the whole crew, is £549 a month. Draft pricing. From three packages up, All-In is cheaper." }
           },
           {
             "@type": "Question",
@@ -137,6 +139,7 @@
       <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="main" id="nav" aria-label="Main">
         <a href="#how">How It Works</a>
+        <a href="#pricing">Packages</a>
         <a href="#team">Your AI Team</a>
         <a href="#features">Features</a>
         <a href="#about">About VORA</a>
@@ -160,11 +163,11 @@
       <div class="hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span class="pill">Early access</span> Your business. Your AI team.</p>
-          <h1>Meet Your New <em>AI Team.</em></h1>
-          <p class="lede">VORA is an AI team for service businesses. Calls get answered, quotes go out, bookings are made and the admin is done, while you stay with the customer.</p>
+          <h1>Hire a whole department.</h1>
+          <p class="lede">Pick a function. Each one is a character with a crew of bots. You approve everything.</p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#team">Meet your AI team</a>
-            <a class="btn btn-ghost" href="#demo">Request a demo</a>
+            <a class="btn btn-primary" href="#demo">Book a demo call</a>
+            <a class="btn btn-ghost" href="#allin">See the All-In deal</a>
           </div>
         </div>
         <div class="stage">
@@ -518,37 +521,70 @@
     </section>
 
     <section id="pricing">
-      <div class="wrap center">
-        <p class="eyebrow">Pricing</p>
-        <h2>One Setup Fee. One Monthly Retainer.</h2>
-        <p class="lede">You pay £1,000 once to set the team up around your business. After that, one monthly retainer covers the subscription and the time we spend looking after it. The retainer is quoted on your demo call.</p>
-        <div class="price-grid">
-          <article class="price-card reveal">
-            <p class="mono">Setup</p>
-            <strong class="fee">£1,000</strong>
-            <p>One-off. We learn how you work, put the team in place, and you approve what goes out.</p>
-            <p class="mono" style="margin-top:18px">Then, each month</p>
-            <p style="margin:8px 0 0;font-weight:750;color:var(--navy)">Monthly retainer: tailored to your business</p>
-            <p class="note">Quoted on the demo call. One amount. You are not left managing a separate running cost.</p>
-          </article>
-          <article class="invoice reveal" aria-label="Sample monthly invoice. Amounts for the retainer are quoted on the demo, not shown here.">
-            <p class="mono">Example invoice · sample</p>
-            <p style="margin:8px 0 0;font-weight:750;color:var(--navy)">VORA · monthly retainer</p>
-            <p class="note">Bill to: your business. This layout is an illustration. The figure is agreed on your demo.</p>
-            <table>
-              <caption class="sr-only">Sample monthly invoice lines</caption>
-              <thead><tr><th>Line</th><th>Amount</th></tr></thead>
-              <tbody>
-                <tr><td>Subscription and usage</td><td>Included in your retainer</td></tr>
-                <tr><td>Service time</td><td>Included in your retainer</td></tr>
-                <tr><td><strong>Monthly retainer</strong></td><td><strong>Tailored to your business</strong></td></tr>
-              </tbody>
-            </table>
-            <p class="note">Setup of £1,000 is invoiced once, separately from this monthly bill.</p>
-          </article>
+      <div class="market-bar" id="market-bar">
+        <div class="wrap">
+          <div class="chips" id="market-chips" role="group" aria-label="Filter by job"></div>
+          <div class="market-selects">
+            <label class="sr-only" for="trade">Trade</label>
+            <select class="market-select" id="trade" aria-label="Trade">
+              <option value="all">All trades</option>
+              <option value="trades">Trades</option>
+              <option value="cleaners">Cleaners</option>
+              <option value="salons">Salons &amp; clinics</option>
+              <option value="shops">Shops</option>
+            </select>
+            <label class="sr-only" for="sort">Sort</label>
+            <select class="market-select" id="sort" aria-label="Sort">
+              <option value="popular">Most popular</option>
+              <option value="price">Price low to high</option>
+              <option value="bots">Fewest bots first</option>
+            </select>
+          </div>
+          <button class="chip filter-open" id="filter-open" type="button">Filter</button>
         </div>
       </div>
+      <div class="wrap">
+        <p class="eyebrow">Packages</p>
+        <h2>Eight departments. One crew.</h2>
+        <p class="lede">Each package is a character who runs one part of the business, with a small crew of bots underneath. Every bot drafts. Nothing is sent, posted or paid without your yes. Draft pricing.</p>
+        <div class="pkg-grid" id="pkg-grid"></div>
+        <p id="pkg-empty" hidden>No packages in this filter.</p>
+        <article class="allin" id="allin"></article>
+      </div>
     </section>
+    <div class="drawer" id="pkg-drawer" hidden>
+      <div class="drawer-scrim" id="drawer-scrim"></div>
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+        <div class="drawer-top">
+          <h2 id="drawer-title">Package</h2>
+          <button class="btn btn-ghost" id="drawer-close" type="button">Close</button>
+        </div>
+        <div id="drawer-body"></div>
+      </div>
+    </div>
+    <div class="filter-sheet" id="filter-sheet" hidden>
+      <div class="filter-card">
+        <h2>Filter</h2>
+        <label>Trade
+          <select id="sheet-trade">
+            <option value="all">All trades</option>
+            <option value="trades">Trades</option>
+            <option value="cleaners">Cleaners</option>
+            <option value="salons">Salons &amp; clinics</option>
+            <option value="shops">Shops</option>
+          </select>
+        </label>
+        <label>Sort
+          <select id="sheet-sort">
+            <option value="popular">Most popular</option>
+            <option value="price">Price low to high</option>
+            <option value="bots">Fewest bots first</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" id="filter-close" type="button">Done</button>
+      </div>
+    </div>
+    <div class="crew" id="crew" hidden></div>
 
     <section class="band" id="demo">
       <div class="wrap center">
@@ -609,9 +645,9 @@
           <details class="faq reveal"><summary><h3>Do I approve what goes out?</h3></summary><p>Yes. You approve the important stuff before it goes out. The team uses your business details so replies can sound like you. Exact capabilities are confirmed during your demo.</p></details>
           <details class="faq reveal"><summary><h3>Is the dashboard on this page a live product?</h3></summary><p>No. It is an illustrative preview with sample data, and a concept, not a live product screen.</p></details>
           <details class="faq reveal"><summary><h3>How do I request a demo?</h3></summary><p>Use the form on this page. We read what you send, then call you to talk through the work and quote the monthly retainer. Nothing is set up until you say yes.</p></details>
-          <details class="faq reveal"><summary><h3>What does setup cost?</h3></summary><p>Setup is a one-off fee of £1,000. That covers getting your team in place around the way your business works.</p></details>
-          <details class="faq reveal"><summary><h3>What is the monthly retainer?</h3></summary><p>After setup you pay one monthly retainer. It is quoted on the demo call and tailored to your business. You do not manage a separate bill for the running of the team.</p></details>
-          <details class="faq reveal"><summary><h3>How is the monthly invoice set out?</h3></summary><p>A sample monthly invoice shows two lines, Subscription and usage, and Service time. Both sit inside the retainer. The retainer amount is quoted on your demo, not listed as a fixed figure on this page.</p></details>
+          <details class="faq reveal"><summary><h3>What does setup cost?</h3></summary><p>Setup is a one-off fee for the package you choose. Reputation is £295. All-In, all eight departments, is £1,295. These are draft prices.</p></details>
+          <details class="faq reveal"><summary><h3>What is the monthly price?</h3></summary><p>Each package has one monthly price. It covers Grok Bot Super and the retainer. All-In is £549 a month. From three packages up, All-In costs less than buying them separately.</p></details>
+          <details class="faq reveal"><summary><h3>Do I approve what the bots send?</h3></summary><p>Yes. Every bot drafts. Nothing is sent, posted or paid without your yes.</p></details>
         </div>
       </div>
     </section>
@@ -640,6 +676,7 @@
   </footer>
   <script type="module" src="/vora/page.js"></script>
   <script type="module" src="/vora/loops.js"></script>
+  <script type="module" src="/vora/market.js"></script>
   <script type="module" src="/vora/bots3d.js"></script>
 </body>
 </html>

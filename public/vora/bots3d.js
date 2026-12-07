@@ -8,6 +8,61 @@ const COLOURS = {
   spark: 0xec4899,
   bolt: 0x64748b,
   muddy: 0x1e293b,
+  rosie: 0x0f766e,
+  max: 0xc2410c,
+  penny: 0x0e7490,
+  suds: 0x0284c7,
+  otto: 0x4338ca,
+  skye: 0xdb2777,
+  ruby: 0xe11d48,
+  cass: 0x475569,
+  quill: 0xd97706,
+  nudge: 0xea580c,
+  ring: 0xf97316,
+  coin: 0x0891b2,
+  ledger: 0x155e75,
+  sort: 0x0369a1,
+  sweep: 0x0ea5e9,
+  pair: 0x38bdf8,
+  fold: 0x7dd3fc,
+  shift: 0x4f46e5,
+  route: 0x6366f1,
+  crate: 0x3730a3,
+  buzz: 0xf472b6,
+  snap: 0xbe185d,
+  star: 0xfb7185,
+  pin: 0xf43f5e,
+  badge: 0x334155,
+  jot: 0x94a3b8,
+};
+
+const KINDS = {
+  rosie: "headset",
+  max: "board",
+  penny: "coin",
+  suds: "broom",
+  otto: "rota",
+  skye: "horn",
+  ruby: "pin",
+  cass: "badge",
+  quill: "pen",
+  nudge: "bell",
+  ring: "phone",
+  coin: "coin",
+  ledger: "book",
+  sort: "inbox",
+  sweep: "broom",
+  pair: "pair",
+  fold: "folder",
+  shift: "rota",
+  route: "arrow",
+  crate: "crate",
+  buzz: "horn",
+  snap: "camera",
+  star: "star",
+  pin: "pin",
+  badge: "badge",
+  jot: "papers",
 };
 
 const reduce = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -106,8 +161,99 @@ function accessory(name, shell, dark) {
     const cap = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12), new THREE.MeshStandardMaterial({ color: 0xf5b942, emissive: 0xf5b942, emissiveIntensity: 0.25, roughness: 0.35 }));
     cap.position.y = 0.62;
     group.add(cap);
+  } else if (KINDS[name]) {
+    addKind(group, KINDS[name], shell, dark);
   }
   return group;
+}
+
+function addKind(group, kind, shell, dark) {
+  const paper = new THREE.MeshPhysicalMaterial({ color: 0xfffaf3, roughness: 0.4 });
+  const white = new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.28, clearcoat: 0.4 });
+  const box = (w, h, d, mat, x, y, z) => {
+    const mesh = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+    mesh.position.set(x, y, z);
+    group.add(mesh);
+    return mesh;
+  };
+  if (kind === "headset") {
+    const band = new THREE.Mesh(new THREE.TorusGeometry(0.56, 0.045, 8, 24, Math.PI), dark);
+    band.rotation.z = Math.PI;
+    band.position.set(0, 0.05, 0);
+    group.add(band);
+    box(0.16, 0.26, 0.12, dark, -0.62, -0.02, 0.16);
+    box(0.16, 0.26, 0.12, dark, 0.62, -0.02, 0.16);
+  } else if (kind === "board" || kind === "papers") {
+    box(0.3, 0.4, 0.04, paper, 0.72, -0.08, 0.18);
+    box(0.2, 0.04, 0.05, dark, 0.72, 0.04, 0.22);
+  } else if (kind === "coin") {
+    const coin = new THREE.Mesh(new THREE.CylinderGeometry(0.16, 0.16, 0.05, 20), new THREE.MeshStandardMaterial({ color: 0xf5b942, metalness: 0.6, roughness: 0.3 }));
+    coin.rotation.x = Math.PI / 2;
+    coin.position.set(0.62, 0.02, 0.16);
+    group.add(coin);
+  } else if (kind === "broom") {
+    box(0.05, 0.7, 0.05, dark, 0.7, -0.1, 0.1);
+    box(0.28, 0.12, 0.08, shell, 0.7, -0.42, 0.12);
+  } else if (kind === "rota") {
+    box(0.36, 0.28, 0.04, white, 0.66, -0.02, 0.16);
+    box(0.36, 0.08, 0.05, shell, 0.66, 0.1, 0.18);
+  } else if (kind === "horn") {
+    const cone = new THREE.Mesh(new THREE.ConeGeometry(0.12, 0.28, 12), shell);
+    cone.rotation.z = -Math.PI / 2;
+    cone.position.set(0.68, 0.05, 0.12);
+    group.add(cone);
+  } else if (kind === "pin") {
+    const pin = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 12), new THREE.MeshStandardMaterial({ color: 0xe11d48, roughness: 0.3 }));
+    pin.position.set(0.62, 0.08, 0.14);
+    group.add(pin);
+    box(0.04, 0.22, 0.04, dark, 0.62, -0.12, 0.14);
+  } else if (kind === "badge") {
+    box(0.26, 0.32, 0.04, white, 0.66, -0.02, 0.16);
+    const gem = new THREE.Mesh(new THREE.OctahedronGeometry(0.08, 0), new THREE.MeshStandardMaterial({ color: 0xf5b942, emissive: 0xf5b942, emissiveIntensity: 0.3 }));
+    gem.position.set(0.66, 0.02, 0.2);
+    group.add(gem);
+  } else if (kind === "pen") {
+    box(0.28, 0.36, 0.04, paper, 0.68, -0.06, 0.16);
+    box(0.04, 0.28, 0.04, dark, 0.78, 0.02, 0.2);
+  } else if (kind === "bell") {
+    const bell = new THREE.Mesh(new THREE.SphereGeometry(0.14, 16, 12, 0, Math.PI * 2, 0, Math.PI / 1.6), shell);
+    bell.position.set(0.62, 0.08, 0.12);
+    group.add(bell);
+  } else if (kind === "phone") {
+    box(0.16, 0.28, 0.04, dark, 0.66, -0.02, 0.16);
+    box(0.1, 0.06, 0.05, white, 0.66, 0.06, 0.2);
+  } else if (kind === "book") {
+    box(0.32, 0.24, 0.06, paper, 0.66, -0.06, 0.14);
+    box(0.32, 0.24, 0.03, white, 0.68, -0.04, 0.18);
+  } else if (kind === "inbox") {
+    box(0.34, 0.16, 0.2, white, 0.66, -0.16, 0.1);
+    box(0.22, 0.04, 0.12, shell, 0.66, -0.06, 0.12);
+  } else if (kind === "pair") {
+    const a = new THREE.Mesh(new THREE.SphereGeometry(0.1, 14, 10), white);
+    const b = new THREE.Mesh(new THREE.SphereGeometry(0.1, 14, 10), white);
+    a.position.set(0.52, 0.02, 0.14);
+    b.position.set(0.72, -0.02, 0.16);
+    group.add(a, b);
+  } else if (kind === "folder") {
+    box(0.34, 0.26, 0.04, paper, 0.66, -0.06, 0.14);
+    box(0.16, 0.06, 0.05, shell, 0.58, 0.08, 0.18);
+  } else if (kind === "arrow") {
+    box(0.34, 0.08, 0.05, shell, 0.62, 0.02, 0.14);
+    box(0.12, 0.12, 0.05, shell, 0.78, 0.02, 0.14);
+  } else if (kind === "crate") {
+    box(0.3, 0.24, 0.22, paper, 0.66, -0.16, 0.1);
+    box(0.32, 0.04, 0.04, dark, 0.66, -0.04, 0.1);
+  } else if (kind === "camera") {
+    box(0.26, 0.18, 0.12, dark, 0.66, -0.02, 0.14);
+    const lens = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 0.06, 14), white);
+    lens.rotation.x = Math.PI / 2;
+    lens.position.set(0.66, -0.02, 0.22);
+    group.add(lens);
+  } else if (kind === "star") {
+    const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.16, 0), new THREE.MeshStandardMaterial({ color: 0xffd34d, emissive: 0xffd34d, emissiveIntensity: 0.5, roughness: 0.28 }));
+    star.position.set(0.6, 0.12, 0.12);
+    group.add(star);
+  }
 }
 
 export function createBot(name, simple) {
@@ -191,8 +337,15 @@ function fit(renderer, canvas) {
 }
 
 function viewOf(canvas) {
+  const host = canvas.closest(".agent, .pkg, .bot-row, .allin");
+  if (host && host.dataset.off === "1") return false;
   const card = canvas.closest(".agent");
-  if (!card) return true;
+  if (!card) {
+    const panel = canvas.closest(".pkg, .bot-row, .allin");
+    if (!panel) return true;
+    const rect = panel.getBoundingClientRect();
+    return rect.width > 0 && rect.bottom > 0 && rect.top < window.innerHeight + 80;
+  }
   if (card.dataset.off === "1") return false;
   const back = Boolean(canvas.closest(".side.back"));
   const open = card.classList.contains("is-open") || card.matches(":hover") || card.matches(":focus-within");
@@ -204,13 +357,19 @@ const views = [];
 function attachPortrait(canvas) {
   if (canvas._vora) return canvas._vora;
   const simple = modest();
-  const renderer = new THREE.WebGLRenderer({
-    canvas,
-    alpha: true,
-    antialias: !simple,
-    powerPreference: simple ? "low-power" : "default",
-    failIfMajorPerformanceCaveat: false,
-  });
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({
+      canvas,
+      alpha: true,
+      antialias: !simple,
+      powerPreference: simple ? "low-power" : "default",
+      failIfMajorPerformanceCaveat: false,
+    });
+  } catch (err) {
+    console.warn("VORA portrait unavailable", err);
+    return null;
+  }
   if (!renderer.getContext()) return null;
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
@@ -286,7 +445,7 @@ function renderView(view, now) {
   const breathe = reduce() ? 0 : Math.sin(t * 1.7 + bot.phase) * 0.035;
   bot.group.position.y = breathe;
   bot.group.rotation.z = reduce() ? 0 : Math.sin(t * 1.1 + bot.phase) * 0.03;
-  if (view.canvas.closest(".mascot-panel")) frameToBounds(view.camera, bot.group, aspect);
+  if (view.canvas.closest(".mascot-panel, .pkg-panel")) frameToBounds(view.camera, bot.group, aspect);
   else frameCharacter(view.camera, aspect);
   const aimX = view.pointer.on ? view.pointer.x : 0;
   const aimY = view.pointer.on ? view.pointer.y : 0;
@@ -297,6 +456,24 @@ function renderView(view, now) {
   const blink = !reduce() && Math.sin(t * 0.65 + bot.phase * 2) > 0.985;
   bot.eyes.forEach((eye) => { eye.scale.y = blink ? 0.08 : 1; });
   view.renderer.render(view.scene, view.camera);
+}
+
+function releaseView(view) {
+  if (!view) return;
+  view.running = false;
+  cancelAnimationFrame(view.raf);
+  const old = view.canvas;
+  const fresh = old.cloneNode();
+  old.replaceWith(fresh);
+  try {
+    view.renderer.dispose();
+    view.renderer.forceContextLoss();
+  } catch (err) {
+    console.warn("VORA portrait release failed", err);
+  }
+  const index = views.indexOf(view);
+  if (index >= 0) views.splice(index, 1);
+  delete old._vora;
 }
 
 function kick(view) {
@@ -348,16 +525,30 @@ export function mountPortraits() {
         const card = entry.target;
         card.dataset.off = entry.isIntersecting ? "0" : "1";
         if (!entry.isIntersecting) {
-          card.querySelectorAll("canvas.bot-live").forEach((canvas) => {
-            const view = canvas._vora;
-            if (!view) return;
-            view.running = false;
-            cancelAnimationFrame(view.raf);
-          });
+          if (card.classList.contains("agent")) {
+            card.querySelectorAll("canvas.bot-live").forEach((canvas) => {
+              const view = canvas._vora;
+              if (!view) return;
+              view.running = false;
+              cancelAnimationFrame(view.raf);
+            });
+          } else {
+            card.querySelectorAll("canvas.bot-live").forEach((canvas) => releaseView(canvas._vora));
+          }
         } else scan();
       });
     }, { threshold: 0.15 });
-    document.querySelectorAll(".agent").forEach((card) => io.observe(card));
+    const watch = (node) => {
+      if (!node || node._voraWatch) return;
+      node._voraWatch = true;
+      io.observe(node);
+    };
+    const hosts = () => document.querySelectorAll(".agent, .pkg, .bot-row, .allin");
+    hosts().forEach(watch);
+    document.addEventListener("vora-scan", () => {
+      hosts().forEach(watch);
+      scan();
+    });
   }
 }
 

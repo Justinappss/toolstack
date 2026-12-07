@@ -1,0 +1,426 @@
+import { ALLIN, CHIPS, PACKAGES, POPULAR, TRADES, byId, gbp } from "/vora/roster.js";
+
+const reduce = document.documentElement.classList.contains("reduce");
+const money = (pkg) => `${gbp(pkg.setup)} setup · ${gbp(pkg.monthly)}/mo`;
+
+const state = {
+  chip: "all",
+  trade: "all",
+  sort: "popular",
+  crew: [],
+  open: null,
+  tab: "front",
+  playing: null,
+};
+
+function el(tag, cls, text) {
+  const node = document.createElement(tag);
+  if (cls) node.className = cls;
+  if (text != null) node.textContent = text;
+  return node;
+}
+
+function panel(agent) {
+  const wrap = el("div", "pkg-panel");
+  const canvas = document.createElement("canvas");
+  canvas.className = "bot-live";
+  canvas.dataset.agent = agent;
+  canvas.dataset.view = "card";
+  canvas.width = 280;
+  canvas.height = 320;
+  canvas.setAttribute("aria-hidden", "true");
+  const loop = el("div", "pkg-loop");
+  loop.hidden = true;
+  loop.append(el("p", "pkg-loop-title"), el("p", "pkg-loop-line"), el("p", "pkg-loop-end"));
+  wrap.append(canvas, loop);
+  return wrap;
+}
+
+function paintLoop(host, step) {
+  const box = host.querySelector(".pkg-loop");
+  if (!box) return;
+  host.classList.add("is-playing");
+  box.hidden = false;
+  box.querySelector(".pkg-loop-title").textContent = step.title;
+  box.querySelector(".pkg-loop-line").textContent = step.line;
+  const end = box.querySelector(".pkg-loop-end");
+  end.textContent = step.end || "";
+  end.hidden = !step.end;
+}
+
+function stopPlay(host) {
+  if (!host) return;
+  window.clearInterval(host._loopTimer);
+  host._loopTimer = 0;
+  host.classList.remove("is-playing");
+  const box = host.querySelector(".pkg-loop");
+  if (box) box.hidden = true;
+  if (state.playing === host) state.playing = null;
+}
+
+function playOnce(host, steps) {
+  if (reduce || !host || !steps || !steps.length) return;
+  if (state.playing && state.playing !== host) stopPlay(state.playing);
+  stopPlay(host);
+  state.playing = host;
+  let index = 0;
+  paintLoop(host, steps[0]);
+  const started = performance.now();
+  host._loopTimer = window.setInterval(() => {
+    index += 1;
+    if (index >= steps.length || performance.now() - started > 8000) {
+      stopPlay(host);
+      return;
+    }
+    paintLoop(host, steps[index]);
+  }, 1500);
+}
+
+function card(pkg) {
+  const article = el("article", "pkg");
+  article.dataset.id = pkg.id;
+  article.dataset.fn = pkg.fn;
+  article.tabIndex = 0;
+  article.setAttribute("role", "button");
+  article.setAttribute("aria-haspopup", "dialog");
+  article.setAttribute("aria-label", `${pkg.name}. ${pkg.who}, ${pkg.title}. ${money(pkg)}. Open`);
+  article.append(panel(pkg.lead));
+  const body = el("div", "pkg-body");
+  body.append(el("h3", "pkg-name", pkg.name));
+  body.append(el("p", "pkg-who", `${pkg.who} · ${pkg.title}`));
+  body.append(el("p", "pkg-pitch", pkg.pitch));
+  const chips = el("ul", "pkg-bots");
+  pkg.bots.forEach((bot) => chips.append(el("li", "", bot.name)));
+  body.append(chips);
+  body.append(el("p", "pkg-price", money(pkg)));
+  const open = el("span", "pkg-open", "Open ›");
+  body.append(open);
+  const flag = el("span", "pkg-flag", "✓ In your crew");
+  flag.hidden = true;
+  body.append(flag);
+  article.append(body);
+  article._pkg = pkg;
+  return article;
+}
+
+function renderGrid() {
+  const grid = document.getElementById("pkg-grid");
+  if (!grid) return;
+  const list = PACKAGES.filter((pkg) => state.chip === "all" || pkg.fn === state.chip);
+  const order = TRADES[state.trade] || POPULAR;
+  list.sort((a, b) => {
+    if (state.sort === "price") return a.monthly - b.monthly || a.name.localeCompare(b.name);
+    if (state.sort === "bots") return a.bots.length - b.bots.length || a.name.localeCompare(b.name);
+    return order.indexOf(a.id) - order.indexOf(b.id);
+  });
+  grid.replaceChildren();
+  list.forEach((pkg) => {
+    const node = card(pkg);
+    if (state.crew.includes(pkg.id)) node.classList.add("is-in");
+    const boosted = state.trade !== "all" && order.indexOf(pkg.id) < 3;
+    node.classList.toggle("is-fit", boosted);
+    const flag = node.querySelector(".pkg-flag");
+    if (flag) flag.hidden = !state.crew.includes(pkg.id);
+    grid.append(node);
+  });
+  const empty = document.getElementById("pkg-empty");
+  if (empty) empty.hidden = list.length > 0;
+  document.dispatchEvent(new Event("vora-scan"));
+}
+
+function renderAllIn() {
+  const host = document.getElementById("allin");
+  if (!host) return;
+  host.className = "allin";
+  host.replaceChildren();
+  const stage = el("div", "allin-stage");
+  stage.append(panel("muddy"));
+  const copy = el("div", "allin-copy");
+  copy.append(el("p", "allin-kicker", "Best value · all 8 functions · 24 bots"));
+  copy.append(el("h3", "", "All-In: The Whole Crew"));
+  copy.append(el("p", "pkg-who", "Muddy · General Manager"));
+  copy.append(el("p", "pkg-pitch", ALLIN.pitch));
+  const prices = el("p", "allin-prices");
+  const was = el("s", "", `${gbp(ALLIN.wasSetup)} + ${gbp(ALLIN.wasMonthly)}/mo`);
+  prices.append(was, document.createTextNode(`  ${gbp(ALLIN.setup)} + ${gbp(ALLIN.monthly)}/mo`));
+  copy.append(prices);
+  copy.append(el("p", "note", `You save ${gbp(ALLIN.saveSetup)} on setup and ${gbp(ALLIN.saveMonthly)} a month.`));
+  const actions = el("div", "pkg-actions");
+  const open = el("button", "btn btn-primary", "See the Whole Crew");
+  open.type = "button";
+  open.addEventListener("click", () => openDrawer("allin"));
+  actions.append(open);
+  copy.append(actions);
+  host.append(stage, copy);
+  host.classList.toggle("is-in", state.crew.includes("allin"));
+}
+
+function botRow(bot) {
+  const row = el("article", "bot-row");
+  row._steps = bot.loop;
+  row.append(panel(bot.id));
+  const copy = el("div", "bot-copy");
+  copy.append(el("h4", "", bot.name));
+  copy.append(el("p", "pkg-who", bot.role));
+  copy.append(el("p", "", bot.line));
+  row.append(copy);
+  return row;
+}
+
+function fillDrawer(id) {
+  const pkg = byId(id);
+  const drawer = document.getElementById("pkg-drawer");
+  const body = document.getElementById("drawer-body");
+  const title = document.getElementById("drawer-title");
+  if (!pkg || !drawer || !body) return;
+  state.open = id;
+  title.textContent = pkg.name;
+  body.replaceChildren();
+  const head = el("div", "drawer-head");
+  head.append(panel(pkg.lead));
+  const who = el("div", "");
+  who.append(el("p", "pkg-who", `${pkg.who} · ${pkg.title}`));
+  who.append(el("p", "pkg-pitch", pkg.pitch));
+  head.append(who);
+  body.append(head);
+  const price = el("div", "drawer-price");
+  price.append(el("p", "pkg-price", money(pkg)));
+  price.append(el("p", "note", "Covers Grok Bot Super + set-up and care by Justin · Draft pricing"));
+  body.append(price);
+
+  if (id === "allin") {
+    const tabs = el("div", "drawer-tabs");
+    tabs.setAttribute("role", "tablist");
+    PACKAGES.forEach((item) => {
+      const tab = el("button", "drawer-tab", item.name);
+      tab.type = "button";
+      tab.setAttribute("role", "tab");
+      tab.setAttribute("aria-selected", String(item.id === state.tab));
+      tab.classList.toggle("on", item.id === state.tab);
+      tab.addEventListener("click", () => {
+        state.tab = item.id;
+        fillDrawer("allin");
+      });
+      tabs.append(tab);
+    });
+    body.append(tabs);
+    const current = byId(state.tab);
+    current.bots.forEach((bot) => body.append(botRow(bot)));
+  } else {
+    const label = el("h4", "drawer-label", "Bots inside");
+    body.append(label);
+    pkg.bots.forEach((bot) => body.append(botRow(bot)));
+  }
+
+  body.append(el("p", "trust-line", "Drafts everything. Nothing goes out without your yes."));
+  const actions = el("div", "drawer-actions");
+  const add = el("button", "btn btn-primary", state.crew.includes(id) ? "Remove from my crew" : "Add to my crew");
+  add.type = "button";
+  add.addEventListener("click", () => toggleCrew(id));
+  const demo = el("a", "btn btn-ghost", "Book a demo call");
+  demo.href = "#demo";
+  demo.addEventListener("click", closeDrawer);
+  actions.append(add, demo);
+  if (id !== "allin") {
+    const link = el("button", "text-link", "Or get every department with All-In");
+    link.type = "button";
+    link.addEventListener("click", () => openDrawer("allin"));
+    actions.append(link);
+  }
+  body.append(actions);
+  drawer.hidden = false;
+  document.body.classList.add("drawer-open");
+  document.getElementById("drawer-close")?.focus();
+  document.dispatchEvent(new Event("vora-scan"));
+  const headPanel = body.querySelector(".drawer-head .pkg-panel");
+  if (headPanel) playOnce(headPanel, pkg.loop);
+}
+
+function openDrawer(id) {
+  fillDrawer(id);
+}
+
+function closeDrawer() {
+  const drawer = document.getElementById("pkg-drawer");
+  if (!drawer || drawer.hidden) return;
+  const id = state.open;
+  drawer.querySelectorAll(".pkg-panel").forEach((panel) => stopPlay(panel));
+  drawer.hidden = true;
+  document.body.classList.remove("drawer-open");
+  state.open = null;
+  document.querySelector(`.pkg[data-id="${id}"]`)?.focus();
+}
+
+function toggleCrew(id) {
+  if (id === "allin") {
+    state.crew = state.crew.includes("allin") ? [] : ["allin"];
+  } else if (state.crew.includes(id)) {
+    state.crew = state.crew.filter((item) => item !== id);
+  } else {
+    state.crew = state.crew.filter((item) => item !== "allin");
+    state.crew.push(id);
+  }
+  renderGrid();
+  renderAllIn();
+  renderTray();
+  if (state.open) fillDrawer(state.open);
+}
+
+function renderTray() {
+  const tray = document.getElementById("crew");
+  if (!tray) return;
+  if (!state.crew.length) {
+    tray.hidden = true;
+    tray.replaceChildren();
+    return;
+  }
+  tray.hidden = false;
+  tray.replaceChildren();
+  if (state.crew.includes("allin")) {
+    tray.append(el("p", "", "Your crew: All-In · £549/mo"));
+    const clear = el("button", "btn btn-ghost", "Clear");
+    clear.type = "button";
+    clear.addEventListener("click", () => toggleCrew("allin"));
+    tray.append(clear);
+    return;
+  }
+  const monthly = state.crew.reduce((sum, id) => sum + (byId(id)?.monthly || 0), 0);
+  const noun = state.crew.length === 1 ? "function" : "functions";
+  tray.append(el("p", "", `Your crew: ${state.crew.length} ${noun} · ${gbp(monthly)}/mo`));
+  if (state.crew.length >= 3) {
+    tray.append(el("p", "crew-hint", "All-In is cheaper at £549/mo"));
+    const swap = el("button", "btn btn-primary", "Switch");
+    swap.type = "button";
+    swap.addEventListener("click", () => {
+      state.crew = ["allin"];
+      renderGrid();
+      renderAllIn();
+      renderTray();
+      document.getElementById("allin")?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+    });
+    tray.append(swap);
+  }
+}
+
+function bind() {
+  const bar = document.getElementById("market-bar");
+  if (!bar) return;
+  bar.querySelectorAll("[data-chip]").forEach((button) => {
+    button.addEventListener("click", () => {
+      state.chip = button.dataset.chip;
+      bar.querySelectorAll("[data-chip]").forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+      renderGrid();
+    });
+  });
+  document.getElementById("trade")?.addEventListener("change", (event) => {
+    state.trade = event.target.value;
+    renderGrid();
+  });
+  document.getElementById("sort")?.addEventListener("change", (event) => {
+    state.sort = event.target.value;
+    renderGrid();
+  });
+  document.getElementById("pkg-grid")?.addEventListener("click", (event) => {
+    const cardNode = event.target.closest(".pkg");
+    if (!cardNode) return;
+    openDrawer(cardNode.dataset.id);
+  });
+  document.getElementById("pkg-grid")?.addEventListener("keydown", (event) => {
+    const cardNode = event.target.closest(".pkg");
+    if (!cardNode || (event.key !== "Enter" && event.key !== " ")) return;
+    event.preventDefault();
+    openDrawer(cardNode.dataset.id);
+  });
+  const grid = document.getElementById("pkg-grid");
+  grid?.addEventListener("pointerenter", (event) => {
+    const cardNode = event.target.closest(".pkg");
+    if (!cardNode || cardNode.dataset.off === "1" || cardNode.contains(event.relatedTarget)) return;
+    playOnce(cardNode.querySelector(".pkg-panel"), cardNode._pkg.loop);
+  }, true);
+  grid?.addEventListener("focusin", (event) => {
+    const cardNode = event.target.closest(".pkg");
+    if (!cardNode) return;
+    playOnce(cardNode.querySelector(".pkg-panel"), cardNode._pkg.loop);
+  });
+  grid?.addEventListener("pointerleave", (event) => {
+    const cardNode = event.target.closest(".pkg");
+    if (!cardNode || cardNode.contains(event.relatedTarget)) return;
+    stopPlay(cardNode.querySelector(".pkg-panel"));
+  }, true);
+  const allin = document.getElementById("allin");
+  allin?.addEventListener("pointerenter", () => playOnce(allin.querySelector(".pkg-panel"), ALLIN.loop));
+  allin?.addEventListener("pointerleave", () => stopPlay(allin.querySelector(".pkg-panel")));
+  allin?.addEventListener("focusin", () => playOnce(allin.querySelector(".pkg-panel"), ALLIN.loop));
+
+  document.getElementById("drawer-close")?.addEventListener("click", closeDrawer);
+  document.getElementById("drawer-scrim")?.addEventListener("click", closeDrawer);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeDrawer();
+  });
+
+  document.getElementById("filter-open")?.addEventListener("click", () => {
+    document.getElementById("filter-sheet").hidden = false;
+  });
+  document.getElementById("filter-close")?.addEventListener("click", () => {
+    document.getElementById("filter-sheet").hidden = true;
+  });
+  document.getElementById("sheet-trade")?.addEventListener("change", (event) => {
+    state.trade = event.target.value;
+    const desk = document.getElementById("trade");
+    if (desk) desk.value = state.trade;
+    renderGrid();
+  });
+  document.getElementById("sheet-sort")?.addEventListener("change", (event) => {
+    state.sort = event.target.value;
+    const desk = document.getElementById("sort");
+    if (desk) desk.value = state.sort;
+    renderGrid();
+  });
+
+  if ("IntersectionObserver" in window) {
+    const watch = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        const row = entry.target;
+        row.dataset.off = entry.isIntersecting ? "0" : "1";
+        if (!entry.isIntersecting) {
+          stopPlay(row.querySelector(".pkg-panel"));
+          return;
+        }
+        if (reduce) return;
+        const narrow = window.matchMedia("(max-width: 800px)").matches;
+        const steps = row.classList.contains("bot-row") ? row._steps : row._pkg?.loop || (row.classList.contains("allin") ? ALLIN.loop : null);
+        if (!steps) return;
+        if (!narrow && row.classList.contains("pkg")) return;
+        if (narrow && state.playing && state.playing !== row.querySelector(".pkg-panel")) return;
+        playOnce(row.querySelector(".pkg-panel"), steps);
+      });
+    }, { threshold: 0.6 });
+    const arm = () => {
+      document.querySelectorAll(".bot-row, .pkg, .allin").forEach((node) => {
+        if (node._armed) return;
+        node._armed = true;
+        watch.observe(node);
+      });
+    };
+    document.addEventListener("vora-scan", arm);
+    arm();
+  }
+}
+
+function boot() {
+  const chips = document.getElementById("market-chips");
+  if (!chips) return;
+  CHIPS.forEach((chip, index) => {
+    const button = el("button", "chip", chip.label);
+    button.type = "button";
+    button.dataset.chip = chip.id;
+    button.setAttribute("aria-pressed", String(index === 0));
+    chips.append(button);
+  });
+  renderGrid();
+  renderAllIn();
+  renderTray();
+  bind();
+}
+
+boot();
