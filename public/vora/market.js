@@ -38,6 +38,7 @@ function panel(agent) {
 
 const HANDS = {
   front: "front-desk",
+  care: "customer-care",
   sales: "sales-team",
   accounts: "accounting",
   cleaner: "cleaner",
@@ -165,11 +166,11 @@ function renderAllIn() {
   host.className = "allin";
   host.replaceChildren();
   const stage = el("div", "allin-stage");
-  stage.append(face("allin", "Muddy"));
+  stage.append(face("allin", "The Whole Crew"));
   const copy = el("div", "allin-copy");
-  copy.append(el("p", "allin-kicker", "Best value · all 8 functions · 24 bots"));
+  copy.append(el("p", "allin-kicker", "Best value · all 9 functions · 27 bots"));
   copy.append(el("h3", "", "All-In: The Whole Crew"));
-  copy.append(el("p", "pkg-who", "Muddy · General Manager"));
+  copy.append(el("p", "pkg-who", "The Whole Crew"));
   copy.append(el("p", "pkg-pitch", ALLIN.pitch));
   const prices = el("p", "allin-prices");
   const was = el("s", "", `${gbp(ALLIN.wasSetup)} + ${gbp(ALLIN.wasMonthly)}/mo`);
@@ -210,7 +211,7 @@ function fillDrawer(id) {
   const head = el("div", "drawer-head");
   head.append(panel(pkg.lead));
   const who = el("div", "");
-  who.append(el("p", "pkg-who", `${pkg.who} · ${pkg.title}`));
+  who.append(el("p", "pkg-who", pkg.title ? `${pkg.who} · ${pkg.title}` : pkg.who));
   who.append(el("p", "pkg-pitch", pkg.pitch));
   head.append(who);
   body.append(head);

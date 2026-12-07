@@ -37,7 +37,8 @@ export type QuoteLog = {
 type Pack = Card & { keys: string[] };
 
 const PACKS: Pack[] = [
-  { id: "front", name: "Front Desk", who: "Rosie", title: "Front Desk Manager", pitch: "Every call answered, every job in the diary.", setup: 475, monthly: 259, bots: ["Dot", "Pip", "Tick"], keys: ["call", "calls", "phone", "reception", "receptionist", "diary", "booking", "bookings", "missed", "after hours", "no-show", "whatsapp"] },
+  { id: "front", name: "Front Desk", who: "Rosie", title: "Front Desk Manager", pitch: "Every call answered, every job in the diary.", setup: 475, monthly: 259, bots: ["Dot", "Pip", "Tick"], keys: ["call", "calls", "phone", "reception", "receptionist", "diary", "booking", "bookings", "missed", "after hours", "no-show"] },
+  { id: "care", name: "Customer Care", who: "Muddy", title: "Customer Care Manager", pitch: "Every customer question answered, every job followed up.", setup: 395, monthly: 219, bots: ["Natter", "Mend", "Follow"], keys: ["customer care", "complaint", "complaints", "refund", "refunds", "aftercare", "after care", "check-in", "check in", "rebook", "rebooking", "website chat", "web chat", "support inbox", "unhappy customer"] },
   { id: "sales", name: "Sales Team", who: "Max", title: "Sales Manager", pitch: "Quotes out fast, chased until they land.", setup: 525, monthly: 279, bots: ["Tally", "Quill", "Nudge", "Ring"], keys: ["quote", "quotes", "pipeline", "lead", "leads", "chase", "follow up", "follow-up", "win back", "win-back", "outbound", "enquiry", "enquiries"] },
   { id: "accounts", name: "Accounting", who: "Penny", title: "Accounts Manager", pitch: "Invoices out, money in, books tidy.", setup: 425, monthly: 239, bots: ["Bolt", "Coin", "Ledger"], keys: ["invoice", "invoices", "payment", "payments", "overdue", "xero", "quickbooks", "books", "receipt", "receipts", "chase money"] },
   { id: "cleaner", name: "The Cleaner", who: "Suds", title: "Head of Housekeeping", pitch: "A clean inbox, tidy files and one contact list, every week.", setup: 450, monthly: 229, bots: ["Sort", "Sweep", "Pair", "Fold"], keys: ["inbox", "email", "emails", "spam", "files", "filing", "duplicate", "contacts", "unsubscribe", "paperwork pile"] },
@@ -50,12 +51,12 @@ const PACKS: Pack[] = [
 const ALLIN: Card = {
   id: "allin",
   name: "All-In: The Whole Crew",
-  who: "Muddy",
-  title: "General Manager",
-  pitch: "The whole business in a box. All 8 departments, 24 bots.",
+  who: "The Whole Crew",
+  title: "",
+  pitch: "The whole business in a box. All 9 departments, 27 bots.",
   setup: 1295,
   monthly: 549,
-  bots: ["All 24"],
+  bots: ["All 27"],
 };
 
 const SAFE = "The price covers setup, running and support. If you'd like to talk it through, book a call.";
@@ -135,7 +136,7 @@ function match(text: string): { card: Card | null; tools: number } {
 }
 
 function specLine(problem: string, extra: string, card: Card | null, price: { setup: number; monthly: number }): string {
-  if (card) return `${card.name} with ${card.who}: ${card.pitch} ${money(card.setup)} to set up, then ${money(card.monthly)} a month.`;
+  if (card) return card.id === "allin" ? `${card.name}: ${card.pitch} ${money(card.setup)} to set up, then ${money(card.monthly)} a month.` : `${card.name} with ${card.who}: ${card.pitch} ${money(card.setup)} to set up, then ${money(card.monthly)} a month.`;
   const job = clip(problem, 140);
   const found = (problem + " " + extra).match(/\b(phone|whatsapp|email|spreadsheet|excel|xero|quickbooks|google|calendar|instagram|facebook|sms)\b/gi);
   const tools = found ? [...new Set(found.map((word) => word.toLowerCase()))].slice(0, 3).join(", ") : "the tools you already use";

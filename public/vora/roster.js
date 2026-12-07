@@ -8,14 +8,14 @@ export const CHIPS = [
   { id: "tidy", label: "Tidy & legal" },
 ];
 
-export const POPULAR = ["front", "accounts", "sales", "reputation", "cleaner", "ops", "marketing", "compliance"];
+export const POPULAR = ["front", "care", "accounts", "sales", "reputation", "cleaner", "ops", "marketing", "compliance"];
 
 export const TRADES = {
   all: POPULAR,
-  trades: ["compliance", "front", "accounts", "sales", "reputation", "cleaner", "ops", "marketing"],
-  cleaners: ["ops", "front", "cleaner", "accounts", "sales", "reputation", "marketing", "compliance"],
-  salons: ["front", "reputation", "marketing", "accounts", "sales", "cleaner", "ops", "compliance"],
-  shops: ["accounts", "front", "marketing", "reputation", "sales", "cleaner", "ops", "compliance"],
+  trades: ["compliance", "front", "care", "accounts", "sales", "reputation", "cleaner", "ops", "marketing"],
+  cleaners: ["ops", "front", "care", "cleaner", "accounts", "sales", "reputation", "marketing", "compliance"],
+  salons: ["front", "care", "reputation", "marketing", "accounts", "sales", "cleaner", "ops", "compliance"],
+  shops: ["accounts", "front", "care", "marketing", "reputation", "sales", "cleaner", "ops", "compliance"],
 };
 
 const step = (title, line, end) => ({ title, line, end: end || "" });
@@ -42,6 +42,29 @@ export const PACKAGES = [
       { id: "dot", name: "Dot", role: "Receptionist", line: "Answers calls day and night, takes the name, address and job, takes messages, and books straight into the diary.", loop: [step("Call", "A customer rings"), step("Dot answers", "Name, address, the job"), step("Message", "Passed to you"), step("Diary", "Booked in", "Booked")] },
       { id: "pip", name: "Pip", role: "Customer support", line: "Answers the usual questions on WhatsApp, web chat and email, in your voice.", loop: [step("WhatsApp", "What are your hours?"), step("Pip replies", "Open until 1pm Saturday"), step("Your voice", "Held for your yes"), step("Sent", "You approved it", "Answered")] },
       { id: "tick", name: "Tick", role: "Bookings and reminders", line: "Confirms bookings, sends a reminder the day before, and offers a no-show two new slots.", loop: [step("Reminder", "Tomorrow, 9am"), step("No-show", "The slot goes empty"), step("Two slots", "Thu 2pm or Fri 9am"), step("Rebooked", "Fri 9am", "Rebooked")] },
+    ],
+  },
+  {
+    id: "care",
+    name: "Customer Care",
+    lead: "muddy",
+    who: "Muddy",
+    title: "Customer Care Manager",
+    pitch: "Every customer question answered, every job followed up.",
+    fn: "answer",
+    setup: 395,
+    monthly: 219,
+    split: "£80 + £139",
+    loop: [
+      step("A question", "A customer writes on the site"),
+      step("Natter answers", "Hours, price, then a booking"),
+      step("A complaint", "Mend drafts a reply"),
+      step("A week later", "Follow checks in", "Checked in"),
+    ],
+    bots: [
+      { id: "natter", name: "Natter", role: "Website and WhatsApp chat", line: "Answers questions on the website and WhatsApp, and books enquiries.", loop: [step("Chat", "A question on the site"), step("Natter answers", "Hours and a price"), step("Book", "An enquiry is booked"), step("Passed to you", "Waiting on your yes", "Booked")] },
+      { id: "mend", name: "Mend", role: "Support inbox", line: "Drafts replies to complaints, changes and refunds, and holds them for your yes.", loop: [step("Complaint", "A customer is unhappy"), step("Draft", "A careful reply"), step("Your yes", "Nothing is sent yet"), step("Ready", "Waiting to send", "Draft ready")] },
+      { id: "follow", name: "Follow", role: "Aftercare", line: "Sends aftercare check-ins and rebooking reminders after a job is done.", loop: [step("Job done", "A week has passed"), step("Check-in", "How did it go?"), step("Rebook", "A reminder drafted"), step("Ready", "Waiting on your yes", "Checked in")] },
     ],
   },
   {
@@ -211,18 +234,19 @@ export const ALLIN = {
   id: "allin",
   name: "All-In: The Whole Crew",
   lead: "muddy",
-  who: "Muddy",
-  title: "General Manager",
-  pitch: "The whole business in a box. All 8 departments, 24 bots.",
+  who: "The Whole Crew",
+  title: "",
+  pitch: "The whole business in a box. All 9 departments, 27 bots.",
   setup: 1295,
   monthly: 549,
-  wasSetup: 3340,
-  wasMonthly: 1852,
-  saveSetup: 2045,
-  saveMonthly: 1303,
+  wasSetup: 3735,
+  wasMonthly: 2071,
+  saveSetup: 2440,
+  saveMonthly: 1522,
   split: "£80 + £469",
   loop: [
     step("Front Desk", "Rosie lights up"),
+    step("Customer Care", "Muddy lights up"),
     step("Sales", "Max lights up"),
     step("Accounts", "Penny lights up"),
     step("The Cleaner", "Suds lights up"),

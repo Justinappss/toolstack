@@ -7,10 +7,26 @@ if (log && form && field && choices && result) {
   const turns = [];
 
   function bubble(text, who) {
-    const item = document.createElement("p");
-    item.className = who === "you" ? "intake-you" : "intake-bot";
-    item.textContent = text;
-    log.append(item);
+    if (who === "you") {
+      const item = document.createElement("p");
+      item.className = "intake-you";
+      item.textContent = text;
+      log.append(item);
+    } else {
+      const row = document.createElement("div");
+      row.className = "intake-row";
+      const img = document.createElement("img");
+      img.className = "intake-mini";
+      img.src = "/vora/hands/customer-care.webp";
+      img.alt = "Muddy";
+      img.width = 72;
+      img.height = 72;
+      const item = document.createElement("p");
+      item.className = "intake-bot";
+      item.textContent = text;
+      row.append(img, item);
+      log.append(row);
+    }
     log.scrollTop = log.scrollHeight;
   }
 
@@ -50,7 +66,7 @@ if (log && form && field && choices && result) {
       title.textContent = reply.card.name;
       const who = document.createElement("p");
       who.className = "pkg-who";
-      who.textContent = `${reply.card.who} · ${reply.card.title}`;
+      who.textContent = reply.card.title ? `${reply.card.who} · ${reply.card.title}` : reply.card.who;
       const pitch = document.createElement("p");
       pitch.textContent = reply.card.pitch;
       const price = document.createElement("p");
