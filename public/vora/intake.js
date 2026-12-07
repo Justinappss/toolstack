@@ -1,0 +1,128 @@
+const log = document.getElementById("intake-log");
+const form = document.getElementById("intake-form");
+const field = document.getElementById("intake-text");
+const choices = document.getElementById("intake-choices");
+const result = document.getElementById("intake-result");
+if (log && form && field && choices && result) {
+  const turns = [];
+
+  function bubble(text, who) {
+    const item = document.createElement("p");
+    item.className = who === "you" ? "intake-you" : "intake-bot";
+    item.textContent = text;
+    log.append(item);
+    log.scrollTop = log.scrollHeight;
+  }
+
+  function money(amount) {
+    return "£" + Number(amount).toLocaleString("en-GB");
+  }
+
+  function setWaiting(on) {
+    form.hidden = on;
+    choices.replaceChildren();
+    if (!on) field.focus();
+  }
+
+  function showChoices(items) {
+    form.hidden = true;
+    choices.replaceChildren();
+    items.forEach((item) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = item.id === "yes" ? "btn btn-primary" : "btn btn-ghost";
+      button.textContent = item.label;
+      button.addEventListener("click", () => {
+        bubble(item.label, "you");
+        turns.push({ type: "choice", choice: item.id });
+        ask();
+      });
+      choices.append(button);
+    });
+  }
+
+  function showResult(reply) {
+    result.replaceChildren();
+    if (reply.card) {
+      const card = document.createElement("article");
+      card.className = "intake-offer";
+      const title = document.createElement("h3");
+      title.textContent = reply.card.name;
+      const who = document.createElement("p");
+      who.className = "pkg-who";
+      who.textContent = `${reply.card.who} · ${reply.card.title}`;
+      const pitch = document.createElement("p");
+      pitch.textContent = reply.card.pitch;
+      const price = document.createElement("p");
+      price.className = "pkg-price";
+      price.textContent = `${money(reply.card.setup)} setup · ${money(reply.card.monthly)}/mo`;
+      const button = document.createElement("button");
+      button.type = "button";
+      button.className = "btn btn-primary";
+      button.textContent = `Open ${reply.card.name}`;
+      button.addEventListener("click", () => {
+        document.dispatchEvent(new CustomEvent("vora-open-package", { detail: reply.card.id }));
+      });
+      card.append(title, who, pitch, price, button);
+      result.append(card);
+    }
+    if (reply.custom) {
+      const card = document.createElement("article");
+      card.className = "intake-offer";
+      const title = document.createElement("h3");
+      title.textContent = "A one-off, built for this";
+      const price = document.createElement("p");
+      price.className = "pkg-price";
+      price.textContent = `${money(reply.custom.setup)} setup · ${money(reply.custom.monthly)}/mo`;
+      const button = document.createElement("a");
+      button.className = "btn btn-primary";
+      button.href = "#demo";
+      button.textContent = "Book a demo call";
+      button.addEventListener("click", () => {
+        const notes = document.getElementById("notes");
+        if (notes && reply.prefill) notes.value = reply.prefill;
+      });
+      card.append(title, price, button);
+      result.append(card);
+    }
+  }
+
+  async function ask() {
+    setWaiting(true);
+    let reply;
+    try {
+      const response = await fetch("/api/vora-intake", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ turns }),
+      });
+      const data = await response.json();
+      reply = data.reply;
+    } catch {
+      reply = null;
+    }
+    if (!reply || typeof reply.text !== "string") {
+      bubble("Something got in the way. Try that once more.", "bot");
+      setWaiting(false);
+      return;
+    }
+    bubble(reply.text, "bot");
+    if (reply.expect === "choice" && Array.isArray(reply.choices)) showChoices(reply.choices);
+    else if (reply.expect === "done") {
+      form.hidden = true;
+      showResult(reply);
+    } else setWaiting(false);
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const text = field.value.trim();
+    if (!text) return;
+    field.value = "";
+    bubble(text, "you");
+    turns.push({ type: "text", text });
+    ask();
+  });
+
+  ask();
+}

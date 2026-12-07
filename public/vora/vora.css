@@ -691,6 +691,28 @@ html.reduce .pkg-loop { display: none; }
 .drawer-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; position: sticky; bottom: 0; background: #fff; padding: 12px 0; }
 .text-link { border: 0; background: none; color: #111; text-decoration: underline; font: inherit; cursor: pointer; padding: 0; }
 .crew { position: fixed; left: 50%; bottom: 16px; transform: translateX(-50%); z-index: 45; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid #e4e4e4; border-radius: 999px; padding: 8px 10px 8px 16px; box-shadow: 0 12px 30px -18px rgba(0,0,0,.5); }
+.intake { padding-top: 12px; }
+.intake-card { background: #141414; color: #f7f6f3; border-radius: 28px; padding: 22px; box-shadow: 0 18px 40px -28px rgba(0,0,0,.6); }
+.intake-head { display: grid; grid-template-columns: 160px 1fr; gap: 18px; align-items: center; }
+.intake-avatar { height: 180px; background: radial-gradient(circle at 50% 30%, #3a342c, #1c1c1c 70%); }
+.intake-card h2, .intake-card .lede { color: #f7f6f3; }
+.intake-card .eyebrow { color: #e7c98a; }
+.intake-log { display: grid; gap: 8px; margin: 18px 0 12px; max-height: 320px; overflow: auto; }
+.intake-bot, .intake-you { margin: 0; max-width: 42rem; padding: 10px 14px; border-radius: 16px; }
+.intake-bot { background: #2a2a2a; }
+.intake-you { background: #f7f6f3; color: #141414; justify-self: end; }
+.intake-form { display: flex; gap: 8px; }
+.intake-form[hidden] { display: none; }
+.intake-form input { flex: 1; border-radius: 999px; border: 1px solid #333; background: #1c1c1c; color: #fff; padding: 12px 16px; font: inherit; }
+.intake-choices { display: flex; gap: 8px; margin-bottom: 10px; }
+.intake-offer { margin-top: 8px; background: #1c1c1c; border: 1px solid #3a342c; border-radius: 20px; padding: 14px; display: grid; gap: 6px; }
+.intake-offer h3, .intake-offer .pkg-price { color: #fff; margin: 0; }
+.intake-card .pkg-who { color: #c8c8c8; }
+@media (max-width: 800px) {
+  .intake-head { grid-template-columns: 1fr; }
+  .intake-avatar { height: 200px; }
+  .intake-form { flex-direction: column; }
+}
 .crew p { margin: 0; font-weight: 750; }
 .crew-hint { color: #8a6a2f; }
 .filter-sheet { position: fixed; inset: 0; z-index: 70; background: rgba(20,20,20,.45); display: grid; align-items: end; }

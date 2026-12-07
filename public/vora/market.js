@@ -303,6 +303,12 @@ function renderTray() {
 }
 
 function bind() {
+  document.addEventListener("vora-open-package", (event) => {
+    const id = event.detail;
+    if (!id) return;
+    document.getElementById("pricing")?.scrollIntoView({ behavior: document.documentElement.classList.contains("reduce") ? "auto" : "smooth", block: "start" });
+    openDrawer(id);
+  });
   const bar = document.getElementById("market-bar");
   if (!bar) return;
   bar.querySelectorAll("[data-chip]").forEach((button) => {

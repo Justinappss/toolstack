@@ -208,6 +208,31 @@
       </div>
     </section>
 
+    <section id="build" class="intake">
+      <div class="wrap">
+        <div class="intake-card">
+          <div class="intake-head">
+            <div class="pkg-panel intake-avatar">
+              <canvas class="bot-live" data-agent="muddy" data-view="card" width="280" height="320" aria-hidden="true"></canvas>
+            </div>
+            <div>
+              <p class="eyebrow">Build your own</p>
+              <h2>Name the problem. We'll shape a bot around it.</h2>
+              <p class="lede">Muddy qualifies what you need, then matches a package or prices a one-off. Nothing is sent without your yes.</p>
+            </div>
+          </div>
+          <div id="intake-log" class="intake-log" aria-live="polite"></div>
+          <div id="intake-choices" class="intake-choices"></div>
+          <div id="intake-result"></div>
+          <form id="intake-form" class="intake-form">
+            <label class="sr-only" for="intake-text">Your reply</label>
+            <input id="intake-text" name="problem" maxlength="500" autocomplete="off" placeholder="The problem, in a sentence">
+            <button class="btn btn-primary" type="submit">Send</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
     <section id="team">
       <div class="wrap center">
         <p class="eyebrow">Your AI team</p>
@@ -677,6 +702,7 @@
   <script type="module" src="/vora/page.js"></script>
   <script type="module" src="/vora/loops.js"></script>
   <script type="module" src="/vora/market.js"></script>
+  <script type="module" src="/vora/intake.js"></script>
   <script type="module" src="/vora/bots3d.js"></script>
 </body>
 </html>
