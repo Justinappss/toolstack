@@ -552,6 +552,12 @@ h1 { font-size: clamp(2.75rem, 6vw, 4.75rem); line-height: 1.02; letter-spacing:
 h2 { font-size: clamp(1.75rem, 3vw, 2.5rem); line-height: 1.12; letter-spacing: -0.03em; }
 h3 { font-size: 1.2rem; line-height: 1.25; letter-spacing: -0.02em; }
 h1 em { color: #111; }
+.stat-line { margin: 12px 0 0; font-size: clamp(1.25rem, 2vw, 1.6rem); font-weight: 750; letter-spacing: -0.02em; color: #0f766e; }
+.quote-block { margin-top: 36px; background: #fff; border: 1px solid #eee; border-radius: 28px; padding: 22px; text-align: left; }
+.quote-block h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); }
+.quote-form { display: grid; gap: 12px; margin-top: 16px; }
+.quote-offer { background: #f7f6f3; color: #141414; }
+.quote-offer h3, .quote-offer .pkg-price { color: #141414; }
 .site { background: rgba(247, 246, 243, 0.9); height: 72px; }
 .wrap, .bar, .hero-grid { width: min(1080px, calc(100% - 48px)); }
 section { padding: 80px 0; }
@@ -714,6 +720,8 @@ html.reduce .pkg-loop { display: none; }
   .intake-form { flex-direction: column; }
 }
 .crew p { margin: 0; font-weight: 750; }
+.quote-offer.intake-offer { background: #f7f6f3; color: #141414; }
+.quote-offer.intake-offer h3, .quote-offer.intake-offer .pkg-price, .quote-offer.intake-offer p { color: #141414; }
 .crew-hint { color: #8a6a2f; }
 .filter-sheet { position: fixed; inset: 0; z-index: 70; background: rgba(20,20,20,.45); display: grid; align-items: end; }
 .filter-card { background: #fff; border-radius: 20px 20px 0 0; padding: 16px; display: grid; gap: 10px; }

@@ -4,7 +4,7 @@
 // at, problem, spec, setup, monthly, and matched (a package id, or null when the quote is custom).
 export const runtime = "edge";
 
-import { advance, completeWithModel, type Turn } from "./logic";
+import { advance, completeWithModel, propose, type Turn } from "./logic";
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), {
@@ -48,7 +48,22 @@ export async function POST(request: Request): Promise<Response> {
   } catch {
     return json({ error: "Invalid request." }, 400);
   }
-  const turns = turnsOf((body as { turns?: unknown }).turns);
+  const record = body as { mode?: unknown; turns?: unknown; problem?: unknown; name?: unknown; business?: unknown; email?: unknown };
+  if (record.mode === "proposal") {
+    const problem = typeof record.problem === "string" ? record.problem.slice(0, 1000) : "";
+    const name = typeof record.name === "string" ? record.name.trim().slice(0, 100) : "";
+    const business = typeof record.business === "string" ? record.business.trim().slice(0, 80) : "";
+    const email = typeof record.email === "string" ? record.email.trim().slice(0, 200) : "";
+    if (!problem || !name || !business || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      return json({ error: "Add your name, business type, email, and the problem." }, 400);
+    }
+    const result = propose(problem);
+    if (result.log) {
+      console.log("VORA_QUOTE " + JSON.stringify({ ...result.log, name, business, email, source: "custom-form" }));
+    }
+    return json({ reply: result.reply });
+  }
+  const turns = turnsOf(record.turns);
   const modelled = await completeWithModel(turns);
   const result = modelled ? { reply: modelled } : advance(turns);
   if ("log" in result && result.log) console.log("VORA_QUOTE " + JSON.stringify(result.log));

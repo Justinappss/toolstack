@@ -34,7 +34,7 @@ const COLOURS = {
   pin: 0xf43f5e,
   badge: 0x334155,
   jot: 0x94a3b8,
-  natter: 0xc47a3a,
+natter: 0xc47a3a,
   mend: 0xa16207,
   follow: 0xd4a017,
 };
@@ -66,6 +66,9 @@ const KINDS = {
   pin: "pin",
   badge: "badge",
   jot: "papers",
+  halo: "star",
+  patch: "badge",
+  keep: "bell",
 };
 
 const reduce = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;

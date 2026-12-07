@@ -32,7 +32,7 @@ if (log && form && field && choices && result) {
   }
 
   function money(amount) {
-    return "£" + Number(amount).toLocaleString("en-GB");
+    return "$" + Number(amount).toLocaleString("en-US");
   }
 
   function setWaiting(on) {
@@ -73,7 +73,7 @@ if (log && form && field && choices && result) {
       pitch.textContent = reply.card.pitch;
       const price = document.createElement("p");
       price.className = "pkg-price";
-      price.textContent = `${money(reply.card.setup)} setup · ${money(reply.card.monthly)}/mo`;
+      price.textContent = reply.card.setup ? `${money(reply.card.setup)} setup + ${money(reply.card.monthly)}/month` : `${money(reply.card.monthly)}/month`;
       const button = document.createElement("button");
       button.type = "button";
       button.className = "btn btn-primary";
@@ -91,7 +91,7 @@ if (log && form && field && choices && result) {
       title.textContent = "A one-off, built for this";
       const price = document.createElement("p");
       price.className = "pkg-price";
-      price.textContent = `${money(reply.custom.setup)} setup · ${money(reply.custom.monthly)}/mo`;
+      price.textContent = `${money(reply.custom.setup)} setup + ${money(reply.custom.monthly)}/month`;
       const button = document.createElement("a");
       button.className = "btn btn-primary";
       button.href = "#demo";
@@ -143,4 +143,62 @@ if (log && form && field && choices && result) {
   });
 
   ask();
+}
+
+const quoteForm = document.getElementById("quote-form");
+const quoteResult = document.getElementById("quote-result");
+if (quoteForm && quoteResult) {
+  const dollars = (amount) => "$" + Number(amount).toLocaleString("en-US");
+  quoteForm.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    const data = new FormData(quoteForm);
+    quoteResult.replaceChildren();
+    const note = document.createElement("p");
+    note.textContent = "Working on a proposal…";
+    quoteResult.append(note);
+    let reply = null;
+    try {
+      const response = await fetch("/api/vora-intake", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          mode: "proposal",
+          name: String(data.get("name") || ""),
+          business: String(data.get("business") || ""),
+          email: String(data.get("email") || ""),
+          problem: String(data.get("problem") || ""),
+        }),
+      });
+      const payload = await response.json();
+      reply = response.ok ? payload.reply : null;
+      if (!response.ok && payload.error) note.textContent = payload.error;
+    } catch {
+      reply = null;
+    }
+    if (!reply) {
+      if (!note.textContent || note.textContent.startsWith("Working")) note.textContent = "That didn't go through. Try again in a moment.";
+      return;
+    }
+    quoteResult.replaceChildren();
+    const card = document.createElement("article");
+    card.className = "intake-offer quote-offer";
+    const title = document.createElement("h3");
+    title.textContent = reply.card ? reply.card.name : "A one-off, built for this";
+    const body = document.createElement("p");
+    body.textContent = reply.text;
+    const price = document.createElement("p");
+    price.className = "pkg-price";
+    if (reply.card) price.textContent = reply.card.setup ? `${dollars(reply.card.setup)} setup + ${dollars(reply.card.monthly)}/month` : `${dollars(reply.card.monthly)}/month`;
+    else if (reply.custom) price.textContent = `${dollars(reply.custom.setup)} setup + ${dollars(reply.custom.monthly)}/month`;
+    card.append(title, body, price);
+    if (reply.card) {
+      const open = document.createElement("button");
+      open.type = "button";
+      open.className = "btn btn-primary";
+      open.textContent = `Open ${reply.card.name}`;
+      open.addEventListener("click", () => document.dispatchEvent(new CustomEvent("vora-open-package", { detail: reply.card.id })));
+      card.append(open);
+    }
+    quoteResult.append(card);
+  });
 }

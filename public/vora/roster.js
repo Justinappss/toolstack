@@ -6,16 +6,17 @@ export const CHIPS = [
   { id: "look", label: "Look good online" },
   { id: "team", label: "Run the team" },
   { id: "tidy", label: "Tidy & legal" },
+  { id: "care", label: "Customer care" },
 ];
 
-export const POPULAR = ["front", "care", "accounts", "sales", "reputation", "cleaner", "ops", "marketing", "compliance"];
+export const POPULAR = ["front", "sales", "accounts", "cleaner", "ops", "marketing", "reputation", "compliance", "care"];
 
 export const TRADES = {
   all: POPULAR,
-  trades: ["compliance", "front", "care", "accounts", "sales", "reputation", "cleaner", "ops", "marketing"],
-  cleaners: ["ops", "front", "care", "cleaner", "accounts", "sales", "reputation", "marketing", "compliance"],
+  trades: ["compliance", "front", "sales", "accounts", "care", "reputation", "cleaner", "ops", "marketing"],
+  cleaners: ["ops", "front", "cleaner", "accounts", "sales", "care", "reputation", "marketing", "compliance"],
   salons: ["front", "care", "reputation", "marketing", "accounts", "sales", "cleaner", "ops", "compliance"],
-  shops: ["accounts", "front", "care", "marketing", "reputation", "sales", "cleaner", "ops", "compliance"],
+  shops: ["accounts", "front", "marketing", "reputation", "sales", "care", "cleaner", "ops", "compliance"],
 };
 
 const step = (title, line, end) => ({ title, line, end: end || "" });
@@ -27,11 +28,10 @@ export const PACKAGES = [
     lead: "rosie",
     who: "Rosie",
     title: "Front Desk Manager",
-    pitch: "Every call answered, every job in the diary.",
+    pitch: "Every call answered, every job on the calendar.",
     fn: "answer",
-    setup: 475,
-    monthly: 259,
-    split: "£80 + £179",
+    setup: 0,
+    monthly: 269,
     loop: [
       step("7:40pm", "The phone rings after hours"),
       step("Dot answers", "Name, address and the job"),
@@ -46,15 +46,14 @@ export const PACKAGES = [
   },
   {
     id: "care",
-    name: "Customer Care",
+    name: "Muddy Customer Care",
     lead: "muddy",
     who: "Muddy",
     title: "Customer Care Manager",
     pitch: "Every customer question answered, every job followed up.",
-    fn: "answer",
-    setup: 395,
-    monthly: 219,
-    split: "£80 + £139",
+    fn: "care",
+    setup: 0,
+    monthly: 259,
     loop: [
       step("A question", "A customer writes on the site"),
       step("Natter answers", "Hours, price, then a booking"),
@@ -62,7 +61,7 @@ export const PACKAGES = [
       step("A week later", "Follow checks in", "Checked in"),
     ],
     bots: [
-      { id: "natter", name: "Natter", role: "Website and WhatsApp chat", line: "Answers questions on the website and WhatsApp, and books enquiries.", loop: [step("Chat", "A question on the site"), step("Natter answers", "Hours and a price"), step("Book", "An enquiry is booked"), step("Passed to you", "Waiting on your yes", "Booked")] },
+      { id: "natter", name: "Natter", role: "Website and WhatsApp chat", line: "Answers questions on the website and WhatsApp, and books inquiries.", loop: [step("Chat", "A question on the site"), step("Natter answers", "Hours and a price"), step("Book", "An inquiry is booked"), step("Passed to you", "Waiting on your yes", "Booked")] },
       { id: "mend", name: "Mend", role: "Support inbox", line: "Drafts replies to complaints, changes and refunds, and holds them for your yes.", loop: [step("Complaint", "A customer is unhappy"), step("Draft", "A careful reply"), step("Your yes", "Nothing is sent yet"), step("Ready", "Waiting to send", "Draft ready")] },
       { id: "follow", name: "Follow", role: "Aftercare", line: "Sends aftercare check-ins and rebooking reminders after a job is done.", loop: [step("Job done", "A week has passed"), step("Check-in", "How did it go?"), step("Rebook", "A reminder drafted"), step("Ready", "Waiting on your yes", "Checked in")] },
     ],
@@ -75,9 +74,8 @@ export const PACKAGES = [
     title: "Sales Manager",
     pitch: "Quotes out fast, chased until they land.",
     fn: "win",
-    setup: 525,
+    setup: 0,
     monthly: 279,
-    split: "£80 + £199",
     loop: [
       step("Visit notes", "Notes and photos from the job"),
       step("Priced quote", "Built from your rate card"),
@@ -85,7 +83,7 @@ export const PACKAGES = [
       step("3 days later", "Chased, then Accepted", "Accepted"),
     ],
     bots: [
-      { id: "tally", name: "Tally", role: "Enquiries and pipeline", line: "Logs every enquiry, shows where each one stands, and chases quotes that have gone quiet.", loop: [step("Enquiry", "Logged on the pipeline"), step("Quiet", "No reply for 3 days"), step("Chase", "A short follow-up drafted"), step("Moved", "Now Accepted", "Accepted")] },
+      { id: "tally", name: "Tally", role: "Inquiries and pipeline", line: "Logs every inquiry, shows where each one stands, and chases quotes that have gone quiet.", loop: [step("Inquiry", "Logged on the pipeline"), step("Quiet", "No reply for 3 days"), step("Chase", "A short follow-up drafted"), step("Moved", "Now Accepted", "Accepted")] },
       { id: "quill", name: "Quill", role: "Quote Desk", line: "Turns site-visit notes and photos into a priced quote from your rate card, ready to approve.", loop: [step("Notes", "Site visit and photos"), step("Rate card", "Prices filled in"), step("Draft quote", "Waiting on your yes"), step("Approved", "Ready to send", "Quote ready")] },
       { id: "nudge", name: "Nudge", role: "Win-back", line: "Finds past customers due a service or a repeat job and drafts a friendly time-again message.", loop: [step("Past job", "Service due again"), step("Draft", "Time for a service?"), step("Your yes", "You approve the note"), step("Ready", "Waiting to send", "Draft ready")] },
       { id: "ring", name: "Ring", role: "Outbound calls", line: "Calls back warm leads and booked-in follow-ups from a script you've approved.", loop: [step("Warm lead", "Asked for a call back"), step("Script", "The one you approved"), step("Callback", "Ring places the call"), step("Noted", "Outcome on the lead", "Called")] },
@@ -99,14 +97,13 @@ export const PACKAGES = [
     title: "Accounts Manager",
     pitch: "Invoices out, money in, books tidy.",
     fn: "paid",
-    setup: 425,
-    monthly: 239,
-    split: "£80 + £159",
+    setup: 0,
+    monthly: 229,
     loop: [
       step("30 days overdue", "Invoice still open"),
       step("Reminder", "A polite note, for your yes"),
       step("Pay-now", "The customer taps the link"),
-      step("Paid £640", "Marked paid", "Paid £640"),
+      step("Paid $640", "Marked paid", "Paid $640"),
     ],
     bots: [
       { id: "bolt", name: "Bolt", role: "Invoice chaser", line: "Sends invoices on completion, then polite reminders at 7, 14 and 30 days overdue.", loop: [step("Overdue", "30 days past terms"), step("Reminder", "Polite, waiting on you"), step("Sent", "You said yes"), step("Paid", "The invoice clears", "Paid")] },
@@ -122,9 +119,8 @@ export const PACKAGES = [
     title: "Head of Housekeeping",
     pitch: "A clean inbox, tidy files and one contact list, every week.",
     fn: "tidy",
-    setup: 450,
-    monthly: 229,
-    split: "£80 + £149",
+    setup: 0,
+    monthly: 179,
     loop: [
       step("Inbox", "A cluttered pile"),
       step("Sorted", "Now, Later and Done"),
@@ -146,9 +142,8 @@ export const PACKAGES = [
     title: "Operations Manager",
     pitch: "The right person, at the right job, with the right parts.",
     fn: "team",
-    setup: 450,
-    monthly: 249,
-    split: "£80 + £169",
+    setup: 0,
+    monthly: 239,
     loop: [
       step("Saturday", "A cell turns red"),
       step("Off sick", "Cover is needed"),
@@ -169,9 +164,8 @@ export const PACKAGES = [
     title: "Marketing Lead",
     pitch: "Stay busy in the quiet months without writing a post yourself.",
     fn: "look",
-    setup: 395,
-    monthly: 229,
-    split: "£80 + £149",
+    setup: 0,
+    monthly: 219,
     loop: [
       step("Photos", "Before and after"),
       step("Draft post", "Written for you"),
@@ -192,9 +186,8 @@ export const PACKAGES = [
     title: "Reputation Manager",
     pitch: "More five-star reviews and a Google profile that's always right.",
     fn: "look",
-    setup: 295,
-    monthly: 179,
-    split: "£80 + £99",
+    setup: 0,
+    monthly: 199,
     loop: [
       step("Job done", "The work is finished"),
       step("Request", "A review ask, for your yes"),
@@ -214,9 +207,8 @@ export const PACKAGES = [
     title: "Compliance Officer",
     pitch: "Certificates, renewals and job sheets, never left to the last minute.",
     fn: "tidy",
-    setup: 325,
+    setup: 0,
     monthly: 189,
-    split: "£80 + £109",
     loop: [
       step("Timeline", "Insurance renews in 30 days"),
       step("Reminder", "A note, 30 days ahead"),
@@ -234,16 +226,13 @@ export const ALLIN = {
   id: "allin",
   name: "All-In: The Whole Crew",
   lead: "muddy",
-  who: "The Whole Crew",
+who: "The Whole Crew",
   title: "",
-  pitch: "The whole business in a box. All 9 departments, 27 bots.",
+  pitch: "The whole business in one plan. All 9 packages, 27 bots.",
   setup: 1295,
   monthly: 549,
-  wasSetup: 3735,
-  wasMonthly: 2071,
-  saveSetup: 2440,
-  saveMonthly: 1522,
-  split: "£80 + £469",
+  wasMonthly: 2061,
+  saveMonthly: 1512,
   loop: [
     step("Front Desk", "Rosie lights up"),
     step("Customer Care", "Muddy lights up"),
@@ -253,12 +242,13 @@ export const ALLIN = {
     step("Operations", "Otto lights up"),
     step("Marketing", "Skye lights up"),
     step("Reputation", "Ruby lights up"),
-    step("Compliance", "Cass lights up", "Whole crew"),
+    step("Compliance", "Cass lights up"),
+    step("Customer care", "Muddy lights up", "Whole team"),
   ],
 };
 
-export function gbp(amount) {
-  return "£" + amount.toLocaleString("en-GB");
+export function usd(amount) {
+  return "$" + amount.toLocaleString("en-US");
 }
 
 export function byId(id) {

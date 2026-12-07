@@ -1,7 +1,7 @@
-import { ALLIN, CHIPS, PACKAGES, POPULAR, TRADES, byId, gbp } from "/vora/roster.js";
+import { ALLIN, CHIPS, PACKAGES, POPULAR, TRADES, byId, usd } from "/vora/roster.js";
 
 const reduce = document.documentElement.classList.contains("reduce");
-const money = (pkg) => `${gbp(pkg.setup)} setup · ${gbp(pkg.monthly)}/mo`;
+const money = (pkg) => pkg.setup ? `${usd(pkg.setup)} setup + ${usd(pkg.monthly)}/month` : `${usd(pkg.monthly)}/month`;
 
 const state = {
   chip: "all",
@@ -127,7 +127,7 @@ function card(pkg) {
   body.append(el("p", "pkg-price", money(pkg)));
   const open = el("span", "pkg-open", "Open ›");
   body.append(open);
-  const flag = el("span", "pkg-flag", "✓ In your crew");
+  const flag = el("span", "pkg-flag", "✓ In your team");
   flag.hidden = true;
   body.append(flag);
   article.append(body);
@@ -168,15 +168,15 @@ function renderAllIn() {
   const stage = el("div", "allin-stage");
   stage.append(face("allin", "The Whole Crew"));
   const copy = el("div", "allin-copy");
-  copy.append(el("p", "allin-kicker", "Best value · all 9 functions · 27 bots"));
+copy.append(el("p", "allin-kicker", "Best value · all 9 packages · 27 bots"));
   copy.append(el("h3", "", "All-In: The Whole Crew"));
   copy.append(el("p", "pkg-who", "The Whole Crew"));
   copy.append(el("p", "pkg-pitch", ALLIN.pitch));
   const prices = el("p", "allin-prices");
-  const was = el("s", "", `${gbp(ALLIN.wasSetup)} + ${gbp(ALLIN.wasMonthly)}/mo`);
-  prices.append(was, document.createTextNode(`  ${gbp(ALLIN.setup)} + ${gbp(ALLIN.monthly)}/mo`));
+  const was = el("s", "", `${usd(ALLIN.wasMonthly)}/month`);
+  prices.append(was, document.createTextNode(`  ${usd(ALLIN.setup)} setup + ${usd(ALLIN.monthly)}/month`));
   copy.append(prices);
-  copy.append(el("p", "note", `You save ${gbp(ALLIN.saveSetup)} on setup and ${gbp(ALLIN.saveMonthly)} a month.`));
+  copy.append(el("p", "note", `You save ${usd(ALLIN.saveMonthly)} a month versus buying the packages separately.`));
   const actions = el("div", "pkg-actions");
   const open = el("button", "btn btn-primary", "See the Whole Crew");
   open.type = "button";
@@ -246,7 +246,7 @@ function fillDrawer(id) {
 
   body.append(el("p", "trust-line", "Drafts everything. Nothing goes out without your yes."));
   const actions = el("div", "drawer-actions");
-  const add = el("button", "btn btn-primary", state.crew.includes(id) ? "Remove from my crew" : "Add to my crew");
+  const add = el("button", "btn btn-primary", state.crew.includes(id) ? "Remove from my team" : "Add to my team");
   add.type = "button";
   add.addEventListener("click", () => toggleCrew(id));
   const demo = el("a", "btn btn-ghost", "Book a demo call");
@@ -309,7 +309,7 @@ function renderTray() {
   tray.hidden = false;
   tray.replaceChildren();
   if (state.crew.includes("allin")) {
-    tray.append(el("p", "", "Your crew: All-In · £549/mo"));
+    tray.append(el("p", "", "Your team: All-In · $549/month"));
     const clear = el("button", "btn btn-ghost", "Clear");
     clear.type = "button";
     clear.addEventListener("click", () => toggleCrew("allin"));
@@ -317,10 +317,10 @@ function renderTray() {
     return;
   }
   const monthly = state.crew.reduce((sum, id) => sum + (byId(id)?.monthly || 0), 0);
-  const noun = state.crew.length === 1 ? "function" : "functions";
-  tray.append(el("p", "", `Your crew: ${state.crew.length} ${noun} · ${gbp(monthly)}/mo`));
+  const noun = state.crew.length === 1 ? "package" : "packages";
+  tray.append(el("p", "", `Your team: ${state.crew.length} ${noun} · ${usd(monthly)}/month`));
   if (state.crew.length >= 3) {
-    tray.append(el("p", "crew-hint", "All-In is cheaper at £549/mo"));
+    tray.append(el("p", "crew-hint", "All-In is cheaper at $549/month"));
     const swap = el("button", "btn btn-primary", "Switch");
     swap.type = "button";
     swap.addEventListener("click", () => {

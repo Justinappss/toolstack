@@ -55,14 +55,14 @@
         "name": "VORA AI team",
         "serviceType": "AI team for service businesses",
         "url": "https://toolstack.tech/vora/",
-        "description": "An AI team for small service businesses. Nine department packages, from £295 setup, and an All-In crew at £1,295 setup and £549 a month. Draft pricing. Nothing goes out without your yes.",
+"description": "An AI team for small service businesses. Nine packages from $179 to $279 a month, and All-In at $1,295 to set up and $549 a month. Nothing goes out without your yes.",
         "offers": {
           "@type": "AggregateOffer",
           "lowPrice": "179",
           "highPrice": "549",
-          "priceCurrency": "GBP",
+          "priceCurrency": "USD",
           "offerCount": "9",
-          "description": "Monthly prices are draft. Setup is a separate one-off, from £295, or £1,295 for All-In."
+          "description": "Nine packages from $179 to $279 a month. All-In is $1,295 to set up and $549 a month."
         },
         "provider": { "@id": "https://toolstack.tech/vora/#org" },
         "audience": { "@type": "BusinessAudience", "audienceType": "Service businesses" }
@@ -84,7 +84,7 @@
           {
             "@type": "Question",
             "name": "What does the AI receptionist do?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Dot is the AI receptionist. Dot greets customers, captures new enquiries, collects contact details and passes the messages on to you." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Dot is the AI receptionist. Dot greets customers, captures new inquiries, collects contact details and passes the messages on to you." }
           },
           {
             "@type": "Question",
@@ -99,22 +99,22 @@
           {
             "@type": "Question",
             "name": "How do I request a demo?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Use the form on this page. We read what you send, then call you to talk through the work and quote the monthly retainer. Nothing is set up until you say yes." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Use the form on this page. We read what you send, then call you to talk through the work. Nothing is set up until you say yes." }
           },
           {
             "@type": "Question",
             "name": "What does setup cost?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Setup is a one-off fee for the package you choose, from £295 for Reputation to £1,295 for All-In. Draft pricing. The monthly fee is shown on each package." }
+            "acceptedAnswer": { "@type": "Answer", "text": "The nine packages are a monthly price, from $179 to $279. All-In is $1,295 to set up and $549 a month." }
           },
           {
             "@type": "Question",
-            "name": "What is the monthly retainer?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Each package has a monthly price that covers Grok Bot Super and the retainer. All-In, the whole crew, is £549 a month. Draft pricing. From three packages up, All-In is cheaper." }
+            "name": "What is the monthly price?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Each package is one monthly price, from $179 to $279. All-In is $549 a month after a $1,295 setup, and it costs less than buying the nine packages separately." }
           },
           {
             "@type": "Question",
             "name": "How is the monthly invoice set out?",
-            "acceptedAnswer": { "@type": "Answer", "text": "A sample monthly invoice shows two lines, Subscription and usage, and Service time. Both sit inside the retainer. The retainer amount is quoted on your demo, not listed as a fixed figure on this page." }
+            "acceptedAnswer": { "@type": "Answer", "text": "Custom builds are quoted per job, with a $100 a month usage minimum. The proposal stays on the page until you ask for a call." }
           }
         ]
       }
@@ -162,9 +162,10 @@
     <section class="hero" id="top">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow"><span class="pill">Early access</span> Your business. Your AI team.</p>
-          <h1>Hire a whole department.</h1>
-          <p class="lede">Pick a function. Each one is a character with a crew of bots. You approve everything.</p>
+          <p class="eyebrow"><span class="pill">Early access</span> For small businesses</p>
+          <h1>Bots that work while you sleep.</h1>
+          <p class="stat-line">Answers every call, 24/7.</p>
+          <p class="lede">They pick up, log the lead, and draft the next step. You approve what goes out.</p>
           <div class="cta-row">
             <a class="btn btn-primary" href="#demo">Book a demo call</a>
             <a class="btn btn-ghost" href="#allin">See the All-In deal</a>
@@ -173,7 +174,7 @@
         <div class="stage">
           <div class="mock needs">
             <span class="mono"><i class="pulse" aria-hidden="true"></i> Waiting on you · sample</span>
-            <p id="needs-text">Send a quote for a new enquiry</p>
+            <p id="needs-text">Send a quote for a new inquiry</p>
             <div class="need-actions">
               <button type="button" id="approve">Approve</button>
               <button type="button" id="dismiss">Not now</button>
@@ -183,7 +184,7 @@
           <div class="mock done">
             <div class="mono dh"><span>Already handled · sample</span><span>4 tasks · sample</span></div>
             <ul class="done-list">
-              <li><span>Replied to new enquiries</span><em>Dot</em></li>
+              <li><span>Replied to new inquiries</span><em>Dot</em></li>
               <li><span>Booked jobs into the diary</span><em>Tick</em></li>
               <li><span>Chased unpaid invoices</span><em>Tally</em></li>
               <li><span>Drafted this week's social post</span><em>Spark</em></li>
@@ -191,7 +192,7 @@
           </div>
         </div>
       </div>
-    </section>
+</section>
 
     <section id="build" class="intake">
       <div class="wrap">
@@ -202,8 +203,8 @@
             </div>
             <div>
               <p class="eyebrow">Build your own</p>
-              <h2>Name the problem. We'll shape a bot around it.</h2>
-              <p class="lede">Muddy qualifies what you need, then matches a package or prices a one-off. Nothing is sent without your yes.</p>
+              <h2>Meet Muddy. Name the problem.</h2>
+              <p class="lede">Tell Muddy what is eating your time. He matches a package or prices a one-off. Nothing is sent without your yes.</p>
             </div>
           </div>
           <div id="intake-log" class="intake-log" aria-live="polite"></div>
@@ -217,6 +218,87 @@
         </div>
       </div>
     </section>
+
+    <section id="pricing">
+      <div class="market-bar" id="market-bar">
+        <div class="wrap">
+          <div class="chips" id="market-chips" role="group" aria-label="Filter by job"></div>
+          <div class="market-selects">
+            <label class="sr-only" for="trade">Trade</label>
+            <select class="market-select" id="trade" aria-label="Trade">
+              <option value="all">All trades</option>
+              <option value="trades">Trades</option>
+              <option value="cleaners">Cleaners</option>
+              <option value="salons">Salons &amp; clinics</option>
+              <option value="shops">Shops</option>
+            </select>
+            <label class="sr-only" for="sort">Sort</label>
+            <select class="market-select" id="sort" aria-label="Sort">
+              <option value="popular">Most popular</option>
+              <option value="price">Price low to high</option>
+              <option value="bots">Fewest bots first</option>
+            </select>
+          </div>
+          <button class="chip filter-open" id="filter-open" type="button">Filter</button>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="eyebrow">Packages</p>
+        <h2>Nine packages. One monthly price each.</h2>
+        <p class="lede">Each package is a character who runs one part of the business, with the bots listed on the card. Every bot drafts. Nothing is sent, posted, or paid without your yes.</p>
+        <div class="pkg-grid" id="pkg-grid"></div>
+        <p id="pkg-empty" hidden>No packages in this filter.</p>
+        <article class="allin" id="allin"></article>
+        <div class="quote-block" id="custom-quote">
+          <h2>Need something that isn't on the list?</h2>
+          <p>Describe the job. Custom builds are quoted per job, with a $100 a month usage minimum. This stays on the page. It does not send your details to a live inbox.</p>
+          <form id="quote-form" class="quote-form">
+            <div class="f2">
+              <div class="field"><label for="quote-name">Name</label><input id="quote-name" name="name" required maxlength="100" autocomplete="name"></div>
+              <div class="field"><label for="quote-business">Type of business</label><input id="quote-business" name="business" required maxlength="80" placeholder="For example, a plumbing company"></div>
+            </div>
+            <div class="field"><label for="quote-email">Email</label><input id="quote-email" name="email" type="email" required maxlength="200" autocomplete="email"></div>
+            <div class="field"><label for="quote-problem">What should the bot handle?</label><textarea id="quote-problem" name="problem" required maxlength="1000" rows="4" placeholder="The problem, the tools you use, and how often it comes up"></textarea></div>
+            <button class="btn btn-primary" type="submit">See a proposal</button>
+          </form>
+          <div id="quote-result"></div>
+        </div>
+      </div>
+    </section>
+    <div class="drawer" id="pkg-drawer" hidden>
+      <div class="drawer-scrim" id="drawer-scrim"></div>
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+        <div class="drawer-top">
+          <h2 id="drawer-title">Package</h2>
+          <button class="btn btn-ghost" id="drawer-close" type="button">Close</button>
+        </div>
+        <div id="drawer-body"></div>
+      </div>
+    </div>
+    <div class="filter-sheet" id="filter-sheet" hidden>
+      <div class="filter-card">
+        <h2>Filter</h2>
+        <label>Trade
+          <select id="sheet-trade">
+            <option value="all">All trades</option>
+            <option value="trades">Trades</option>
+            <option value="cleaners">Cleaners</option>
+            <option value="salons">Salons &amp; clinics</option>
+            <option value="shops">Shops</option>
+          </select>
+        </label>
+        <label>Sort
+          <select id="sheet-sort">
+            <option value="popular">Most popular</option>
+            <option value="price">Price low to high</option>
+            <option value="bots">Fewest bots first</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" id="filter-close" type="button">Done</button>
+      </div>
+    </div>
+    <div class="crew" id="crew" hidden></div>
+
 
     <section id="team">
       <div class="wrap center">
@@ -232,7 +314,7 @@
                 </div>
                 <h3>Dot, AI Receptionist</h3>
                 <p class="role">Reception agent</p>
-                <p class="blurb">Your AI receptionist. Greets customers and gathers the details of every enquiry.</p>
+                <p class="blurb">Your AI receptionist. Greets customers and gathers the details of every inquiry.</p>
                 <p class="trust-line">Nothing goes out without your yes.</p>
                 <p class="hint">See the job</p>
               </div>
@@ -240,7 +322,7 @@
                 <p class="role">Dot</p>
                 <div class="demo" data-demo="dot"></div>
                 <ul class="ticks">
-                  <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg>Capturing new enquiries</li>
+                  <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg>Capturing new inquiries</li>
                   <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg>Collecting contact details</li>
                   <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg>Passing messages to you</li>
                 </ul>
@@ -288,7 +370,7 @@
                 <p class="role">Tally</p>
                 <div class="demo" data-demo="tally"></div>
                 <ul class="ticks">
-                  <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg>Quote enquiries</li>
+                  <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg>Quote inquiries</li>
                   <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg>Follow-up reminders</li>
                   <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg>Organising potential customers</li>
                 </ul>
@@ -378,7 +460,7 @@
           <p class="eyebrow">Every team member comes with</p>
           <h2>You Stay In Charge Of What Goes Out.</h2>
           <ul class="ticks">
-            <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg><span>A defined job, like enquiries, bookings, invoices or marketing</span></li>
+            <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg><span>A defined job, like inquiries, bookings, invoices or marketing</span></li>
             <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg><span>Your business details, so replies sound like you</span></li>
             <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg><span>You approve the important stuff before it goes out</span></li>
           </ul>
@@ -401,7 +483,7 @@
             </div>
           </div>
           <dl>
-            <dt>Job</dt><dd id="badge-job">Greets customers and gathers the details of every enquiry.</dd>
+            <dt>Job</dt><dd id="badge-job">Greets customers and gathers the details of every inquiry.</dd>
             <dt>Reports to</dt><dd>You</dd>
             <dt>Approvals</dt><dd>You decide what goes out</dd>
             <dt>Hours</dt><dd>On the clock 24/7</dd>
@@ -434,7 +516,7 @@
           <article class="card feat reveal" style="--s:#dbeafe"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div><h3>Answered calls</h3><p>A missed call still gets a reply, with the caller's details saved for you.</p></article>
           <article class="card feat reveal" style="--s:#fef0cf"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 3h9l4 4v14H6zM9 12h7M9 16h5"/></svg></div><h3>Quotes that go out</h3><p>Outstanding quotes are chased so the work does not stall in your inbox.</p></article>
           <article class="card feat reveal" style="--s:#ece5fd"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></div><h3>A tidy diary</h3><p>Booking requests are gathered and customers are reminded before they arrive.</p></article>
-          <article class="card feat reveal" style="--s:#d7f5f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>New enquiries logged</h3><p>People who get in touch are greeted and their details are passed to you.</p></article>
+          <article class="card feat reveal" style="--s:#d7f5f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>New inquiries logged</h3><p>People who get in touch are greeted and their details are passed to you.</p></article>
           <article class="card feat reveal" style="--s:#e4e9ef"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 6h7l2 2h9v11H3z"/></svg></div><h3>Paperwork in order</h3><p>Routine notes and business details stay organised instead of living in your head.</p></article>
           <article class="card feat reveal" style="--s:#fce3f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 14a3 3 0 1 0 0 .01M18 6a3 3 0 1 0 0 .01M18 20a3 3 0 1 0 0 .01M8.6 12.5l7-4.5M8.6 15.5l7 4"/></svg></div><h3>A post for the week</h3><p>A social update is drafted from the work you have actually done.</p></article>
           <article class="card feat reveal" style="--s:#fce3f0"><div class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg></div><h3>A useful article</h3><p>A short piece for your site, written for you to check before it is published.</p></article>
@@ -467,12 +549,12 @@
                 <h4>Tasks</h4>
                 <div class="row"><span>Follow up an open quote</span><b>Tally</b></div>
                 <div class="row"><span>Draft this week's social post</span><b>Spark</b></div>
-                <div class="row"><span>Review a new enquiry</span><b>Dot</b></div>
+                <div class="row"><span>Review a new inquiry</span><b>Dot</b></div>
               </div>
               <div>
                 <h4>Recent activity</h4>
                 <div class="activity" id="activity">
-                  <div class="row"><span><i class="dot" style="background:#14b8a6"></i>Dot logged a new enquiry</span></div>
+                  <div class="row"><span><i class="dot" style="background:#14b8a6"></i>Dot logged a new inquiry</span></div>
                   <div class="row"><span><i class="dot" style="background:#f59e0b"></i>Tally flagged a quote to chase</span></div>
                   <div class="row"><span><i class="dot" style="background:#ec4899"></i>Spark drafted a post outline</span></div>
                 </div>
@@ -480,13 +562,13 @@
             </div>
             <div class="dash-cols">
               <div>
-                <h4>Enquiry overview</h4>
+                <h4>Inquiry overview</h4>
                 <div class="bars" aria-hidden="true"><i style="height:30%"></i><i style="height:48%"></i><i style="height:28%"></i><i style="height:64%"></i><i style="height:44%"></i><i style="height:36%"></i><i style="height:52%"></i></div>
               </div>
               <div>
                 <h4>Quick actions · sample</h4>
                 <div class="qa">
-                  <button type="button" data-sample="New enquiry added to the sample list">New enquiry</button>
+                  <button type="button" data-sample="New inquiry added to the sample list">New inquiry</button>
                   <button type="button" data-sample="Quote added to the sample list">Add quote</button>
                   <button type="button" data-sample="Post draft added to the sample list">Draft post</button>
                 </div>
@@ -524,81 +606,15 @@
       </div>
     </section>
 
-    <section id="pricing">
-      <div class="market-bar" id="market-bar">
-        <div class="wrap">
-          <div class="chips" id="market-chips" role="group" aria-label="Filter by job"></div>
-          <div class="market-selects">
-            <label class="sr-only" for="trade">Trade</label>
-            <select class="market-select" id="trade" aria-label="Trade">
-              <option value="all">All trades</option>
-              <option value="trades">Trades</option>
-              <option value="cleaners">Cleaners</option>
-              <option value="salons">Salons &amp; clinics</option>
-              <option value="shops">Shops</option>
-            </select>
-            <label class="sr-only" for="sort">Sort</label>
-            <select class="market-select" id="sort" aria-label="Sort">
-              <option value="popular">Most popular</option>
-              <option value="price">Price low to high</option>
-              <option value="bots">Fewest bots first</option>
-            </select>
-          </div>
-          <button class="chip filter-open" id="filter-open" type="button">Filter</button>
-        </div>
-      </div>
-      <div class="wrap">
-        <p class="eyebrow">Packages</p>
-        <h2>Nine departments. One crew.</h2>
-        <p class="lede">Each package is a character who runs one part of the business, with a small crew of bots underneath. Every bot drafts. Nothing is sent, posted or paid without your yes. Draft pricing.</p>
-        <div class="pkg-grid" id="pkg-grid"></div>
-        <p id="pkg-empty" hidden>No packages in this filter.</p>
-        <article class="allin" id="allin"></article>
-      </div>
-    </section>
-    <div class="drawer" id="pkg-drawer" hidden>
-      <div class="drawer-scrim" id="drawer-scrim"></div>
-      <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
-        <div class="drawer-top">
-          <h2 id="drawer-title">Package</h2>
-          <button class="btn btn-ghost" id="drawer-close" type="button">Close</button>
-        </div>
-        <div id="drawer-body"></div>
-      </div>
-    </div>
-    <div class="filter-sheet" id="filter-sheet" hidden>
-      <div class="filter-card">
-        <h2>Filter</h2>
-        <label>Trade
-          <select id="sheet-trade">
-            <option value="all">All trades</option>
-            <option value="trades">Trades</option>
-            <option value="cleaners">Cleaners</option>
-            <option value="salons">Salons &amp; clinics</option>
-            <option value="shops">Shops</option>
-          </select>
-        </label>
-        <label>Sort
-          <select id="sheet-sort">
-            <option value="popular">Most popular</option>
-            <option value="price">Price low to high</option>
-            <option value="bots">Fewest bots first</option>
-          </select>
-        </label>
-        <button class="btn btn-primary" id="filter-close" type="button">Done</button>
-      </div>
-    </div>
-    <div class="crew" id="crew" hidden></div>
-
-    <section class="band" id="demo">
+<section class="band" id="demo">
       <div class="wrap center">
         <p class="eyebrow">Early access</p>
         <h2>Be Among The First To Build Your AI Team.</h2>
-        <p class="lede">Tell us about your business. We will call you, talk through the calls, quotes and bookings you want handled, and quote the monthly retainer. Nothing is set up until you say yes.</p>
+        <p class="lede">Tell us about your business. We will call you and talk through the calls, quotes, and bookings you want handled. Nothing is set up until you say yes.</p>
         <aside class="trust reveal">
           <h3>Your details stay consistent, which helps local search.</h3>
           <p>VORA keeps your business name, address and phone number, plus your opening hours, the same on Google and the listings that matter. When those details match, people nearby can find you more easily.</p>
-          <p class="note">After you request a demo, we read what you send and call you to quote the retainer. You decide whether to go ahead.</p>
+          <p class="note">After you request a demo, we read what you send and call you. You decide whether to go ahead.</p>
         </aside>
         <form class="form" id="demo-form" novalidate>
           <div class="f2">
@@ -615,7 +631,7 @@
           <fieldset>
             <legend>What would you like your AI team to help with?</legend>
             <div class="checks">
-              <label class="check"><input type="checkbox" name="interests" value="Customer enquiries">Customer enquiries</label>
+              <label class="check"><input type="checkbox" name="interests" value="Customer inquiries">Customer inquiries</label>
               <label class="check"><input type="checkbox" name="interests" value="Reception">Reception</label>
               <label class="check"><input type="checkbox" name="interests" value="Quotes">Quotes</label>
               <label class="check"><input type="checkbox" name="interests" value="Bookings">Bookings</label>
@@ -645,12 +661,12 @@
         <div class="faqs">
           <details class="faq reveal"><summary><h3>What is VORA?</h3></summary><p>VORA is an AI team for service businesses. Named agents answer calls, send quotes, make bookings and clear the admin, so you can stay with the customer.</p></details>
           <details class="faq reveal"><summary><h3>Who is VORA for?</h3></summary><p>Owners of small service businesses. If your day is spent on jobs, and the calls, quotes and bookings pile up while you are out, VORA is built for you.</p></details>
-          <details class="faq reveal"><summary><h3>What does the AI receptionist do?</h3></summary><p>Dot is the AI receptionist. Dot greets customers, captures new enquiries, collects contact details and passes the messages on to you.</p></details>
+          <details class="faq reveal"><summary><h3>What does the AI receptionist do?</h3></summary><p>Dot is the AI receptionist. Dot greets customers, captures new inquiries, collects contact details and passes the messages on to you.</p></details>
           <details class="faq reveal"><summary><h3>Do I approve what goes out?</h3></summary><p>Yes. You approve the important stuff before it goes out. The team uses your business details so replies can sound like you. Exact capabilities are confirmed during your demo.</p></details>
           <details class="faq reveal"><summary><h3>Is the dashboard on this page a live product?</h3></summary><p>No. It is an illustrative preview with sample data, and a concept, not a live product screen.</p></details>
-          <details class="faq reveal"><summary><h3>How do I request a demo?</h3></summary><p>Use the form on this page. We read what you send, then call you to talk through the work and quote the monthly retainer. Nothing is set up until you say yes.</p></details>
-          <details class="faq reveal"><summary><h3>What does setup cost?</h3></summary><p>Setup is a one-off fee for the package you choose. Reputation is £295. All-In, all nine departments, is £1,295. These are draft prices.</p></details>
-          <details class="faq reveal"><summary><h3>What is the monthly price?</h3></summary><p>Each package has one monthly price. It covers Grok Bot Super and the retainer. All-In is £549 a month. From three packages up, All-In costs less than buying them separately.</p></details>
+<details class="faq reveal"><summary><h3>How do I request a demo?</h3></summary><p>Use the form on this page. We read what you send, then call you to talk through the work. Nothing is set up until you say yes.</p></details>
+          <details class="faq reveal"><summary><h3>What does a package cost?</h3></summary><p>Each package is a monthly price, from $179 for The Cleaner to $279 for Sales Team. All-In is $1,295 to set up and $549 a month.</p></details>
+          <details class="faq reveal"><summary><h3>What about a custom bot?</h3></summary><p>Custom builds are quoted per job, with a $100 a month usage minimum. The proposal is shown on the page. It is not sent to a live inbox.</p></details>
           <details class="faq reveal"><summary><h3>Do I approve what the bots send?</h3></summary><p>Yes. Every bot drafts. Nothing is sent, posted or paid without your yes.</p></details>
         </div>
       </div>
@@ -660,7 +676,7 @@
       <div class="wrap">
         <p class="eyebrow">About VORA</p>
         <h2>Your Business. Your AI Team.</h2>
-        <p class="lede">VORA builds AI teams for service businesses. The agents help with everyday tasks such as enquiries, follow-ups, scheduling, content and admin. Each team is set up around the way your business works, so you stay in control while the routine work gets easier to manage.</p>
+        <p class="lede">VORA builds AI teams for service businesses. The agents help with everyday tasks such as inquiries, follow-ups, scheduling, content and admin. Each team is set up around the way your business works, so you stay in control while the routine work gets easier to manage.</p>
         <p class="note">VORA is in early access. Features and availability will be confirmed during your demo.</p>
       </div>
     </section>

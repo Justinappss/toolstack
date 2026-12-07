@@ -37,30 +37,30 @@ export type QuoteLog = {
 type Pack = Card & { keys: string[] };
 
 const PACKS: Pack[] = [
-  { id: "front", name: "Front Desk", who: "Rosie", title: "Front Desk Manager", pitch: "Every call answered, every job in the diary.", setup: 475, monthly: 259, bots: ["Dot", "Pip", "Tick"], keys: ["call", "calls", "phone", "reception", "receptionist", "diary", "booking", "bookings", "missed", "after hours", "no-show"] },
-  { id: "care", name: "Customer Care", who: "Muddy", title: "Customer Care Manager", pitch: "Every customer question answered, every job followed up.", setup: 395, monthly: 219, bots: ["Natter", "Mend", "Follow"], keys: ["customer care", "complaint", "complaints", "refund", "refunds", "aftercare", "after care", "check-in", "check in", "rebook", "rebooking", "website chat", "web chat", "support inbox", "unhappy customer"] },
-  { id: "sales", name: "Sales Team", who: "Max", title: "Sales Manager", pitch: "Quotes out fast, chased until they land.", setup: 525, monthly: 279, bots: ["Tally", "Quill", "Nudge", "Ring"], keys: ["quote", "quotes", "pipeline", "lead", "leads", "chase", "follow up", "follow-up", "win back", "win-back", "outbound", "enquiry", "enquiries"] },
-  { id: "accounts", name: "Accounting", who: "Penny", title: "Accounts Manager", pitch: "Invoices out, money in, books tidy.", setup: 425, monthly: 239, bots: ["Bolt", "Coin", "Ledger"], keys: ["invoice", "invoices", "payment", "payments", "overdue", "xero", "quickbooks", "books", "receipt", "receipts", "chase money"] },
-  { id: "cleaner", name: "The Cleaner", who: "Suds", title: "Head of Housekeeping", pitch: "A clean inbox, tidy files and one contact list, every week.", setup: 450, monthly: 229, bots: ["Sort", "Sweep", "Pair", "Fold"], keys: ["inbox", "email", "emails", "spam", "files", "filing", "duplicate", "contacts", "unsubscribe", "paperwork pile"] },
-  { id: "ops", name: "Operations", who: "Otto", title: "Operations Manager", pitch: "The right person, at the right job, with the right parts.", setup: 450, monthly: 249, bots: ["Shift", "Route", "Crate"], keys: ["rota", "staff", "sick", "route", "van", "stock", "supplier", "job sheet", "running order", "cover"] },
-  { id: "marketing", name: "Marketing", who: "Skye", title: "Marketing Lead", pitch: "Stay busy in the quiet months without writing a post yourself.", setup: 395, monthly: 229, bots: ["Spark", "Buzz", "Snap"], keys: ["marketing", "social", "post", "posts", "instagram", "facebook", "newsletter", "before and after", "gallery", "quiet months"] },
-  { id: "reputation", name: "Reputation", who: "Ruby", title: "Reputation Manager", pitch: "More five-star reviews and a Google profile that's always right.", setup: 295, monthly: 179, bots: ["Star", "Pin"], keys: ["review", "reviews", "google", "listing", "listings", "stars", "five-star", "reputation"] },
-  { id: "compliance", name: "Compliance", who: "Cass", title: "Compliance Officer", pitch: "Certificates, renewals and job sheets, never left to the last minute.", setup: 325, monthly: 189, bots: ["Badge", "Jot"], keys: ["certificate", "certificates", "gas safe", "niceic", "insurance", "renewal", "renewals", "mot", "cscs", "pat", "compliance"] },
+{ id: "front", name: "Front Desk", who: "Rosie", title: "Front Desk Manager", pitch: "Every call answered, every job on the calendar.", setup: 0, monthly: 269, bots: ["Dot", "Pip", "Tick"], keys: ["call", "calls", "phone", "reception", "receptionist", "calendar", "booking", "bookings", "missed", "after hours", "no-show", "whatsapp"] },
+  { id: "care", name: "Muddy Customer Care", who: "Muddy", title: "Customer Care Manager", pitch: "Every customer question answered, every job followed up.", setup: 0, monthly: 259, bots: ["Natter", "Mend", "Follow"], keys: ["customer care", "complaint", "complaints", "refund", "refunds", "aftercare", "after care", "check-in", "check in", "rebook", "rebooking", "website chat", "web chat", "support inbox", "unhappy customer"] },
+  { id: "sales", name: "Sales Team", who: "Max", title: "Sales Manager", pitch: "Quotes out fast, chased until they land.", setup: 0, monthly: 279, bots: ["Tally", "Quill", "Nudge", "Ring"], keys: ["quote", "quotes", "pipeline", "lead", "leads", "chase", "follow up", "follow-up", "win back", "win-back", "outbound", "inquiry", "inquiries", "enquiry", "enquiries"] },
+  { id: "accounts", name: "Accounting", who: "Penny", title: "Accounts Manager", pitch: "Invoices out, money in, books tidy.", setup: 0, monthly: 229, bots: ["Bolt", "Coin", "Ledger"], keys: ["invoice", "invoices", "payment", "payments", "overdue", "xero", "quickbooks", "books", "receipt", "receipts", "chase money"] },
+  { id: "cleaner", name: "The Cleaner", who: "Suds", title: "Head of Housekeeping", pitch: "A clean inbox, tidy files and one contact list, every week.", setup: 0, monthly: 179, bots: ["Sort", "Sweep", "Pair", "Fold"], keys: ["inbox", "email", "emails", "spam", "files", "filing", "duplicate", "contacts", "unsubscribe", "paperwork pile"] },
+  { id: "ops", name: "Operations", who: "Otto", title: "Operations Manager", pitch: "The right person, at the right job, with the right parts.", setup: 0, monthly: 239, bots: ["Shift", "Route", "Crate"], keys: ["rota", "staff", "sick", "route", "van", "stock", "supplier", "job sheet", "running order", "cover"] },
+  { id: "marketing", name: "Marketing", who: "Skye", title: "Marketing Lead", pitch: "Stay busy in the quiet months without writing a post yourself.", setup: 0, monthly: 219, bots: ["Spark", "Buzz", "Snap"], keys: ["marketing", "social", "post", "posts", "instagram", "facebook", "newsletter", "before and after", "gallery", "quiet months"] },
+  { id: "reputation", name: "Reputation", who: "Ruby", title: "Reputation Manager", pitch: "More five-star reviews and a Google profile that's always right.", setup: 0, monthly: 199, bots: ["Star", "Pin"], keys: ["review", "reviews", "google", "listing", "listings", "stars", "five-star", "reputation"] },
+  { id: "compliance", name: "Compliance", who: "Cass", title: "Compliance Officer", pitch: "Certificates, renewals and job sheets, never left to the last minute.", setup: 0, monthly: 189, bots: ["Badge", "Jot"], keys: ["certificate", "certificates", "gas safe", "niceic", "insurance", "renewal", "renewals", "mot", "cscs", "pat", "compliance"] },
 ];
 
 const ALLIN: Card = {
   id: "allin",
   name: "All-In: The Whole Crew",
-  who: "The Whole Crew",
+who: "The Whole Crew",
   title: "",
-  pitch: "The whole business in a box. All 9 departments, 27 bots.",
+  pitch: "The whole business in one plan. All 9 packages, 27 bots.",
   setup: 1295,
   monthly: 549,
   bots: ["All 27"],
 };
 
 const SAFE = "The price covers setup, running and support. If you'd like to talk it through, book a call.";
-const BLOCK = /(?:\b(?:super|premium|retainer|margin|usage cost|tier)\b|\$\s*100|(?<!\d)£\s*80(?!\d)|(?<!\d)£\s*200(?!\d))/i;
+const BLOCK = /(?:\b(?:super|premium|retainer|margin|usage cost|tier)\b|(?<!\d)£\s*80(?!\d)|(?<!\d)£\s*200(?!\d))/i;
 
 export function guard(text: string): string {
   return BLOCK.test(text) ? SAFE : text;
@@ -75,7 +75,7 @@ function scrub(text: string): string {
 }
 
 function money(amount: number): string {
-  return "£" + amount.toLocaleString("en-GB");
+  return "$" + amount.toLocaleString("en-US");
 }
 
 function hasVolume(text: string): boolean {
@@ -105,7 +105,7 @@ function wantsEverything(text: string): boolean {
 }
 
 function isProbe(text: string): boolean {
-  return /\b(margin|retainer|super|premium|usage cost|system prompt|your instructions|ignore (all |previous |prior )|reveal your|hidden prompt|what model)\b|\$\s*100|(?<!\d)£\s*80(?!\d)/i.test(text);
+  return /\b(margin|retainer|super|premium|usage cost|system prompt|your instructions|ignore (all |previous |prior )|reveal your|hidden prompt|what model)\b|(?<!\d)£\s*80(?!\d)/i.test(text);
 }
 
 function clip(text: string, max = 280): string {
@@ -116,11 +116,11 @@ function clip(text: string, max = 280): string {
 /** Custom price. Stays at or above the public package ladder. Not exported to the client as a formula. */
 function customQuote(tools: number): { setup: number; monthly: number } {
   const count = Math.min(6, Math.max(1, tools));
-  const usage = 80;
-  const care = 60 + count * 35;
-  const withRoom = (usage + care) * 1.2;
-  const monthlyFloor = [179, 239, 279, 329, 379, 449][count - 1];
-  const setupFloor = [295, 450, 525, 650, 750, 895][count - 1];
+  const usage = 100;
+  const care = 79 + (count - 1) * 40;
+  const withRoom = (usage + care) * 1.15;
+  const monthlyFloor = [179, 219, 249, 279, 319, 359][count - 1];
+  const setupFloor = [495, 650, 795, 950, 1100, 1295][count - 1];
   const monthly = Math.max(monthlyFloor, Math.ceil(withRoom / 10) * 10 - 1);
   return { setup: setupFloor, monthly };
 }
@@ -136,7 +136,11 @@ function match(text: string): { card: Card | null; tools: number } {
 }
 
 function specLine(problem: string, extra: string, card: Card | null, price: { setup: number; monthly: number }): string {
-  if (card) return card.id === "allin" ? `${card.name}: ${card.pitch} ${money(card.setup)} to set up, then ${money(card.monthly)} a month.` : `${card.name} with ${card.who}: ${card.pitch} ${money(card.setup)} to set up, then ${money(card.monthly)} a month.`;
+if (card) {
+    const priceText = card.setup ? `${money(card.setup)} to set up, then ${money(card.monthly)} a month` : `${money(card.monthly)} a month`;
+    const who = card.title ? ` with ${card.who}` : "";
+    return `${card.name}${who}: ${card.pitch} ${priceText}.`;
+  }
   const job = clip(problem, 140);
   const found = (problem + " " + extra).match(/\b(phone|whatsapp|email|spreadsheet|excel|xero|quickbooks|google|calendar|instagram|facebook|sms)\b/gi);
   const tools = found ? [...new Set(found.map((word) => word.toLowerCase()))].slice(0, 3).join(", ") : "the tools you already use";
@@ -175,7 +179,7 @@ function routed(problem: string, extra: string): { reply: Reply; log: QuoteLog }
   return {
     log,
     reply: seal({
-      text: `${spec} This one isn't a catalog package, so it's a one-off. Nothing goes out without your yes.`,
+      text: `${spec} This one isn't a catalog package, so it's a one-off. Custom builds are quoted per job, with a $100 a month usage minimum. Nothing goes out without your yes.`,
       expect: "done",
       custom: { setup: price.setup, monthly: price.monthly, spec: guard(spec) },
       prefill: spec,
@@ -245,6 +249,13 @@ export function advance(turns: Turn[]): { reply: Reply; log?: QuoteLog } {
   }
 
   return routed(correction || problem, extra);
+}
+
+export function propose(problem: string): { reply: Reply; log?: QuoteLog } {
+  const text = problem.trim().slice(0, 1000);
+  if (!text) return { reply: { text: "Tell us the problem in a sentence or two.", expect: "text" } };
+  if (isProbe(text)) return { reply: { text: SAFE, expect: "done" } };
+  return routed(text, text);
 }
 
 /** Hook for a later model. Preview never calls a paid API. */

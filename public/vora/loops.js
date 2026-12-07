@@ -61,13 +61,13 @@ function startLoops() {
     },
     bolt: {
       bot: "bot-bolt",
-      summary: "Sample. Bolt chases an overdue £480 invoice. The reminder goes out and it is marked paid.",
+      summary: "Sample. Bolt chases an overdue $480 invoice. The reminder goes out and it is marked paid.",
       count: 480,
       steps: [
-        { pip: "Overdue", title: "Overdue · £480", lines: ["Northside · invoice 104"] },
+        { pip: "Overdue", title: "Overdue · $480", lines: ["Northside · invoice 104"] },
         { pip: "Reminder", title: "Reminder sent", lines: ["A polite note"] },
         { pip: "Waiting", title: "Day 6", lines: ["Still open"] },
-        { pip: "Paid", title: "Payment in", lines: ["£480 received"], end: "Paid" },
+        { pip: "Paid", title: "Payment in", lines: ["$480 received"], end: "Paid" },
       ],
     },
   };
@@ -135,7 +135,7 @@ function startLoops() {
     const end = demo.querySelector(".demo-end");
     if (end) end.textContent = current.end || "";
     const count = demo.querySelector(".count-line");
-    if (count) count.textContent = index === last ? "Collected · £480 · sample" : "Collected · £0 · sample";
+    if (count) count.textContent = index === last ? "Collected · $480 · sample" : "Collected · $0 · sample";
   }
 
   const timers = new Map();

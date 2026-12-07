@@ -61,7 +61,7 @@ document.querySelectorAll(".agent").forEach((card) => {
 const needsText = document.getElementById("needs-text");
 const needsFeedback = document.getElementById("need-feedback");
 const samples = [
-  "Send a quote for a new enquiry",
+  "Send a quote for a new inquiry",
   "Confirm Thursday's appointment",
   "Reply to a customer who called",
   "Review this week's social post",
@@ -89,7 +89,7 @@ document.getElementById("dismiss")?.addEventListener("click", () => {
 });
 
 const team = [
-  { id: "dot", name: "Dot", role: "AI receptionist", job: "Greets customers and gathers the details of every enquiry." },
+  { id: "dot", name: "Dot", role: "AI receptionist", job: "Greets customers and gathers the details of every inquiry." },
   { id: "pip", name: "Pip", role: "Customer support", job: "Answers the questions customers ask again and again, in your business's words." },
   { id: "tally", name: "Tally", role: "Quote agent", job: "Keeps track of potential work so a quote never goes quiet by accident." },
   { id: "tick", name: "Tick", role: "Booking agent", job: "Keeps the diary tidy by gathering booking requests and nudging reminders." },
