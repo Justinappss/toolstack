@@ -733,3 +733,98 @@ html.reduce .pkg-loop { display: none; }
 .mover { transition: transform 0.55s cubic-bezier(0.22, 0.8, 0.24, 1); border-color: #111; }
 .js .reveal { transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 0.8, 0.24, 1); }
 footer { background: #fff; border-top: 1px solid #eee; }
+
+/* ---- Vora packages: dark section + smiley hand faces ---- */
+#pricing { position: relative; isolation: isolate; background: radial-gradient(1100px 520px at 50% -8%, #1a2a5c 0%, rgba(26, 42, 92, 0) 70%), linear-gradient(180deg, #0b1020 0%, #080c19 100%); color: #eef2ff; padding-bottom: 80px; }
+#pricing > .wrap { width: min(1240px, calc(100% - 48px)); padding-top: 48px; }
+#pricing .eyebrow { color: #5eead4; }
+#pricing h2 { color: #fff; }
+#pricing .lede, #pricing #pkg-empty { color: #aab5d6; }
+#pricing .market-bar { background: rgba(11, 16, 32, 0.86); border-bottom: 1px solid rgba(255, 255, 255, 0.09); }
+#pricing .market-bar .wrap { width: min(1240px, calc(100% - 48px)); }
+#pricing .chip, #pricing .market-select { background: rgba(255, 255, 255, 0.07); color: #e8ecff; border-color: rgba(255, 255, 255, 0.16); }
+#pricing .chip:hover, #pricing .market-select:hover { background: rgba(255, 255, 255, 0.13); }
+#pricing .chip[aria-pressed="true"] { background: #fff; color: #0b1020; border-color: #fff; }
+#pricing .market-select option { background: #0b1020; color: #fff; }
+#pricing .btn-primary { background: #fff; color: #0b1020; border-color: #fff; }
+#pricing .btn-primary:hover { background: #d9fff7; }
+#pricing .pkg-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; margin-top: 32px; }
+
+#pricing .pkg { --glow: #5eead4; height: auto; display: flex; flex-direction: column; gap: 0; padding: 14px; color: #eef2ff; background: linear-gradient(180deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.025)); border: 1px solid rgba(255, 255, 255, 0.11); border-radius: 32px; box-shadow: 0 22px 50px -34px rgba(0, 0, 0, 0.9); transition: transform 0.35s cubic-bezier(0.22, 0.8, 0.24, 1), box-shadow 0.35s ease, border-color 0.35s ease; }
+#pricing .pkg:hover, #pricing .pkg:focus-visible { transform: translateY(-8px); border-color: color-mix(in srgb, var(--glow) 70%, #fff 0%); box-shadow: 0 30px 70px -32px var(--glow), 0 0 0 1px color-mix(in srgb, var(--glow) 50%, transparent); outline: none; }
+#pricing .pkg:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+#pricing .pkg.is-in { border-color: #5eead4; box-shadow: 0 0 0 2px #5eead4, 0 24px 60px -34px #5eead4; }
+#pricing .pkg.is-fit { box-shadow: inset 0 0 0 2px #f5c76a; }
+#pricing .pkg[data-id="front"] { --glow: #22e06b; }
+#pricing .pkg[data-id="sales"] { --glow: #4aa8ff; }
+#pricing .pkg[data-id="accounts"] { --glow: #ffc61a; }
+#pricing .pkg[data-id="cleaner"] { --glow: #ff7fb5; }
+#pricing .pkg[data-id="ops"] { --glow: #ff8a1f; }
+#pricing .pkg[data-id="marketing"] { --glow: #a35cff; }
+#pricing .pkg[data-id="reputation"] { --glow: #ff4b4b; }
+#pricing .pkg[data-id="compliance"] { --glow: #19d3b5; }
+#pricing .allin { --glow: #ffb347; }
+
+#pricing .pkg-face { --glow: inherit; position: relative; isolation: isolate; height: auto; min-height: 0; aspect-ratio: 1 / 0.86; overflow: hidden; border-radius: 26px; background: #0b1020; border: 1px solid rgba(255, 255, 255, 0.13); box-shadow: inset 0 0 0 6px rgba(255, 255, 255, 0.035), inset 0 1px 0 rgba(255, 255, 255, 0.18), 0 18px 44px -22px var(--glow); transition: box-shadow 0.35s ease; }
+#pricing .pkg-face::after { content: ""; position: absolute; inset: 0; z-index: 0; background: radial-gradient(circle at 50% 56%, color-mix(in srgb, var(--glow) 46%, transparent) 0%, transparent 62%); opacity: 0.55; transition: opacity 0.35s ease; }
+#pricing .pkg-face::before { content: ""; position: absolute; z-index: 3; top: 9px; left: 50%; width: 76px; height: 18px; transform: translateX(-50%); border-radius: 0 0 12px 12px; background: #05070f; box-shadow: inset 0 -1px 0 rgba(255, 255, 255, 0.12); }
+#pricing .pkg-hand { position: absolute; z-index: 1; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 22px 6px 6px; mix-blend-mode: lighten; transform-origin: 50% 70%; filter: saturate(1.05); transition: transform 0.4s cubic-bezier(0.22, 0.8, 0.24, 1), filter 0.35s ease; user-select: none; }
+#pricing .pkg:hover .pkg-face, #pricing .pkg:focus-visible .pkg-face, #pricing .allin:hover .pkg-face { box-shadow: inset 0 0 0 6px rgba(255, 255, 255, 0.05), inset 0 1px 0 rgba(255, 255, 255, 0.25), 0 24px 60px -18px var(--glow); }
+#pricing .pkg:hover .pkg-face::after, #pricing .pkg:focus-visible .pkg-face::after, #pricing .allin:hover .pkg-face::after { opacity: 1; }
+#pricing .pkg:hover .pkg-hand, #pricing .pkg:focus-visible .pkg-hand, #pricing .allin:hover .pkg-hand { filter: saturate(1.2) brightness(1.1); animation: hand-bob 1.15s ease-in-out infinite; }
+@keyframes hand-bob {
+  0%, 100% { transform: translateY(0) rotate(-2.5deg) scale(1.06); }
+  50% { transform: translateY(-9px) rotate(2.5deg) scale(1.1); }
+}
+html.reduce #pricing .pkg-hand, html.reduce #pricing .pkg { animation: none !important; transition: none; }
+@media (prefers-reduced-motion: reduce) { #pricing .pkg-hand { animation: none !important; } }
+#pricing .pkg-loop { z-index: 4; left: 10px; right: 10px; bottom: 10px; background: rgba(5, 7, 15, 0.92); border: 1px solid rgba(255, 255, 255, 0.14); color: #fff; }
+#pricing .pkg-loop-end { background: #fff; color: #0b1020; }
+
+#pricing .pkg-body { flex: 1; padding: 16px 8px 6px; }
+#pricing .pkg-name { color: #fff; font-size: 1.4rem; }
+#pricing .pkg-who { color: #93a0c8; }
+#pricing .pkg-pitch { color: #d8def3; margin-top: 8px; }
+#pricing .pkg-bots li { background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.14); color: #fff; }
+#pricing .pkg-price { margin-top: auto; padding-top: 16px; color: #fff; font-size: 1.05rem; }
+#pricing .pkg-open { margin-top: 12px; opacity: 1; background: rgba(255, 255, 255, 0.1); border: 1px solid rgba(255, 255, 255, 0.18); color: #fff; transition: background 0.25s ease, color 0.25s ease; }
+#pricing .pkg:hover .pkg-open, #pricing .pkg:focus-visible .pkg-open { background: #fff; color: #0b1020; }
+#pricing .pkg-flag { margin-top: 12px; color: #5eead4; }
+
+#pricing .allin { grid-template-columns: minmax(260px, 380px) 1fr; align-items: center; gap: 28px; margin-top: 26px; padding: 18px; background: linear-gradient(135deg, rgba(255, 179, 71, 0.14), rgba(163, 92, 255, 0.12) 60%, rgba(255, 255, 255, 0.03)); border: 1px solid rgba(255, 196, 100, 0.55); border-radius: 34px; box-shadow: 0 30px 80px -50px #ffb347; color: #eef2ff; }
+#pricing .allin.is-in { box-shadow: 0 0 0 2px #5eead4; }
+#pricing .allin-stage .pkg-panel { height: auto; }
+#pricing .allin h3 { color: #fff; margin: 6px 0 0; }
+#pricing .allin-kicker { color: #ffd27a; }
+#pricing .allin-prices { color: #fff; }
+#pricing .allin-prices s { color: #8794bb; }
+#pricing .allin .note { color: #b9c3e2; }
+#pricing .allin .pkg-who { color: #a9b4d6; }
+#pricing .allin .pkg-pitch { color: #e0e5f7; }
+
+@media (max-width: 1100px) {
+  #pricing .pkg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 800px) {
+  #pricing > .wrap { padding-top: 32px; }
+  #pricing .pkg-grid { grid-template-columns: 1fr; gap: 18px; }
+  #pricing .pkg-face, #pricing .allin-stage .pkg-panel { height: auto; aspect-ratio: 1 / 0.8; }
+  #pricing .allin { grid-template-columns: 1fr; gap: 16px; }
+  #pricing .pkg-hand { padding-top: 24px; }
+}
+
+.pkg-loop[hidden] { display: none; }
+#pricing .pkg-hand { -webkit-mask-image: radial-gradient(ellipse 74% 72% at 50% 54%, #000 62%, transparent 100%); mask-image: radial-gradient(ellipse 74% 72% at 50% 54%, #000 62%, transparent 100%); }
+#pricing .pkg-hand { transform: scale(1.1); padding-top: 18px; }
+@keyframes hand-bob {
+  0%, 100% { transform: translateY(0) rotate(-2.5deg) scale(1.14); }
+  50% { transform: translateY(-9px) rotate(2.5deg) scale(1.19); }
+}
+@media (min-width: 1300px) {
+  #pricing > .wrap, #pricing .market-bar .wrap { width: min(1400px, calc(100% - 64px)); }
+  #pricing .pkg-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+  #pricing .pkg-face { aspect-ratio: 1 / 0.9; }
+}
+@media (min-width: 801px) and (max-width: 1299px) {
+  #pricing .pkg-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

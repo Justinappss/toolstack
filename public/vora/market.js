@@ -36,6 +36,37 @@ function panel(agent) {
   return wrap;
 }
 
+const HANDS = {
+  front: "front-desk",
+  sales: "sales-team",
+  accounts: "accounting",
+  cleaner: "cleaner",
+  ops: "operations",
+  marketing: "marketing",
+  reputation: "reputation",
+  compliance: "compliance",
+  allin: "all-in",
+};
+
+function face(id, label) {
+  const wrap = el("div", "pkg-panel pkg-face");
+  wrap.dataset.hand = id;
+  const img = document.createElement("img");
+  img.className = "pkg-hand";
+  img.src = `/vora/hands/${HANDS[id]}.webp`;
+  img.alt = label ? `${label} character: a friendly smiling hand` : "";
+  img.width = 512;
+  img.height = 512;
+  img.decoding = "async";
+  img.loading = "lazy";
+  img.draggable = false;
+  const loop = el("div", "pkg-loop");
+  loop.hidden = true;
+  loop.append(el("p", "pkg-loop-title"), el("p", "pkg-loop-line"), el("p", "pkg-loop-end"));
+  wrap.append(img, loop);
+  return wrap;
+}
+
 function paintLoop(host, step) {
   const box = host.querySelector(".pkg-loop");
   if (!box) return;
@@ -84,7 +115,7 @@ function card(pkg) {
   article.setAttribute("role", "button");
   article.setAttribute("aria-haspopup", "dialog");
   article.setAttribute("aria-label", `${pkg.name}. ${pkg.who}, ${pkg.title}. ${money(pkg)}. Open`);
-  article.append(panel(pkg.lead));
+  article.append(face(pkg.id, pkg.who));
   const body = el("div", "pkg-body");
   body.append(el("h3", "pkg-name", pkg.name));
   body.append(el("p", "pkg-who", `${pkg.who} · ${pkg.title}`));
@@ -134,7 +165,7 @@ function renderAllIn() {
   host.className = "allin";
   host.replaceChildren();
   const stage = el("div", "allin-stage");
-  stage.append(panel("muddy"));
+  stage.append(face("allin", "Muddy"));
   const copy = el("div", "allin-copy");
   copy.append(el("p", "allin-kicker", "Best value · all 8 functions · 24 bots"));
   copy.append(el("h3", "", "All-In: The Whole Crew"));
