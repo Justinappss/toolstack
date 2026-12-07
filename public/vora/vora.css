@@ -880,7 +880,7 @@ html.reduce #pricing .pkg-hand, html.reduce #pricing .pkg { animation: none !imp
 #team .agent:focus-within .agent-flip { transform: none; }
 #team .agent.is-open .agent-flip { transform: rotateY(180deg); }
 #team .agent,
-#team .agent-flip,
+#team .agent-flip { overflow: hidden; }
 #team .side.front { overflow: visible; }
 #team .mascot-panel.alive {
   position: relative;
@@ -1017,8 +1017,8 @@ html.reduce #pricing .pkg-hand, html.reduce #pricing .pkg { animation: none !imp
   transform: translateX(-50%) translateY(0) scale(1);
 }
 
-#pricing .pkg.alive-care { overflow: visible; }
-#pricing .pkg.alive-care .alive-speech { top: 18px; color: #fff; }
+#pricing .pkg.alive-care { position: relative; overflow: visible; z-index: 6; }
+#pricing .pkg.alive-care .alive-speech { top: 36px; color: #fff; z-index: 7; }
 #pricing .pkg[data-id="care"] .pkg-hand { transform-origin: 50% 88%; }
 #pricing .pkg[data-id="care"]:hover .pkg-hand,
 #pricing .pkg[data-id="care"]:focus-visible .pkg-hand,
