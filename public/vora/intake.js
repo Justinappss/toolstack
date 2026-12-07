@@ -26,6 +26,7 @@ if (log && form && field && choices && result) {
       item.textContent = text;
       row.append(img, item);
       log.append(row);
+      document.dispatchEvent(new CustomEvent("vora-muddy", { detail: "talk" }));
     }
     log.scrollTop = log.scrollHeight;
   }
@@ -37,6 +38,7 @@ if (log && form && field && choices && result) {
   function setWaiting(on) {
     form.hidden = on;
     choices.replaceChildren();
+    if (on) document.dispatchEvent(new CustomEvent("vora-muddy", { detail: "thinking" }));
     if (!on) field.focus();
   }
 
