@@ -1,24 +1,26 @@
-const root = document.documentElement;
-const canvas = document.getElementById("hero-canvas");
-const hero = document.querySelector(".hero");
-
-function fallback() {
-  root.dataset.scene = "fallback";
+function fallback(root) {
+  if (root) root.dataset.scene = "fallback";
 }
 
-if (!canvas || !hero) {
-  fallback();
-} else {
+async function startScene() {
+  if (typeof document === "undefined" || typeof window === "undefined") return;
+  const root = document.documentElement;
+  const canvas = document.getElementById("hero-canvas");
+  const hero = document.querySelector(".hero");
+  if (!canvas || !hero) {
+    fallback(root);
+    return;
+  }
   try {
     const THREE = await import("/vora/vendor/three.module.min.js");
-    boot(THREE);
+    boot(THREE, root, canvas, hero);
   } catch (err) {
     console.warn("VORA hero scene unavailable", err);
-    fallback();
+    fallback(root);
   }
 }
 
-function boot(THREE) {
+function boot(THREE, root, canvas, hero) {
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const narrowQuery = window.matchMedia("(max-width: 980px)");
   const coarse = window.matchMedia("(pointer: coarse)").matches;
@@ -288,6 +290,8 @@ function boot(THREE) {
   canvas.addEventListener("webglcontextlost", (event) => {
     event.preventDefault();
     stop();
-    fallback();
+    fallback(root);
   });
 }
+
+startScene();

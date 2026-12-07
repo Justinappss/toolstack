@@ -1,3 +1,5 @@
+function startPage() {
+if (typeof document === "undefined" || typeof window === "undefined") return;
 const root = document.documentElement;
 const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 if (reduce) root.classList.add("reduce");
@@ -224,3 +226,6 @@ if (form) {
     }
   });
 }
+}
+
+startPage();

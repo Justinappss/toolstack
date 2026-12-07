@@ -64,7 +64,7 @@ export async function POST(req: Request) {
 
         return NextResponse.json(JSON.parse(content));
 
-    } catch (error: any) {
+    } catch (error: unknown) {
         console.error("YouTube Tag Generator API Error:", error);
         return NextResponse.json({ error: "Failed to generate tags. Please try again." }, { status: 500 });
     }
