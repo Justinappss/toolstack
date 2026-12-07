@@ -78,29 +78,30 @@ function accessory(name, shell, dark) {
     return mesh;
   };
   if (name === "dot") {
-    const band = new THREE.Mesh(new THREE.TorusGeometry(0.5, 0.035, 8, 20, Math.PI), dark);
+    const band = new THREE.Mesh(new THREE.TorusGeometry(0.56, 0.045, 8, 24, Math.PI), dark);
     band.rotation.z = Math.PI;
-    band.position.y = 0.08;
+    band.position.set(0, 0.05, 0);
     group.add(band);
-    box(0.1, 0.16, 0.08, dark, -0.48, -0.02, 0.05);
-    box(0.1, 0.16, 0.08, dark, 0.48, -0.02, 0.05);
+    box(0.16, 0.26, 0.12, dark, -0.62, -0.02, 0.16);
+    box(0.16, 0.26, 0.12, dark, 0.62, -0.02, 0.16);
   } else if (name === "pip") {
-    const bubble = new THREE.Mesh(new THREE.SphereGeometry(0.12, 16, 12), new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.2, clearcoat: 0.4 }));
-    bubble.position.set(0.42, 0.18, 0.28);
+    const bubble = new THREE.Mesh(new THREE.SphereGeometry(0.18, 16, 12), new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.25, clearcoat: 0.5 }));
+    bubble.position.set(0.58, 0.12, 0.2);
     group.add(bubble);
+    box(0.06, 0.06, 0.06, new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.25 }), 0.46, -0.02, 0.16);
   } else if (name === "tally") {
-    box(0.22, 0.3, 0.03, new THREE.MeshPhysicalMaterial({ color: 0xfffaf3, roughness: 0.45 }), 0.46, -0.15, 0.22);
-    box(0.16, 0.04, 0.04, dark, 0.46, -0.05, 0.25);
+    box(0.34, 0.46, 0.05, new THREE.MeshPhysicalMaterial({ color: 0xfffaf3, roughness: 0.4 }), 0.78, -0.1, 0.22);
+    box(0.24, 0.05, 0.06, dark, 0.78, 0.04, 0.26);
   } else if (name === "tick") {
-    box(0.26, 0.22, 0.04, new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.4 }), 0.42, 0.02, 0.2);
-    box(0.26, 0.06, 0.05, shell, 0.42, 0.1, 0.22);
+    box(0.32, 0.28, 0.05, new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.35 }), 0.58, -0.02, 0.16);
+    box(0.32, 0.08, 0.06, shell, 0.58, 0.12, 0.18);
   } else if (name === "spark") {
-    const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.1, 0), new THREE.MeshStandardMaterial({ color: 0xffd34d, emissive: 0xffd34d, emissiveIntensity: 0.4, roughness: 0.3 }));
-    star.position.set(0.4, 0.28, 0.16);
+    const star = new THREE.Mesh(new THREE.OctahedronGeometry(0.16, 0), new THREE.MeshStandardMaterial({ color: 0xffd34d, emissive: 0xffd34d, emissiveIntensity: 0.55, roughness: 0.28 }));
+    star.position.set(0.55, 0.22, 0.12);
     group.add(star);
   } else if (name === "bolt") {
-    box(0.24, 0.18, 0.02, new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.5 }), 0.4, -0.08, 0.22);
-    box(0.2, 0.16, 0.02, new THREE.MeshPhysicalMaterial({ color: 0xf1f5f9, roughness: 0.5 }), 0.44, -0.12, 0.26);
+    box(0.3, 0.22, 0.03, new THREE.MeshPhysicalMaterial({ color: 0xffffff, roughness: 0.45 }), 0.58, -0.05, 0.16);
+    box(0.26, 0.2, 0.03, new THREE.MeshPhysicalMaterial({ color: 0xe8eef5, roughness: 0.45 }), 0.64, -0.1, 0.22);
   } else if (name === "muddy") {
     const cap = new THREE.Mesh(new THREE.SphereGeometry(0.16, 16, 12), new THREE.MeshStandardMaterial({ color: 0xf5b942, emissive: 0xf5b942, emissiveIntensity: 0.25, roughness: 0.35 }));
     cap.position.y = 0.62;
@@ -219,11 +220,9 @@ function attachPortrait(canvas) {
   scene.environment = makeEnv(renderer);
   studio(scene);
   const bot = createBot(canvas.dataset.agent || "dot", simple);
-  bot.group.scale.setScalar(canvas.dataset.view === "lineup" ? 1 : 1.22);
   scene.add(bot.group);
   const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 20);
-  camera.position.set(0, 0.08, 2.75);
-  camera.lookAt(0, 0.02, 0);
+  frameCharacter(camera, 1);
   const pointer = { x: 0, y: 0, on: false };
   canvas.addEventListener("pointermove", (event) => {
     const rect = canvas.getBoundingClientRect();
@@ -241,10 +240,18 @@ function attachPortrait(canvas) {
   return view;
 }
 
+function frameCharacter(camera, aspect) {
+  const fov = camera.fov * Math.PI / 180;
+  const distance = (2.2 / (2 * Math.tan(fov / 2))) * 1.38;
+  camera.aspect = aspect;
+  camera.position.set(0, 0.05, distance);
+  camera.lookAt(0, 0.02, 0);
+  camera.updateProjectionMatrix();
+}
+
 function renderView(view, now) {
   const aspect = fit(view.renderer, view.canvas);
-  view.camera.aspect = aspect;
-  view.camera.updateProjectionMatrix();
+  frameCharacter(view.camera, aspect);
   const t = (now || 0) * 0.001;
   const bot = view.bot;
   const breathe = reduce() ? 0 : Math.sin(t * 1.7 + bot.phase) * 0.035;
@@ -350,15 +357,12 @@ export async function mountHero(canvas, hero, root) {
   const scene = new THREE.Scene();
   scene.environment = makeEnv(renderer);
   studio(scene);
-  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 40);
-  camera.position.set(0, 0.25, simple ? 7.4 : 8.8);
+  const camera = new THREE.PerspectiveCamera(30, 1, 0.1, 40);
   const names = ["dot", "pip", "tally", "tick", "spark", "bolt"];
+  const labels = [...hero.querySelectorAll(".hero-names li")];
   const bots = names.map((name, index) => {
     const bot = createBot(name, simple);
-    const x = (index - 2.5) * (simple ? 0.92 : 1.08);
-    bot.group.position.set(x, 0, 0);
-    bot.group.scale.setScalar(simple ? 0.58 : 0.82);
-    bot.home = { x, phase: index * 0.7 };
+    bot.home = { phase: index * 0.7 };
     scene.add(bot.group);
     return bot;
   });
@@ -376,8 +380,32 @@ export async function mountHero(canvas, hero, root) {
   }
   const resize = () => {
     const aspect = fit(renderer, canvas);
+    const fov = camera.fov * Math.PI / 180;
+    const span = simple ? 8.4 : 7.4;
+    const height = aspect < 3.2 ? 2.7 : 2.2;
+    const zWidth = (span / Math.max(aspect, 0.4)) / (2 * Math.tan(fov / 2));
+    const zHeight = height / (2 * Math.tan(fov / 2));
     camera.aspect = aspect;
+    camera.position.set(0, 0.12, Math.max(zWidth, zHeight));
+    camera.lookAt(0, 0.02, 0);
     camera.updateProjectionMatrix();
+    const half = Math.tan(fov / 2);
+    bots.forEach((bot, index) => {
+      const t = (index - 2.5) / 2.5;
+      const z = -Math.abs(t) * 0.55;
+      const narrow = camera.aspect < 3.2;
+      const inset = narrow ? 0.74 : 0.88;
+      const ndc = (((index + 0.5) / names.length) * 2 - 1) * inset;
+      const depth = camera.position.z - z;
+      bot.group.position.x = ndc * depth * half * camera.aspect;
+      bot.group.position.z = z;
+      bot.group.rotation.y = -t * 0.16;
+      const label = labels[index];
+      if (label) {
+        label.style.left = narrow ? "" : `${(ndc * 0.5 + 0.5) * 100}%`;
+        label.style.width = "";
+      }
+    });
   };
   resize();
   new ResizeObserver(resize).observe(hero);
@@ -388,9 +416,7 @@ export async function mountHero(canvas, hero, root) {
     bots.forEach((bot) => {
       const phase = bot.home.phase;
       const bob = reduce() ? 0 : Math.sin(t * 1.6 + phase) * 0.045;
-      bot.group.position.x = bot.home.x;
       bot.group.position.y = bob;
-      bot.group.position.z = 0;
       const aimX = pointer.on ? pointer.x * 0.35 : Math.sin(t * 0.4 + phase) * 0.08;
       bot.head.rotation.y += (aimX - bot.head.rotation.y) * 0.08;
       bot.head.rotation.x += ((pointer.on ? pointer.y * 0.15 : 0) - bot.head.rotation.x) * 0.08;
