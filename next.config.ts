@@ -34,6 +34,9 @@ const nextConfig: NextConfig = {
         { source: "/forgottentowns/books/:slug", destination: "/forgottentowns/books/:slug/index.html" },
       ],
       afterFiles: [
+        // Personal portfolio: separate Vercel project (justin-portfolio) built with basePath /portfolio.
+        { source: "/portfolio", destination: "https://justin-portfolio-alpha.vercel.app/portfolio" },
+        { source: "/portfolio/:path*", destination: "https://justin-portfolio-alpha.vercel.app/portfolio/:path*" },
         { source: "/vora", destination: "/vora/index.html" },
         { source: "/vora/privacy", destination: "/vora/privacy/index.html" },
         {
