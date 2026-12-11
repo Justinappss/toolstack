@@ -28,6 +28,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
     {
+      url: `${base}/vora/`,
+      lastModified: "2026-12-07",
+      changeFrequency: "weekly" as const,
+      priority: 0.8,
+    },
+    {
+      url: `${base}/vora/privacy/`,
+      lastModified: "2026-12-07",
+      changeFrequency: "yearly" as const,
+      priority: 0.3,
+    },
+    {
       url: base,
       lastModified: DATES.home,
       changeFrequency: "weekly",

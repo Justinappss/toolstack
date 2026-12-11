@@ -1,13 +1,15 @@
 import { OpenAI } from "openai";
 import { NextResponse } from "next/server";
 
-const openai = new OpenAI({
-    apiKey: process.env.OPENAI_API_KEY,
-});
-
 export const runtime = "edge";
 
 export async function POST(req: Request) {
+    const apiKey = process.env.OPENAI_API_KEY?.trim();
+    if (!apiKey) {
+        return NextResponse.json({ error: "Failed to generate tags. Please try again." }, { status: 500 });
+    }
+    const openai = new OpenAI({ apiKey });
+
     try {
         const { title, context, type } = await req.json();
 
@@ -62,7 +64,7 @@ export async function POST(req: Request) {
 
         return NextResponse.json(JSON.parse(content));
 
-    } catch (error: any) {
+    } catch (error: unknown) {
         console.error("YouTube Tag Generator API Error:", error);
         return NextResponse.json({ error: "Failed to generate tags. Please try again." }, { status: 500 });
     }
