@@ -3,6 +3,44 @@ import { ALLIN, CHIPS, PACKAGES, POPULAR, TRADES, byId, usd } from "/vora/roster
 const reduce = document.documentElement.classList.contains("reduce");
 const money = (pkg) => pkg.setup ? `${usd(pkg.setup)} setup + ${usd(pkg.monthly)}/month` : `${usd(pkg.monthly)}/month`;
 
+function cartOffers(pkg) {
+  const checkout = pkg && pkg.checkout;
+  if (!checkout) return [];
+  if (typeof checkout === "string") {
+    return [{ href: checkout, label: "Add to cart", aria: `Add ${pkg.name} to cart, ${money(pkg)}` }];
+  }
+  const offers = [];
+  if (checkout.setup) {
+    offers.push({
+      href: checkout.setup,
+      label: `Buy one-time setup · ${usd(pkg.setup)}`,
+      aria: `Buy ${pkg.name} one-time setup for ${usd(pkg.setup)}`,
+    });
+  }
+  if (checkout.monthly) {
+    offers.push({
+      href: checkout.monthly,
+      label: `Add membership · ${usd(pkg.monthly)}/mo`,
+      aria: `Add ${pkg.name} monthly membership, ${usd(pkg.monthly)} a month`,
+    });
+  }
+  return offers;
+}
+
+function cartLink(offer) {
+  const link = document.createElement("a");
+  link.className = "btn btn-primary pkg-buy";
+  link.href = offer.href;
+  link.textContent = offer.label;
+  if (offer.aria) link.setAttribute("aria-label", offer.aria);
+  link.addEventListener("click", (event) => event.stopPropagation());
+  return link;
+}
+
+function appendCartLinks(parent, pkg) {
+  cartOffers(pkg).forEach((offer) => parent.append(cartLink(offer)));
+}
+
 const state = {
   chip: "all",
   trade: "all",
@@ -112,10 +150,6 @@ function card(pkg) {
   const article = el("article", "pkg");
   article.dataset.id = pkg.id;
   article.dataset.fn = pkg.fn;
-  article.tabIndex = 0;
-  article.setAttribute("role", "button");
-  article.setAttribute("aria-haspopup", "dialog");
-  article.setAttribute("aria-label", `${pkg.name}. ${pkg.who}, ${pkg.title}. ${money(pkg)}. Open`);
   article.append(face(pkg.id, pkg.who));
   const body = el("div", "pkg-body");
   body.append(el("h3", "pkg-name", pkg.name));
@@ -125,8 +159,17 @@ function card(pkg) {
   pkg.bots.forEach((bot) => chips.append(el("li", "", bot.name)));
   body.append(chips);
   body.append(el("p", "pkg-price", money(pkg)));
-  const open = el("span", "pkg-open", "Open ›");
-  body.append(open);
+  const actions = el("div", "pkg-actions");
+  appendCartLinks(actions, pkg);
+  const open = el("button", "pkg-open", "Open ›");
+  open.type = "button";
+  open.setAttribute("aria-label", `Open ${pkg.name}`);
+  open.addEventListener("click", (event) => {
+    event.stopPropagation();
+    openDrawer(pkg.id);
+  });
+  actions.append(open);
+  body.append(actions);
   const flag = el("span", "pkg-flag", "✓ In your team");
   flag.hidden = true;
   body.append(flag);
@@ -177,8 +220,10 @@ copy.append(el("p", "allin-kicker", "Best value · all 9 packages · 27 bots"));
   prices.append(was, document.createTextNode(`  ${usd(ALLIN.setup)} setup + ${usd(ALLIN.monthly)}/month`));
   copy.append(prices);
   copy.append(el("p", "note", `You save ${usd(ALLIN.saveMonthly)} a month versus buying the packages separately.`));
+  copy.append(el("p", "note", "The $549/mo membership starts after setup."));
   const actions = el("div", "pkg-actions");
-  const open = el("button", "btn btn-primary", "See the Whole Crew");
+  appendCartLinks(actions, ALLIN);
+  const open = el("button", "btn btn-quiet", "See the Whole Crew");
   open.type = "button";
   open.addEventListener("click", () => openDrawer("allin"));
   actions.append(open);
@@ -218,6 +263,7 @@ function fillDrawer(id) {
   const price = el("div", "drawer-price");
   price.append(el("p", "pkg-price", money(pkg)));
   price.append(el("p", "note", "Covers Grok Bot Super + set-up and care by Justin · Draft pricing"));
+  if (id === "allin") price.append(el("p", "note", "The $549/mo membership starts after setup."));
   body.append(price);
 
   if (id === "allin") {
@@ -246,6 +292,7 @@ function fillDrawer(id) {
 
   body.append(el("p", "trust-line", "Drafts everything. Nothing goes out without your yes."));
   const actions = el("div", "drawer-actions");
+  appendCartLinks(actions, pkg);
   const add = el("button", "btn btn-primary", state.crew.includes(id) ? "Remove from my team" : "Add to my team");
   add.type = "button";
   add.addEventListener("click", () => toggleCrew(id));
@@ -359,11 +406,13 @@ function bind() {
     renderGrid();
   });
   document.getElementById("pkg-grid")?.addEventListener("click", (event) => {
+    if (event.target.closest("a, button")) return;
     const cardNode = event.target.closest(".pkg");
     if (!cardNode) return;
     openDrawer(cardNode.dataset.id);
   });
   document.getElementById("pkg-grid")?.addEventListener("keydown", (event) => {
+    if (event.target.closest("a, button")) return;
     const cardNode = event.target.closest(".pkg");
     if (!cardNode || (event.key !== "Enter" && event.key !== " ")) return;
     event.preventDefault();
