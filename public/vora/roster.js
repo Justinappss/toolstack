@@ -32,6 +32,7 @@ export const PACKAGES = [
     fn: "answer",
     setup: 0,
     monthly: 269,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-front-desk",
     loop: [
       step("7:40pm", "The phone rings after hours"),
       step("Dot answers", "Name, address and the job"),
@@ -54,6 +55,7 @@ export const PACKAGES = [
     fn: "care",
     setup: 0,
     monthly: 259,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-muddy-customer-care",
     loop: [
       step("A question", "A customer writes on the site"),
       step("Natter answers", "Hours, price, then a booking"),
@@ -76,6 +78,7 @@ export const PACKAGES = [
     fn: "win",
     setup: 0,
     monthly: 279,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-sales-team",
     loop: [
       step("Visit notes", "Notes and photos from the job"),
       step("Priced quote", "Built from your rate card"),
@@ -99,6 +102,7 @@ export const PACKAGES = [
     fn: "paid",
     setup: 0,
     monthly: 229,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-accounting",
     loop: [
       step("30 days overdue", "Invoice still open"),
       step("Reminder", "A polite note, for your yes"),
@@ -121,6 +125,7 @@ export const PACKAGES = [
     fn: "tidy",
     setup: 0,
     monthly: 179,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-the-cleaner",
     loop: [
       step("Inbox", "A cluttered pile"),
       step("Sorted", "Now, Later and Done"),
@@ -144,6 +149,7 @@ export const PACKAGES = [
     fn: "team",
     setup: 0,
     monthly: 239,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-operations",
     loop: [
       step("Saturday", "A cell turns red"),
       step("Off sick", "Cover is needed"),
@@ -166,6 +172,7 @@ export const PACKAGES = [
     fn: "look",
     setup: 0,
     monthly: 219,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-marketing",
     loop: [
       step("Photos", "Before and after"),
       step("Draft post", "Written for you"),
@@ -188,6 +195,7 @@ export const PACKAGES = [
     fn: "look",
     setup: 0,
     monthly: 199,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-reputation",
     loop: [
       step("Job done", "The work is finished"),
       step("Request", "A review ask, for your yes"),
@@ -209,6 +217,7 @@ export const PACKAGES = [
     fn: "tidy",
     setup: 0,
     monthly: 189,
+    checkout: "https://forgottentowns.gumroad.com/l/vora-compliance",
     loop: [
       step("Timeline", "Insurance renews in 30 days"),
       step("Reminder", "A note, 30 days ahead"),
@@ -233,6 +242,12 @@ who: "The Whole Crew",
   monthly: 549,
   wasMonthly: 2061,
   saveMonthly: 1512,
+  checkout: {
+    setup: "https://forgottentowns.gumroad.com/l/vora-whole-crew-setup",
+    // Monthly membership ($549/mo) is not live yet. Gumroad's daily cap lifts after 1:35 PM SAST.
+    // One-line edit when vora-whole-crew-monthly exists: replace null with the URL string.
+    monthly: null, // "https://forgottentowns.gumroad.com/l/vora-whole-crew-monthly"
+  },
   loop: [
     step("Front Desk", "Rosie lights up"),
     step("Customer Care", "Muddy lights up"),
