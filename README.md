@@ -1,5 +1,11 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Agentic OS toolkit
+
+Shared assistant capabilities are documented in [`docs/toolkit/`](docs/toolkit/).
+
+- [api-anything](docs/toolkit/api-anything.md) — turns public websites without official APIs into structured JSON. Public, signed-out reads only (`--max-tier 1`).
+
 ## Getting Started
 
 First, run the development server:
