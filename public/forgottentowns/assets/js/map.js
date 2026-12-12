@@ -1,6 +1,8 @@
 // Forgotten Towns · Map Room. Overview (state medallions) -> state zoom (town pins) -> glass preview card -> shelf page.
 // Plain ES module. GSAP is used only for the zoom and small entrances; everything is instant under prefers-reduced-motion.
 import { getJSON, h, s, reduced, plural, shelfURL, bookLine as bookLine0, SLUG } from './common.js';
+import { DEAL_LINE, EDITIONS, formatGBP, permalinkOf } from './deals.mjs';
+import { syncAddButtons } from './bag.js';
 import { initArt } from './art.js';
 import { dimText, pinEffect, buildSnow } from './effects.js';
 import { aboutFooter } from './about.js';
@@ -271,7 +273,7 @@ function journalItem() { return CATALOG.find(x => x.placement === 'compass'); }
 function catalogRow(item, opts = {}) {
   const thumb = item.cover ? h('img', { class: 'cat-thumb', src: item.cover, alt: '' }) : null;
   const ico = !thumb && item.icon ? (() => { const w = h('span', { class: 'nicon-wrap', 'aria-hidden': 'true' }); const sv = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); sv.setAttribute('viewBox', '0 0 64 64'); sv.classList.add('nicon'); sv.innerHTML = `<use href="#ic-${item.icon}"/>`; w.append(sv); return w; })() : null;
-  const a = h('a', { class: 'row catalog-row', href: item.href, target: '_blank', rel: 'noopener noreferrer', 'data-slug': item.slug },
+  const a = h('a', { class: 'row catalog-row', href: item.href, target: '_blank', rel: 'noopener noreferrer', 'data-slug': item.slug, 'data-gumroad-ignore': 'true' },
     thumb || ico,
     h('span', { class: 'grow' }, h('b', { text: item.short || item.title }), h('small', { text: opts.sub || item.where })));
   a.addEventListener('click', (e) => { e.preventDefault(); openCard(item.slug, { pin: true, focusLink: true }); });
@@ -499,11 +501,16 @@ function openCard(slug, o = {}) {
   const approx = t.prec === 'state-jitter' ? h('p', { class: 'approx', text: 'Approximate spot: the source gave only the state, so this pin is placed loosely.' }) : null;
   const close = h('button', { type: 'button', class: 'btn btn-ghost close', 'aria-label': 'Close preview', text: '×' }); close.addEventListener('click', () => closeCard(true));
   const L = LIVE[t.slug];
+  const perm = L && L.buy ? permalinkOf(L.buy) : '';
   const link = h('a', { class: 'btn ' + (L ? 'btn-ghost' : 'btn-gold'), href: shelfURL(t.slug) }, 'Open the bookshelf ', h('span', { 'aria-hidden': 'true', text: '→' }));
   const liveLine = L ? h('p', { class: 'live-line' }, h('span', { class: 'live-pill', text: 'LIVE' }), ' Book out now · ' + (L.title || 'E-book') + (L.price ? ' · ' + L.price : '')) : h('p', { class: 'soon-line', text: 'Coming soon · not on sale yet' });
   const buy = L && L.page ? h('a', { class: 'btn btn-gold', href: L.page }, 'See the book ', h('span', { 'aria-hidden': 'true', text: '→' })) : null;
+  const deal = perm ? h('p', { class: 'ft-deal-chip', text: DEAL_LINE }) : null;
+  const addReader = perm ? h('button', { type: 'button', class: 'btn btn-ghost ft-add', 'data-ft-add': perm, 'data-ft-edition': 'reader', text: `Add Reader’s Edition · ${formatGBP(EDITIONS.reader.pence)}` }) : null;
+  const addCollector = perm ? h('button', { type: 'button', class: 'btn btn-gold ft-add', 'data-ft-add': perm, 'data-ft-edition': 'collector', text: `Add Collector’s Edition · ${formatGBP(EDITIONS.collector.pence)}` }) : null;
   card.replaceChildren(...[close, h('h2', { text: t.name }), h('p', { class: 'where', text: t.state || 'State not named' }), (storyOf(t.slug).emoji ? h('p', { class: 'story-line' }, h('span', { class: 'sl-em', 'aria-hidden': 'true', text: storyOf(t.slug).emoji }), ' ' + (storyOf(t.slug).tip || '')) : null),
-    liveLine, h('span', { class: 'books' }, h('span', { 'aria-hidden': 'true', text: '▤' }), L ? plural(t.books, 'e-book') : bookLine(t)), h('p', { class: 'sum', text: t.summary || '' }), approx, buy, buy ? ' ' : null, link].filter(Boolean));
+    liveLine, h('span', { class: 'books' }, h('span', { 'aria-hidden': 'true', text: '▤' }), L ? plural(t.books, 'e-book') : bookLine(t)), h('p', { class: 'sum', text: t.summary || '' }), approx, deal, addReader, addCollector, buy, buy ? ' ' : null, link].filter(Boolean));
+  if (perm) syncAddButtons();
   card.setAttribute('aria-label', `${t.name}, ${t.state}: preview`);
   hidePinTip(); if (gsap) gsap.killTweensOf(card); if (card.hidden) card.dataset.fresh = '1'; card.hidden = false; positionCard(); cardIn(slug, was);
   if (o.focusLink) { lastFocus = pinEl.get(slug); link.focus(); }
@@ -532,7 +539,7 @@ function openCatalogCard(item, o = {}) {
   const jp = $('#journal-pin'); if (jp) jp.classList.toggle('is-on', item.slug === 'memory-lane-journal');
   const close = h('button', { type: 'button', class: 'btn btn-ghost close', 'aria-label': 'Close preview', text: '×' }); close.addEventListener('click', () => closeCard(true));
   const cover = item.cover ? h('img', { class: 'cat-cover', src: item.cover, alt: '' }) : null;
-  const link = h('a', { class: 'btn btn-gold', href: item.href, target: '_blank', rel: 'noopener noreferrer' }, item.cta + ' ', h('span', { 'aria-hidden': 'true', text: '↗' }));
+  const link = h('a', { class: 'btn btn-gold', href: item.href, target: '_blank', rel: 'noopener noreferrer', 'data-gumroad-ignore': 'true' }, item.cta + ' ', h('span', { 'aria-hidden': 'true', text: '↗' }));
   card.replaceChildren(...[close, cover, h('h2', { text: item.title }), item.subtitle ? h('p', { class: 'where', text: item.subtitle }) : null, h('p', { class: 'where', text: item.where }), h('p', { class: 'sum', text: item.blurb }), link].filter(Boolean));
   card.setAttribute('aria-label', `${item.title}: preview`);
   hidePinTip(); if (gsap) gsap.killTweensOf(card); if (card.hidden) card.dataset.fresh = '1'; card.hidden = false; positionCard(); cardIn(item.slug, was);
@@ -593,7 +600,7 @@ function renderResults() {
     b.addEventListener('click', () => { closeCard(); goState(x.id, { focus: true }); }); items.push(h('li', {}, b));
   }
   for (const item of (r.catalog || [])) {
-    const a = h('a', { class: 'row catalog-row', href: item.href, target: '_blank', rel: 'noopener noreferrer' }, h('b', { text: item.short || item.title }), h('small', { text: item.where }));
+    const a = h('a', { class: 'row catalog-row', href: item.href, target: '_blank', rel: 'noopener noreferrer', 'data-gumroad-ignore': 'true' }, h('b', { text: item.short || item.title }), h('small', { text: item.where }));
     a.addEventListener('click', (e) => { e.preventDefault(); if (item.sid) goState(item.sid, { slug: item.slug, focus: false }); else openCard(item.slug, { pin: true }); });
     items.push(h('li', {}, a));
   }

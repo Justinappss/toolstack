@@ -1,6 +1,8 @@
 // Forgotten Towns · town shelf. Reads ?town=<slug>, fetches data/towns/<slug>/{town.json,books.json}. Buy button only where a live Gumroad listing exists.
 import { getJSON, h, s, reduced, plural, SLUG } from './common.js';
 import { aboutFooter } from './about.js';
+import { EDITIONS, formatGBP, permalinkOf } from './deals.mjs';
+import { dealCallout, syncAddButtons } from './bag.js';
 const $ = (q) => document.querySelector(q);
 const slug = new URLSearchParams(location.search).get('town') || '';
 const PAL = { crimson: ['#7a2a1c', '#3a120b'], amber: ['#8a5a22', '#3f2610'], gold: ['#4d4a2a', '#23220f'], burgundy: ['#5a2430', '#26101a'], navy: ['#21468c', '#0a1a3d'] };
@@ -114,13 +116,19 @@ async function main() {
     const b = books[i], box = $('#detail');
     const badges = b.placeholder ? [h('span', { class: 'badge ph', text: 'Placeholder title' })] : [h('span', { class: 'badge', text: b.status === 'coming-soon' ? 'Coming soon' : 'Available' })];
     const close = h('button', { type: 'button', class: 'btn btn-ghost close', text: 'Close' }); close.addEventListener('click', () => clear(true));
+    const offer = (!b.placeholder && b.status !== 'coming-soon' && b.buy) ? permalinkOf(b.buy) : '';
     box.replaceChildren(...[h('div', { class: 'd-head' }, h('div', {}, wrapCover(b)), h('div', {},
       b.series ? h('p', { class: 'kicker', text: b.series }) : null, h('h2', { text: b.title }), b.subtitle ? h('p', { class: 'sub', text: b.subtitle }) : null, h('div', {}, ...badges))),
+      offer ? dealCallout() : null,
+      offer ? h('div', { class: 'ft-cta' },
+        h('button', { type: 'button', class: 'btn btn-ghost ft-add', 'data-ft-add': offer, 'data-ft-edition': 'reader', text: `Add Reader’s Edition to bag · ${formatGBP(EDITIONS.reader.pence)}` }),
+        h('button', { type: 'button', class: 'btn btn-gold ft-add', 'data-ft-add': offer, 'data-ft-edition': 'collector', text: `Add Collector’s Edition to bag · ${formatGBP(EDITIONS.collector.pence)}` })) : null,
+      (!b.placeholder && b.status !== 'coming-soon' && (b.url || b.buy)) ? h('p', { class: 'cta' }, b.url ? h('a', { class: 'btn btn-ghost', href: b.url }, 'Read about the book ', h('span', { 'aria-hidden': 'true', text: '→' })) : null, ' ', b.buy ? h('a', { class: 'btn btn-gold', href: b.buy, target: '_blank', rel: 'noopener noreferrer' }, 'Buy on Gumroad ', h('span', { 'aria-hidden': 'true', text: '↗' })) : null) : null,
+      h('p', { class: 'ribbon', text: b.placeholder ? 'This is a placeholder. The real e-book has not been written, and none of this is on sale.' : (b.status === 'coming-soon' ? (b.note || 'Not for sale yet.') : (b.note || (b.price ? 'Available now · from ' + b.price : 'Available now.'))) }),
       ...blurbParts(b.blurb),
       b.chapters ? h('details', {}, h('summary', { class: 'meta', style: 'cursor:pointer;min-height:48px;display:flex;align-items:center;margin-top:8px', text: `What is inside (${b.chapters.length} chapters)` }), h('ol', {}, b.chapters.map(c => h('li', { text: c })))) : null,
-      h('p', { class: 'ribbon', text: b.placeholder ? 'This is a placeholder. The real e-book has not been written, and none of this is on sale.' : (b.status === 'coming-soon' ? (b.note || 'Not for sale yet.') : (b.note || (b.price ? 'Available now · from ' + b.price : 'Available now.'))) }),
-      (!b.placeholder && b.status !== 'coming-soon' && (b.url || b.buy)) ? h('p', { class: 'cta' }, b.url ? h('a', { class: 'btn btn-ghost', href: b.url }, 'Read about the book ', h('span', { 'aria-hidden': 'true', text: '→' })) : null, ' ', b.buy ? h('a', { class: 'btn btn-gold', href: b.buy, target: '_blank', rel: 'noopener noreferrer' }, 'Buy on Gumroad ', h('span', { 'aria-hidden': 'true', text: '↗' })) : null) : null,
       close].filter(Boolean));
+    if (offer) syncAddButtons();
     if (focus) { box.focus({ preventScroll: true }); if (!window.matchMedia('(min-width:1100px)').matches) box.scrollIntoView({ block: 'nearest', behavior: reduced() ? 'auto' : 'smooth' }); }
     say(`${b.title}. ${b.status === 'coming-soon' ? 'Coming soon.' : ''}`);
     if (!reduced() && window.gsap) window.gsap.fromTo(box.children, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: .35, stagger: .05, clearProps: 'all' });
