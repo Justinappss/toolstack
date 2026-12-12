@@ -1,0 +1,100 @@
+/* Multi-book bag. Parchment, navy and gold, shared by the map, shelf and book pages. */
+@font-face{font-family:Fraunces;src:url(../../shared/fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
+.ft-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.logo-full{display:none!important}
+
+/* ---------- promo strip on the map and the shelf ---------- */
+.ft-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 18px;margin:0;padding:10px clamp(14px,3vw,40px);background:linear-gradient(180deg,#f6edd8,#e7d4ae);color:#1a1204;border-bottom:3px solid #c49a48;font-family:Fraunces,Georgia,serif}
+.ft-banner p{margin:0;font-size:clamp(16px,2.4vw,20px);line-height:1.35;font-weight:600}
+.ft-banner strong{font-weight:700}
+.ft-banner button{min-height:44px;padding:0 16px;border-radius:4px;border:2px solid #16213a;background:#16213a;color:#e2be6e;font-family:Fraunces,Cinzel,Georgia,serif;font-size:15px;letter-spacing:.06em;cursor:pointer}
+.ft-banner button:hover{background:#22305a}
+
+@media (min-width:1100px){
+  body.page-map .app{height:calc(100svh - var(--bar) - 54px)}
+}
+@media (max-width:699px){
+  .page-map .bar,.page-shelf .bar,.page-book .bar{height:auto;min-height:var(--bar,72px)}
+}
+
+/* ---------- header bag control ---------- */
+.ft-bag-btn{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:4px;border:1px solid #e2be6e;background:transparent;color:#e2be6e;font-family:Cinzel,Fraunces,Georgia,serif;font-size:.85rem;letter-spacing:.08em;cursor:pointer}
+.ft-bag-btn:hover{background:rgba(226,190,110,.14)}
+.ft-count{min-width:1.5rem;height:1.5rem;padding:0 6px;border-radius:99px;background:#e2be6e;color:#16213a;font-family:Georgia,serif;font-weight:700;font-size:.8rem;letter-spacing:0;display:inline-grid;place-items:center}
+.ft-count[hidden]{display:none!important}
+@media (max-width:720px){
+  body:not(.page-map):not(.page-shelf) header.bar{display:grid;grid-template-columns:1fr auto;grid-template-areas:"brand bag" "back back";align-items:center}
+  body:not(.page-map):not(.page-shelf) header.bar .brand{grid-area:brand}
+  body:not(.page-map):not(.page-shelf) header.bar .ft-bag-btn{grid-area:bag}
+  body:not(.page-map):not(.page-shelf) header.bar a{grid-area:back;justify-self:start}
+}
+
+/* ---------- savings callout ---------- */
+.ft-deal{background:#fffaf0;color:#2a2218;border:1px solid #cdb990;border-top:4px solid #16213a;border-radius:4px;padding:1rem 1.1rem 1.05rem;margin:1rem 0 0}
+.ft-deal p,.ft-deal li{color:#2a2218}
+.ft-deal-kicker{margin:0 0 .2rem;font-family:Cinzel,Fraunces,Georgia,serif;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;color:#7a5a1e}
+.ft-deal-title{margin:0 0 .45rem;font-family:Fraunces,"OldStd",Georgia,serif;font-size:1.25rem;line-height:1.25;font-weight:700;color:#16213a}
+.ft-deal-tiers{list-style:none;margin:.2rem 0 .55rem;padding:0;display:grid;gap:.25rem}
+.ft-deal-tiers li{font-size:1rem;line-height:1.4}
+.ft-deal-tiers b{font-family:Fraunces,Georgia,serif}
+.ft-deal > p:last-child{margin:0;font-size:.98rem;line-height:1.45}
+.page-shelf .ft-deal,.page-map .ft-deal{margin-top:14px}
+.detail .ft-deal p{margin:0 0 .45rem;font-size:17px;line-height:1.45}
+.detail .ft-deal > p:last-child{margin:0}
+
+.ft-deal-chip{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:#efe3c8;color:#1a1204;border:1px solid #c49a48;font:600 16px/1.35 Fraunces,Georgia,serif}
+.card .ft-add,.ft-cta .ft-add{width:100%;height:auto;min-height:var(--tap,56px);margin-top:8px;padding:10px 16px;white-space:normal}
+.ft-cta{display:flex;flex-direction:column;gap:8px;margin-top:12px}
+
+body:not(.page-map):not(.page-shelf):not(.page-book) button.ft-add{display:inline-block;margin-top:.65rem;padding:.75rem 1.1rem;border-radius:4px;border:2px solid #16213a;background:transparent;color:#16213a;cursor:pointer;font-family:Cinzel,Georgia,serif;letter-spacing:.06em;font-size:.9rem}
+body:not(.page-map):not(.page-shelf):not(.page-book) .btns button.ft-add{margin-top:0}
+body:not(.page-map):not(.page-shelf):not(.page-book) .ed button.ft-add{display:block;width:fit-content}
+button.ft-add[data-in-bag="true"]{background:#efe3c8}
+
+/* ---------- drawer ---------- */
+body.ft-bag-open{overflow:hidden}
+.ft-drawer[hidden]{display:none!important}
+.ft-drawer{position:fixed;inset:0;z-index:200}
+.ft-backdrop{position:absolute;inset:0;background:rgba(8,12,24,.62)}
+.ft-panel{position:absolute;top:0;right:0;bottom:0;width:min(440px,100%);display:flex;flex-direction:column;background:radial-gradient(ellipse at top,#f6edd8,#e4d4b2);color:#2a2218;border-left:3px solid #c49a48;box-shadow:-18px 0 50px rgba(0,0,0,.35);font-family:Fraunces,"OldStd",Georgia,serif}
+.ft-panel-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:18px 18px 8px}
+.ft-panel-head h2{margin:0;font-size:1.8rem;line-height:1.1;color:#16213a;font-weight:700}
+.ft-drawer-close{min-height:44px;padding:0 14px;border-radius:4px;border:1px solid #16213a;background:transparent;color:#16213a;font-family:Cinzel,Fraunces,Georgia,serif;letter-spacing:.08em;cursor:pointer}
+.ft-panel-deal{margin:0 18px 8px;font-size:1rem;line-height:1.4;color:#3a2e1c}
+.ft-drawer-body{overflow:auto;padding:8px 18px calc(22px + env(safe-area-inset-bottom));-webkit-overflow-scrolling:touch}
+.ft-nudge{margin:0 0 10px;padding:8px 12px;border-left:3px solid #c49a48;background:rgba(255,250,240,.7);font-size:1.05rem;line-height:1.4}
+.ft-tierbar{list-style:none;margin:0 0 14px;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.ft-tierbar li{margin:0;padding:8px 6px;text-align:center;border:1px solid #cdb990;border-radius:4px;background:rgba(255,250,240,.45);font-size:.82rem;line-height:1.25;color:#5a4a30}
+.ft-tierbar b{display:block;font-size:1rem;color:#16213a}
+.ft-tierbar .is-on{background:#16213a;color:#e2be6e;border-color:#16213a}
+.ft-tierbar .is-on b{color:#f6e3a1}
+.ft-empty{margin:8px 0;font-size:1.05rem;line-height:1.45}
+.ft-browse{color:#16213a;font-weight:700}
+.ft-lines{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:10px}
+.ft-lines li{display:grid;grid-template-columns:54px 1fr auto;gap:10px;align-items:center;padding-bottom:10px;border-bottom:1px solid #cdb990}
+.ft-lines img{width:54px;height:86px;object-fit:cover;border:1px solid #8a7550;background:#fffaf0}
+.ft-line-title,.ft-line-meta,.ft-line-price{margin:0}
+.ft-line-title{font-weight:700;color:#16213a;font-size:1.05rem;line-height:1.25}
+.ft-line-meta{font-size:.92rem;color:#5a4a30;font-style:italic}
+.ft-line-price{font-weight:700;margin-top:2px}
+.ft-remove{min-height:44px;padding:0 10px;border:0;background:transparent;color:#16213a;text-decoration:underline;text-underline-offset:3px;cursor:pointer;font-family:inherit;font-size:.95rem}
+.ft-money{margin:4px 0 12px;display:grid;gap:4px}
+.ft-money div{display:flex;justify-content:space-between;gap:12px;font-size:1.05rem}
+.ft-money dt{margin:0;font-weight:500}
+.ft-money dd{margin:0;font-variant-numeric:tabular-nums}
+.ft-total{margin-top:4px;padding-top:8px;border-top:2px solid #c49a48;font-size:1.35rem;font-weight:700;color:#16213a}
+.ft-total dt,.ft-total dd{font-weight:700}
+.ft-codebox{margin:0 0 12px;padding:10px;background:#fffaf0;border:1px dashed #8a7550;border-radius:4px}
+.ft-code-label{margin:0 0 8px;font-size:.95rem}
+.ft-code-row{display:flex;gap:8px}
+.ft-code{flex:1;min-width:0;min-height:44px;padding:0 10px;border:1px solid #16213a;background:#fff;color:#16213a;font-family:ui-monospace,Consolas,monospace;font-size:1.15rem;letter-spacing:.12em}
+.ft-copy{min-height:44px;padding:0 12px;border:2px solid #16213a;background:#16213a;color:#e2be6e;cursor:pointer;font-family:Cinzel,Fraunces,Georgia,serif;letter-spacing:.06em}
+.ft-note{margin:0 0 12px;font-size:.95rem;line-height:1.45;color:#3a2e1c}
+.ft-pays{display:grid;gap:8px}
+.ft-pay{display:flex;align-items:center;justify-content:center;min-height:48px;padding:10px 12px;text-align:center;text-decoration:none;border-radius:4px;background:#16213a;color:#e2be6e;border:2px solid #c49a48;font-family:Cinzel,Fraunces,Georgia,serif;letter-spacing:.04em;line-height:1.3}
+.ft-pay:hover{background:#22305a}
+
+@media (prefers-reduced-motion:reduce){
+  .ft-panel{scroll-behavior:auto}
+}
