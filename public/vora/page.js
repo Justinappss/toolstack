@@ -176,7 +176,7 @@ if (form) {
       const invalid = key === "email"
         ? !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
         : key === "phone"
-          ? value.replace(/\D/g, "").length < 7
+          ? Boolean(value) && value.replace(/\D/g, "").length < 7
           : !value;
       setError(key, invalid ? messages[key] : "");
       if (invalid && !first) first = key;
@@ -213,7 +213,9 @@ if (form) {
         const title = document.getElementById("ok-title");
         const body = document.getElementById("ok-text");
         if (title && first) title.textContent = `You're booked in, ${first}.`;
-        if (body) body.textContent = `Thanks for your interest in VORA. We'll read what you sent and call you on ${phone} soon to talk it through.`;
+        if (body) body.textContent = phone
+          ? `Thanks for your interest in VORA. We'll read what you sent and call you on ${phone} soon to talk it through.`
+          : "Thanks for your interest in VORA. We'll read what you sent and be in touch soon to talk it through.";
         form.reset();
         form.classList.add("sent");
         if (ok) {

@@ -16,7 +16,7 @@ async function sendTelegram(lead: {
       `👤 ${lead.name}`,
       `🏢 ${lead.business}`,
       `📧 ${lead.email}`,
-      lead.phone ? `📞 ${lead.phone}` : "",
+      `📞 ${lead.phone || "not given"}`,
       `🏷️ ${lead.type}`,
       lead.interests.length ? `⭐ ${lead.interests.join(", ")}` : "",
       lead.notes ? `💬 "${lead.notes.slice(0, 600)}"` : "",
