@@ -39,7 +39,7 @@ if (log && form && field && choices && result) {
     form.hidden = on;
     choices.replaceChildren();
     if (on) document.dispatchEvent(new CustomEvent("vora-muddy", { detail: "thinking" }));
-    if (!on) field.focus();
+    if (!on && turns.length) field.focus();
   }
 
   function showChoices(items) {
