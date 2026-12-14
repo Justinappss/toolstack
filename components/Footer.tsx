@@ -94,6 +94,7 @@ const ALTERNATIVES = [
 
 const COMPANY = [
     { label: "About", href: "/about" },
+    { label: "VORA", href: "/vora" },
     { label: "Blog", href: "/blog" },
     { label: "Contact", href: "/contact" },
     { label: "Privacy Policy", href: "/privacy" },

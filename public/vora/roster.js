@@ -244,9 +244,7 @@ who: "The Whole Crew",
   saveMonthly: 1512,
   checkout: {
     setup: "https://forgottentowns.gumroad.com/l/vora-whole-crew-setup",
-    // Monthly membership ($549/mo) is not live yet. Gumroad's daily cap lifts after 1:35 PM SAST.
-    // One-line edit when vora-whole-crew-monthly exists: replace null with the URL string.
-    monthly: null, // "https://forgottentowns.gumroad.com/l/vora-whole-crew-monthly"
+    monthly: "https://forgottentowns.gumroad.com/l/vora-whole-crew-monthly",
   },
   loop: [
     step("Front Desk", "Rosie lights up"),

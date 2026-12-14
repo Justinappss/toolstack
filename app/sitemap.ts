@@ -28,14 +28,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.7,
     })),
     {
-      url: `${base}/vora/`,
-      lastModified: "2026-12-07",
+      url: `${base}/vora`,
+      lastModified: "2026-12-14",
       changeFrequency: "weekly" as const,
       priority: 0.8,
     },
     {
-      url: `${base}/vora/privacy/`,
-      lastModified: "2026-12-07",
+      url: `${base}/vora/privacy`,
+      lastModified: "2026-12-14",
       changeFrequency: "yearly" as const,
       priority: 0.3,
     },

@@ -63,6 +63,7 @@ const nextConfig: NextConfig = {
         destination: "/tools",
         permanent: true,
       },
+      { source: "/vora/index.html", destination: "/vora", permanent: true },
     ];
   },
   async headers() {

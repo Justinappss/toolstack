@@ -83,7 +83,7 @@ export default function JustinAuthorPage() {
                 {/* Bio */}
                 <div style={{ fontSize: 17, lineHeight: 1.75, color: "rgba(255,255,255,0.82)", display: "flex", flexDirection: "column", gap: 20 }}>
                     <p style={{ margin: 0 }}>
-                        I&rsquo;m Justin Pirrie, the founder of <Link href="/" style={{ color: "#a5b4fc" }}>ToolStack</Link>. I build every tool on this site and write every guide that goes with it.
+                        I&rsquo;m Justin Pirrie, the founder of <Link href="/" style={{ color: "#a5b4fc" }}>ToolStack</Link>. I build every tool on this site and write every guide that goes with it. I also build <Link href="/vora" style={{ color: "#a5b4fc" }}>VORA</Link>, an AI receptionist and AI team for small service businesses in the UK.
                     </p>
                     <p style={{ margin: 0 }}>
                         ToolStack started from a simple frustration: the web is full of &ldquo;free&rdquo; tools that bury a calculator under three ads, gate the result behind a signup, or upsell you the second you get an answer. I wanted the opposite &mdash; tools that load instantly, do one job well, and never ask for your email. Today that&rsquo;s <strong style={{ color: "white" }}>65+ tools</strong> across writing, SEO, development, and everyday utilities, all free and account-free.

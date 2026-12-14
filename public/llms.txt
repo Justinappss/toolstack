@@ -231,6 +231,21 @@ https://toolstack.tech/blog/vat-calculator-guide — How to Calculate VAT: Addin
 https://toolstack.tech/blog/how-a-compound-interest-calculator-works-plain-english — How a Compound Interest Calculator Works (Plain English)
 https://toolstack.tech/blog/free-youtube-transcript-extractor-no-signup-no-limits — ** Free YouTube Transcript Extractor — No Signup, No Limits
 
+## VORA
+
+VORA is an AI receptionist and AI team for small service businesses in the United Kingdom. It is part of ToolStack (ToolStack Tech Ltd., 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom) and is built by Justin Pirrie, founder of ToolStack.
+
+- Page: https://toolstack.tech/vora
+- Privacy notice: https://toolstack.tech/vora/privacy
+- Plain-text mirror: https://toolstack.tech/vora/index.md
+- Founder: Justin Pirrie, https://toolstack.tech/about/justin
+
+VORA is for owners of small service businesses, including trades, cleaners, salons and clinics, and shops. Named agents answer calls, reply when a call is missed, draft quotes, gather appointment bookings, and clear admin. Nothing is sent, posted or paid without the owner's yes. The dashboard shown on the page is a sample preview, not a live product screen.
+
+Prices published on the page, in US dollars: nine packages from $179 to $279 a month. All-In, covering all nine packages, is $1,295 to set up and $549 a month. Custom builds are quoted per job, with a $100 a month usage minimum. The proposal for a custom build is shown on the page and is not sent to a live inbox.
+
+VORA is in early access. A demo is requested with the form on the page. Exact capabilities are confirmed during that demo.
+
 ## Forgotten Towns (illustrated e-books about vanished American towns)
 https://toolstack.tech/forgottentowns — Forgotten Towns: E-books About America's Ghost Towns & Vanished Places
 https://toolstack.tech/forgottentowns/books/calumet-keweenaw-michigan — When Copper Was King: Calumet, the Italian Hall and the Lost Mining Towns of Michigan's Keweenaw
