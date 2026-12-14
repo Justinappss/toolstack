@@ -1168,3 +1168,19 @@ section.hero { padding-bottom: 16px; }
   .demo-form { padding: 20px 16px; border-radius: 22px; }
   .demo-steps { margin-top: 20px; gap: 14px; }
 }
+
+/* Team cards: swap to the job panel with a fade and a short slide instead of a 3D flip.
+   The 3D flip mirrored the front face because #team .agent-flip needs overflow: hidden,
+   which flattens preserve-3d and breaks backface-visibility. */
+#team .agent .agent-flip,
+#team .agent:hover .agent-flip,
+#team .agent:focus-within .agent-flip,
+#team .agent.is-open .agent-flip { transform: none; }
+#team .side { backface-visibility: visible; transition: opacity 0.35s ease, transform 0.35s ease, visibility 0.35s; }
+#team .side.back { transform: translateY(14px); opacity: 0; visibility: hidden; }
+#team .agent.is-open .side.back { transform: none; opacity: 1; visibility: visible; }
+#team .agent.is-open .side.front { transform: translateY(-14px); opacity: 0; visibility: hidden; }
+#team .demo-mascot { left: 8px; top: 8px; width: 56px; height: 56px; }
+#team .demo-mascot img { width: 56px; height: 56px; object-fit: contain; display: block; }
+#team .demo-story { position: absolute; left: 72px; right: 12px; top: 10px; margin: 0; font-size: 0.78rem; line-height: 1.35; color: var(--muted); }
+#team .side.back .back-hint { margin-top: auto; align-self: center; }
