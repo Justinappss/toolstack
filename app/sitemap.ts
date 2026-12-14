@@ -29,16 +29,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     {
       url: `${base}/vora`,
-      lastModified: "2026-12-07",
+      lastModified: "2026-12-14",
       changeFrequency: "weekly" as const,
       priority: 0.8,
     },
     {
       url: `${base}/vora/privacy`,
-      lastModified: "2026-12-07",
+      lastModified: "2026-12-14",
       changeFrequency: "yearly" as const,
       priority: 0.3,
     },
+    ...["trades", "beauty", "dental"].map(slug => ({
+      url: `${base}/vora/${slug}`,
+      lastModified: "2026-12-14",
+      changeFrequency: "monthly" as const,
+      priority: 0.6,
+    })),
     {
       url: base,
       lastModified: DATES.home,

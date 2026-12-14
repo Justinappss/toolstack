@@ -262,7 +262,7 @@ function fillDrawer(id) {
   body.append(head);
   const price = el("div", "drawer-price");
   price.append(el("p", "pkg-price", money(pkg)));
-  price.append(el("p", "note", "Covers Grok Bot Super + set-up and care by Justin · Draft pricing"));
+  price.append(el("p", "note", "Covers Grok Bot Super + set-up and care by Justin"));
   if (id === "allin") price.append(el("p", "note", "The $549/mo membership starts after setup."));
   body.append(price);
 
