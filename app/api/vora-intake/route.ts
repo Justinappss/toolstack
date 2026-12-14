@@ -23,6 +23,58 @@ function allowed(request: Request): boolean {
   }
 }
 
+const clip = (text: string, max: number) => (text.length > max ? text.slice(0, max - 1) + "…" : text);
+
+// Telegram alert to Justin via CallMeBot (same path as /api/vora-lead). Never throws.
+async function sendTelegram(msg: string): Promise<void> {
+  try {
+    const r = await fetch(`https://api.callmebot.com/text.php?user=@Juspir&text=${encodeURIComponent(msg.slice(0, 1200))}`, {
+      signal: AbortSignal.timeout(5000),
+    });
+    const body = (await r.text()).replace(/<[^>]*>/g, " ").replace(/\s+/g, " ").trim().slice(0, 300);
+    console.log(`[vora-intake] CallMeBot status ${r.status}: ${body}`);
+  } catch (e) {
+    console.error("[vora-intake] CallMeBot failed:", e instanceof Error ? e.message : String(e));
+  }
+}
+
+function muddyAlert(turns: Turn[]): string | null {
+  const latest = turns[turns.length - 1];
+  if (!latest || latest.type !== "text") return null;
+  const text = latest.text.trim();
+  if (!text) return null;
+  const previous = turns
+    .slice(0, -1)
+    .filter((t): t is Extract<Turn, { type: "text" }> => t.type === "text" && t.text.trim() !== "")
+    .slice(-2)
+    .map((t) => `↩️ "${clip(t.text.trim(), 150)}"`);
+  return ["🟤 *Muddy lead*", `💬 "${clip(text, 400)}"`, `Turns: ${turns.length}`, ...previous].join("\n");
+}
+
+function quoteAlert(
+  lead: { name: string; business: string; email: string; problem: string },
+  log: unknown,
+): string {
+  const q = (log && typeof log === "object" ? log : {}) as Record<string, unknown>;
+  const field = (key: string, max: number) => (q[key] == null ? "" : clip(String(q[key]), max));
+  const lines = [
+    "💼 *Vora quote request*",
+    `👤 ${lead.name}`,
+    `🏢 ${lead.business}`,
+    `📧 ${lead.email}`,
+    `📝 "${clip(lead.problem.trim(), 500)}"`,
+  ];
+  if (log) {
+    lines.push(`📦 Matched: ${field("matched", 60) || "custom"}`);
+    const spec = field("spec", 200);
+    if (spec) lines.push(`🧩 Spec: ${spec}`);
+    const setup = field("setup", 40);
+    const monthly = field("monthly", 40);
+    if (setup || monthly) lines.push(`💷 Setup: ${setup || "?"} · Monthly: ${monthly || "?"}`);
+  }
+  return lines.join("\n");
+}
+
 function turnsOf(value: unknown): Turn[] {
   if (!Array.isArray(value)) return [];
   const turns: Turn[] = [];
@@ -61,11 +113,15 @@ export async function POST(request: Request): Promise<Response> {
     if (result.log) {
       console.log("VORA_QUOTE " + JSON.stringify({ ...result.log, name, business, email, source: "custom-form" }));
     }
+    await sendTelegram(quoteAlert({ name, business, email, problem }, result.log));
     return json({ reply: result.reply });
   }
   const turns = turnsOf(record.turns);
+  const alert = muddyAlert(turns);
+  const telegram = alert ? sendTelegram(alert) : Promise.resolve();
   const modelled = await completeWithModel(turns);
   const result = modelled ? { reply: modelled } : advance(turns);
   if ("log" in result && result.log) console.log("VORA_QUOTE " + JSON.stringify(result.log));
+  await telegram;
   return json({ reply: result.reply });
 }
