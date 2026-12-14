@@ -149,6 +149,7 @@ if (form) {
     name: "Please enter your name.",
     business: "Please enter your business name.",
     email: "Please enter a valid email address.",
+    phone: "Please enter a number we can call you on.",
     type: "Please enter your type of business.",
     consent: "Please tick to agree so we can contact you.",
   };
@@ -174,7 +175,9 @@ if (form) {
       const value = text(key);
       const invalid = key === "email"
         ? !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
-        : !value;
+        : key === "phone"
+          ? value.replace(/\D/g, "").length < 7
+          : !value;
       setError(key, invalid ? messages[key] : "");
       if (invalid && !first) first = key;
     });
@@ -205,10 +208,18 @@ if (form) {
       });
       const payload = await response.json().catch(() => ({}));
       if (response.ok) {
+        const first = text("name").split(/\s+/)[0];
+        const phone = text("phone");
+        const title = document.getElementById("ok-title");
+        const body = document.getElementById("ok-text");
+        if (title && first) title.textContent = `You're booked in, ${first}.`;
+        if (body) body.textContent = `Thanks for your interest in VORA. We'll read what you sent and call you on ${phone} soon to talk it through.`;
         form.reset();
+        form.classList.add("sent");
         if (ok) {
           ok.hidden = false;
-          ok.focus();
+          ok.scrollIntoView({ block: "center" });
+          ok.focus({ preventScroll: true });
         }
       } else if (bad) {
         bad.textContent = payload.error || "Sorry, something went wrong and your request was not sent. Please try again.";
@@ -222,7 +233,7 @@ if (form) {
     }
     if (submit) {
       submit.disabled = false;
-      submit.textContent = "Request a demo";
+      submit.textContent = "Book my demo call";
     }
   });
 }
