@@ -1,7 +1,6 @@
 // Vercel edge function: validates a demo request and delivers it to Justin's Telegram
-// through CallMeBot (same path as /api/contact and /api/tool-requests), with the
-// optional LEAD_WEBHOOK_URL email relay as a backup. Success means at least one
-// delivery worked.
+// through CallMeBot (same path as /api/contact and /api/tool-requests). Success means
+// the Telegram send returned OK.
 export const runtime = "edge";
 
 const json = (body: unknown, status = 200) =>
@@ -35,21 +34,6 @@ async function sendTelegram(lead: {
   }
 }
 
-async function sendWebhook(lead: unknown): Promise<boolean> {
-  const url = process.env.LEAD_WEBHOOK_URL;
-  if (!url) return false;
-  try {
-    const headers: Record<string, string> = { "Content-Type": "application/json" };
-    if (process.env.LEAD_WEBHOOK_SECRET) headers.Authorization = `Bearer ${process.env.LEAD_WEBHOOK_SECRET}`;
-    const r = await fetch(url, { method: "POST", headers, body: JSON.stringify(lead), signal: AbortSignal.timeout(8000) });
-    console.log(`[vora-lead] webhook backup status ${r.status}`);
-    return r.ok;
-  } catch (e) {
-    console.error("[vora-lead] webhook backup failed:", e instanceof Error ? e.message : String(e));
-    return false;
-  }
-}
-
 export async function POST(request: Request): Promise<Response> {
   const origin = request.headers.get("origin");
   const host = request.headers.get("host");
@@ -70,8 +54,8 @@ export async function POST(request: Request): Promise<Response> {
   if (!lead.name || !lead.business || !lead.type || !lead.consent || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email))
     return json({ error: "Please check the form and try again." }, 400);
 
-  const [telegramOk, webhookOk] = await Promise.all([sendTelegram(lead), sendWebhook(lead)]);
-  console.log(`[vora-lead] delivered telegram=${telegramOk} webhook=${webhookOk}`);
-  if (telegramOk || webhookOk) return json({ ok: true });
+  const telegramOk = await sendTelegram(lead);
+  console.log(`[vora-lead] delivered telegram=${telegramOk}`);
+  if (telegramOk) return json({ ok: true });
   return json({ error: "We couldn't pass your request on, so it was not sent. Please try again shortly." }, 502);
 }
