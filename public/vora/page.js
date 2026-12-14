@@ -149,7 +149,6 @@ if (form) {
     name: "Please enter your name.",
     business: "Please enter your business name.",
     email: "Please enter a valid email address.",
-    phone: "Please enter a number we can call you on.",
     type: "Please enter your type of business.",
     consent: "Please tick to agree so we can contact you.",
   };
@@ -175,9 +174,7 @@ if (form) {
       const value = text(key);
       const invalid = key === "email"
         ? !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)
-        : key === "phone"
-          ? value.replace(/\D/g, "").length < 7
-          : !value;
+        : !value;
       setError(key, invalid ? messages[key] : "");
       if (invalid && !first) first = key;
     });
@@ -210,10 +207,13 @@ if (form) {
       if (response.ok) {
         const first = text("name").split(/\s+/)[0];
         const phone = text("phone");
+        const email = text("email");
         const title = document.getElementById("ok-title");
         const body = document.getElementById("ok-text");
         if (title && first) title.textContent = `You're booked in, ${first}.`;
-        if (body) body.textContent = `Thanks for your interest in VORA. We'll read what you sent and call you on ${phone} soon to talk it through.`;
+        if (body) body.textContent = phone
+          ? `Thanks for your interest in VORA. We'll read what you sent and call you on ${phone} soon to talk it through.`
+          : `Thanks for your interest in VORA. We'll read what you sent and email you at ${email} soon to set up a time to talk it through.`;
         form.reset();
         form.classList.add("sent");
         if (ok) {
