@@ -39,6 +39,9 @@ const nextConfig: NextConfig = {
         { source: "/portfolio/:path*", destination: "https://justin-portfolio-alpha.vercel.app/portfolio/:path*" },
         { source: "/vora", destination: "/vora/index.html" },
         { source: "/vora/privacy", destination: "/vora/privacy/index.html" },
+        { source: "/vora/trades", destination: "/vora/trades/index.html" },
+        { source: "/vora/beauty", destination: "/vora/beauty/index.html" },
+        { source: "/vora/dental", destination: "/vora/dental/index.html" },
         {
           source: "/sweet-motion/:path*",
           destination: "https://melodic-cobbler-ac348f.netlify.app/sweet-motion/:path*",

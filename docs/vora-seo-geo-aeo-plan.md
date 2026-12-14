@@ -20,7 +20,7 @@ Secondary, each mapped to something the page already says
 - service business automation: quotes, bookings and admin, with approval before anything goes out
 - AI for trades, cleaners, salons and clinics, shops: the trade filter already on the page
 
-Not targeted with a new page in this change: "dental" as its own vertical. Clinics are already a filter. A dental page would be new copy, so it stays queued.
+Dental, beauty and trades now have their own pages. Each one uses only the jobs already described on the main page. A dental practice is treated as a clinic, which is already in the Salons and clinics filter. No dental-only software, NHS workflow or treatment list is claimed.
 
 ## 1. Traditional SEO
 
@@ -89,29 +89,29 @@ The homepage graph is Organization, WebPage, BreadcrumbList, Service and FAQPage
 | Privacy Open Graph image, Twitter card and canonical | DONE |
 | All-In monthly checkout linked to the live Gumroad product | DONE |
 | Remove the "Draft pricing" label in the package drawer | DONE |
-| Demo form on production returns 503 until `LEAD_WEBHOOK_URL` is set. Not changed here | QUEUED |
-| Separate pages for dental, beauty, trades and clinics, using only real package facts | QUEUED |
+| Pages for trades, salons and beauty, and dental practices, using only jobs already on the main page | DONE |
+| Three.js and the Gumroad script load when the packages section is near, so the hero does not wait on them. The 3D team still loads | DONE |
 | Show prices in pounds only after a real GBP price exists. Do not convert the published USD prices | QUEUED |
-| Measure and trim the Three.js and Gumroad scripts. Do not remove the 3D team to chase a score | QUEUED |
+| `LEAD_WEBHOOK_URL` as the way demo requests are delivered. Superseded: main sends them to Justin on Telegram. This branch does not edit `app/api/vora-lead/route.ts` | QUEUED |
 
 ### Medium
 
 | Item | Status |
 | --- | --- |
-| One Offer object per package, using the prices already in `roster.js` | QUEUED |
-| More question-style H2s further down the page, if the brand lines should stay as they are for now | QUEUED |
-| A short guide or blog that answers "AI receptionist for a UK salon / trade / clinic" and links to `/vora` | QUEUED |
-| Name the system that receives demo requests, once that system is known. The webhook URL stays out of the page | QUEUED |
+| One Offer object per package. Left queued: Justin said the real per-package prices are not set for schema | QUEUED |
+| Question-style H2s on the main page, same sections | DONE |
+| A short guide or blog. Left queued: it needs a copy direction, and the vertical pages now answer the same searches | QUEUED |
+| Privacy notice names Telegram as the way a demo request reaches Justin. No webhook URL | DONE |
 | Customer proof, only when a real customer has agreed to be named | QUEUED |
 
 ### Low
 
 | Item | Status |
 | --- | --- |
-| Apple touch icon in addition to the SVG favicon, which already loads | QUEUED |
-| Speakable schema | QUEUED |
-| Unused `.soon` CSS rule | QUEUED |
-| Empty alt on the Muddy portrait inside `aria-hidden` on the intake card. Left empty on purpose | QUEUED |
+| Apple touch icon at `/vora/apple-touch-icon.png`, same mark as the favicon | DONE |
+| Speakable schema on the homepage and the three vertical pages | DONE |
+| Unused `.soon` rule removed | DONE |
+| Muddy portrait alt text: "Muddy, customer care" | DONE |
 | Sample dashboard labels. They are an honest disclosure, not a stub | QUEUED |
 
 ## Left unchanged on purpose

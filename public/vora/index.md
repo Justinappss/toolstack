@@ -3,6 +3,9 @@
 VORA is an AI receptionist and AI team for small service businesses in the United Kingdom. It is part of ToolStack, built by Justin Pirrie.
 
 - Page: https://toolstack.tech/vora
+- Trades: https://toolstack.tech/vora/trades
+- Salons and beauty: https://toolstack.tech/vora/beauty
+- Dental practices: https://toolstack.tech/vora/dental
 - Privacy notice: https://toolstack.tech/vora/privacy
 - Founder: Justin Pirrie, https://toolstack.tech/about/justin
 - Operator: ToolStack Tech Ltd., 71-75 Shelton Street, Covent Garden, London, WC2H 9JQ, United Kingdom
