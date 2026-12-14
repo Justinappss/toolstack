@@ -735,50 +735,71 @@
       </div>
     </section>
 
-<section class="band" id="demo">
-      <div class="wrap center">
-        <p class="eyebrow">Early access</p>
-        <h2>How do you request a demo?</h2>
-        <p class="lede">Tell us about your business. We will call you and talk through the calls, quotes, and bookings you want handled. Nothing is set up until you say yes.</p>
-        <aside class="trust reveal">
-          <h3>Your details stay consistent, which helps local search.</h3>
-          <p>VORA keeps your business name, address and phone number, plus your opening hours, the same on Google and the listings that matter. When those details match, people nearby can find you more easily.</p>
-          <p class="note">After you request a demo, we read what you send and call you. You decide whether to go ahead.</p>
-        </aside>
-        <form class="form" id="demo-form" novalidate>
-          <div class="f2">
-            <div class="field"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="100"><div class="err" data-for="name"></div></div>
-            <div class="field"><label for="business">Business name</label><input type="text" id="business" name="business" autocomplete="organization" required maxlength="120"><div class="err" data-for="business"></div></div>
-            <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required maxlength="200"><div class="err" data-for="email"></div></div>
-            <div class="field"><label for="phone">Phone <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" maxlength="30"></div>
-          </div>
-          <div class="field">
-            <label for="type">Type of business</label>
-            <input type="text" id="type" name="type" required maxlength="60" autocomplete="organization-title" placeholder="For example, a local service business">
-            <div class="err" data-for="type"></div>
-          </div>
-          <fieldset>
-            <legend>What would you like your AI team to help with?</legend>
-            <div class="checks">
-              <label class="check"><input type="checkbox" name="interests" value="Customer inquiries">Customer inquiries</label>
-              <label class="check"><input type="checkbox" name="interests" value="Reception">Reception</label>
-              <label class="check"><input type="checkbox" name="interests" value="Quotes">Quotes</label>
-              <label class="check"><input type="checkbox" name="interests" value="Bookings">Bookings</label>
-              <label class="check"><input type="checkbox" name="interests" value="Social media">Social media</label>
-              <label class="check"><input type="checkbox" name="interests" value="Blog writing">Blog writing</label>
-              <label class="check"><input type="checkbox" name="interests" value="Administration">Administration</label>
-              <label class="check"><input type="checkbox" name="interests" value="Something else">Something else</label>
+<section class="band demo" id="demo">
+      <div class="wrap demo-grid">
+        <div class="demo-pitch">
+          <p class="eyebrow">Early access</p>
+          <h2>Book A Free Demo Call.</h2>
+          <p class="lede">Tell us about your business and we'll call you to talk through the calls, quotes and bookings you want handled. Nothing is set up until you say yes.</p>
+          <ol class="demo-steps">
+            <li><span class="demo-num">1</span><div><strong>Tell us about your business</strong><p>About a minute. Name, contact details and what's eating your time.</p></div></li>
+            <li><span class="demo-num">2</span><div><strong>We call you</strong><p>We read what you send, then ring to walk through the jobs your AI team would take on.</p></div></li>
+            <li><span class="demo-num">3</span><div><strong>You decide</strong><p>You see the package and the price first. You only go ahead if you want to.</p></div></li>
+          </ol>
+          <aside class="trust reveal">
+            <h3>Your details stay consistent, which helps local search.</h3>
+            <p>VORA keeps your business name, address and phone number, plus your opening hours, the same on Google and the listings that matter. When those details match, people nearby can find you more easily.</p>
+          </aside>
+        </div>
+        <form class="form demo-form" id="demo-form" novalidate>
+          <div class="demo-fields">
+            <div class="demo-head">
+              <h3>Request your demo</h3>
+              <p>Takes about a minute. No card needed.</p>
             </div>
-          </fieldset>
-          <div class="field"><label for="notes">Anything else you'd like us to know? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1000"></textarea></div>
-          <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
-          <div class="field">
-            <label class="consent"><input type="checkbox" id="consent" name="consent" required><span>I agree to VORA contacting me about my demo request and storing the details I've entered for that purpose. I can ask for them to be deleted at any time. <a href="/vora/privacy">Privacy notice</a>.</span></label>
-            <div class="err" data-for="consent"></div>
+            <div class="f2">
+              <div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="100" placeholder="Sam Taylor"><div class="err" data-for="name"></div></div>
+              <div class="field"><label for="business">Business name</label><input type="text" id="business" name="business" autocomplete="organization" required maxlength="120" placeholder="Taylor Plumbing"><div class="err" data-for="business"></div></div>
+              <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" required maxlength="200" placeholder="sam@taylorplumbing.com"><div class="err" data-for="email"></div></div>
+              <div class="field"><label for="phone">Best number to call</label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" required maxlength="30" placeholder="(555) 123-4567"><div class="err" data-for="phone"></div></div>
+            </div>
+            <div class="field">
+              <label for="type">Type of business</label>
+              <input type="text" id="type" name="type" required maxlength="60" list="trade-list" placeholder="Plumber, cleaner, electrician…">
+              <datalist id="trade-list">
+                <option value="Plumber"><option value="Electrician"><option value="Cleaning company"><option value="HVAC"><option value="Builder or contractor"><option value="Landscaper"><option value="Roofer"><option value="Pest control"><option value="Salon or barber"><option value="Auto repair">
+              </datalist>
+              <div class="err" data-for="type"></div>
+            </div>
+            <fieldset class="demo-interests">
+              <legend>What should your AI team help with? <span class="opt">Pick any</span></legend>
+              <div class="chip-picks">
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Customer inquiries"><span>Customer inquiries</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Reception"><span>Answering calls</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Quotes"><span>Quotes</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Bookings"><span>Bookings</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Social media"><span>Social media</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Blog writing"><span>Blog writing</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Administration"><span>Admin and invoices</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Something else"><span>Something else</span></label>
+              </div>
+            </fieldset>
+            <div class="field"><label for="notes">Anything else? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1000" placeholder="For example: I miss calls when I'm on a job, and quotes take me hours."></textarea></div>
+            <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="field">
+              <label class="consent"><input type="checkbox" id="consent" name="consent" required><span>I agree to VORA contacting me about my demo request and storing these details for that purpose. I can ask for them to be deleted at any time. <a href="/vora/privacy">Privacy notice</a>.</span></label>
+              <div class="err" data-for="consent"></div>
+            </div>
+            <button class="btn btn-primary demo-submit" type="submit" id="demo-submit">Book my demo call</button>
+            <p class="demo-assure">Free call. Nothing is set up until you say yes.</p>
+            <div class="status bad" role="alert" id="bad" hidden></div>
           </div>
-          <button class="btn btn-primary" type="submit" id="demo-submit">Request a demo</button>
-          <div class="status ok" role="status" id="ok" tabindex="-1" hidden>Thanks for your interest in VORA! We'll be in touch soon.</div>
-          <div class="status bad" role="alert" id="bad" hidden></div>
+          <div class="demo-done" role="status" id="ok" tabindex="-1" hidden>
+            <div class="demo-tick" aria-hidden="true">✓</div>
+            <h3 id="ok-title">You're booked in.</h3>
+            <p id="ok-text">Thanks for your interest in VORA. We'll read what you sent and call you soon to talk it through.</p>
+            <p class="demo-assure">Nothing is set up until you say yes.</p>
+          </div>
         </form>
       </div>
     </section>
