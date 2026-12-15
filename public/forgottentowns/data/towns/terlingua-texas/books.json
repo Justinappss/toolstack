@@ -3,17 +3,19 @@
  "town": "terlingua-texas",
  "books": [
   {
-   "id": "terlingua-texas-01",
-   "title": "The Story of Terlingua",
-   "subtitle": "A history e-book (placeholder)",
-   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
-   "placeholder": true,
-   "price": null,
+   "id": "terlingua-texas-the-quicksilver-town",
+   "title": "The Quicksilver Town",
+   "subtitle": "A Walk Through Terlingua, Texas, Mercury Town of the Big Bend",
+   "series": "Forgotten Towns, Book Eleven",
+   "placeholder": false,
    "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced walk through Terlingua, Texas, the Big Bend's old quicksilver mining town. EPUB and illustrated PDF.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
    "cover": {
-    "style": "svg",
-    "palette": "gold",
-    "motif": "mine"
+    "style": "image",
+    "image": "assets/covers/terlingua-texas.jpg",
+    "palette": "gold"
    }
   },
   {

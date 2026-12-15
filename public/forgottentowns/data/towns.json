@@ -334,8 +334,8 @@
    "summary": "Glacier-edge copper company town abandoned in 1938 with tools left behind; its 14-story mill still stands.",
    "videos": 1,
    "books": 3,
-   "placeholder": true,
-   "soon": true,
+   "placeholder": false,
+   "soon": false,
    "note": null
   },
   {
@@ -3886,8 +3886,8 @@
    "summary": "8,000-person gold city that collapsed after the 1907 panic; Tom Kelly's 50,000-bottle house outlasted everything.",
    "videos": 1,
    "books": 3,
-   "placeholder": true,
-   "soon": true,
+   "placeholder": false,
+   "soon": false,
    "note": null
   },
   {
@@ -6110,8 +6110,8 @@
    "summary": "Big Bend quicksilver company town worked mostly by Mexican and Mexican-American families; collapsed after WWII and is now tourist ruins.",
    "videos": 2,
    "books": 3,
-   "placeholder": true,
-   "soon": true,
+   "placeholder": false,
+   "soon": false,
    "note": null
   },
   {

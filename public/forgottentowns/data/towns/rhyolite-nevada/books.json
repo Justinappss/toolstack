@@ -3,17 +3,19 @@
  "town": "rhyolite-nevada",
  "books": [
   {
-   "id": "rhyolite-nevada-01",
-   "title": "The Story of Rhyolite",
-   "subtitle": "A history e-book (placeholder)",
-   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
-   "placeholder": true,
-   "price": null,
+   "id": "rhyolite-nevada-queen-of-the-desert",
+   "title": "Queen of the Desert",
+   "subtitle": "A Walk Through Rhyolite, Nevada, the Gold Boomtown at the Gate of Death Valley",
+   "series": "Forgotten Towns, Book Ten",
+   "placeholder": false,
    "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced walk through Rhyolite, Nevada's gold boomtown and ghost town at the edge of Death Valley. EPUB and illustrated PDF.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
    "cover": {
-    "style": "svg",
-    "palette": "gold",
-    "motif": "mine"
+    "style": "image",
+    "image": "assets/covers/rhyolite-nevada.jpg",
+    "palette": "burgundy"
    }
   },
   {

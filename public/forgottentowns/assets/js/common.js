@@ -34,6 +34,9 @@ export const BOOK_PAGES = {
   'old-cahawba-alabama': 'books/old-cahawba-alabama/',
   'bodie-california': 'books/bodie-california/',
   'centralia-pennsylvania': 'books/centralia-pennsylvania/',
+  'kennecott-alaska': 'books/kennecott-alaska/',
+  'rhyolite-nevada': 'books/rhyolite-nevada/',
+  'terlingua-texas': 'books/terlingua-texas/',
 };
 export const THURBER_BOOK = BOOK_PAGES['thurber-texas'];
 export const bookURL = (slug) => BOOK_PAGES[slug] || `book.html?town=${encodeURIComponent(slug)}`;

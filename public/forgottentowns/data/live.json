@@ -73,6 +73,30 @@
    "title": "The Ground Beneath Them",
    "price": "£7.99",
    "source": "book page"
+  },
+  "kennecott-alaska": {
+   "dir": "kennecott-alaska",
+   "page": "books/kennecott-alaska/",
+   "title": "The Red Mill by the Glacier",
+   "price": "£7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/kennecott-alaska"
+  },
+  "rhyolite-nevada": {
+   "dir": "rhyolite-nevada",
+   "page": "books/rhyolite-nevada/",
+   "title": "Queen of the Desert",
+   "price": "£7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/rhyolite-nevada"
+  },
+  "terlingua-texas": {
+   "dir": "terlingua-texas",
+   "page": "books/terlingua-texas/",
+   "title": "The Quicksilver Town",
+   "price": "£7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/terlingua-texas"
   }
  },
  "pending": []
