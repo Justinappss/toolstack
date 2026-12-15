@@ -69,13 +69,39 @@ function mapFrame(st, t) {
 }
 
 /* ---------- boot ---------- */
+function decodeText(s) {
+  return String(s ?? '')
+    .replace(/&#x([0-9a-fA-F]+);/g, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&apos;/g, "'")
+    .replace(/&quot;/g, '"')
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>');
+}
+// live.json can name a book that books.json has not caught up with. Show that one book as the real title. Leave companion placeholders as placeholders.
+function bookFromLive(slug, L) {
+  const title = decodeText(L.title || 'E-book');
+  const cut = title.indexOf(': ');
+  const dir = typeof L.dir === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(L.dir) ? L.dir : '';
+  return {
+    id: `${dir || slug}-live`,
+    title: cut > 0 ? title.slice(0, cut) : title,
+    subtitle: cut > 0 ? title.slice(cut + 2) : '',
+    placeholder: false,
+    blurb: '',
+    cover: dir ? { style: 'image', image: `books/${dir}/assets/cover-800.jpg`, palette: 'burgundy' } : { style: 'svg', palette: 'burgundy' },
+  };
+}
 async function main() {
   if (!SLUG.test(slug)) return fail();
   let town, bk, states;
   try { [town, bk, states] = await Promise.all([getJSON(`data/towns/${slug}/town.json`), getJSON(`data/towns/${slug}/books.json`), getJSON('data/states.json')]); } catch { return fail(); }
   const st = states.states.find(x => x.id === town.mapState), books = bk.books;
   // a real purchase URL on the book page (data/live.json) makes this shelf's real book "available", with no hand edit to books.json
-  const L = (await getJSON('data/live.json').catch(() => ({ live: {} }))).live?.[slug], realBook = books.find(b => !b.placeholder);
+  const L = (await getJSON('data/live.json').catch(() => ({ live: {} }))).live?.[slug];
+  let realBook = books.find(b => !b.placeholder);
+  if (L && !realBook) { realBook = bookFromLive(slug, L); books.unshift(realBook); }
   if (L && realBook) Object.assign(realBook, { status: 'available', buy: L.buy, url: L.page, price: realBook.price || L.price, note: 'Available now on Gumroad' + ((realBook.price || L.price) ? ' · from ' + (realBook.price || L.price) : '') + '.' });
   const place = town.state ? `${town.name}, ${town.state}` : town.name;
   document.title = `${place} · Forgotten Towns shelf`;
@@ -86,8 +112,11 @@ async function main() {
   $('#town-h').textContent = place; $('#sum').textContent = town.summary || '';
   $('#chips').replaceChildren(...(town.themes || []).map(t => h('li', { text: t })));
   $('#crown-t').textContent = town.name;
-  const allPh = books.every(b => b.placeholder), anySoon = books.some(b => b.status === 'coming-soon');
-  $('#plaque').textContent = allPh ? 'Placeholder shelf · no e-books are on sale yet' : anySoon ? 'Coming soon · not on sale yet' : 'E-books';
+  const allPh = books.every(b => b.placeholder);
+  // Companion placeholders stay "coming soon". They must not make a live book look unsold. Thurber, which has no companions, already reads "E-books".
+  const onSale = books.some(b => !b.placeholder && b.status !== 'coming-soon');
+  const anySoon = books.some(b => !b.placeholder && b.status === 'coming-soon');
+  $('#plaque').textContent = onSale ? 'E-books' : allPh ? 'Placeholder shelf · no e-books are on sale yet' : anySoon ? 'Coming soon · not on sale yet' : 'E-books';
   // props
   const props = $('#props'); if (st) props.append(mapFrame(st, town)); props.append(globe(), lantern());
   // books
