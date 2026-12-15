@@ -1184,3 +1184,19 @@ section.hero { padding-bottom: 16px; }
 #team .demo-mascot img { width: 56px; height: 56px; object-fit: contain; display: block; }
 #team .demo-story { position: absolute; left: 72px; right: 12px; top: 10px; margin: 0; font-size: 0.78rem; line-height: 1.35; color: var(--muted); }
 #team .side.back .back-hint { margin-top: auto; align-self: center; }
+
+/* Hero sample call */
+.call { display: flex; gap: 16px; align-items: flex-start; max-width: 520px; margin-top: 24px; padding: 16px 18px; background: #fff; border: 1px solid var(--line); border-radius: 22px; }
+.call-play { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border: 0; border-radius: 50%; background: var(--teal-d); cursor: pointer; }
+.call-play:hover { background: #115e59; }
+.call-play span { width: 0; height: 0; margin-left: 4px; border-style: solid; border-width: 10px 0 10px 16px; border-color: transparent transparent transparent #fff; }
+.call.is-playing .call-play span { width: 16px; height: 18px; margin: 0; border-width: 0 5px; border-color: #fff; }
+.call-copy { flex: 1; min-width: 0; }
+.call-copy p { margin: 0; }
+.call-title { font-weight: 750; color: var(--ink); }
+.call-sub { font-size: 0.9rem; color: var(--muted); }
+.call-bar { height: 4px; margin: 10px 0; border-radius: 4px; background: var(--line); overflow: hidden; }
+.call-bar i { display: block; width: 0; height: 100%; background: var(--teal-d); }
+.call-words summary { cursor: pointer; font-size: 0.9rem; font-weight: 650; }
+.call-words p { margin-top: 8px; font-size: 0.9rem; }
+.call-copy .call-note { margin-top: 6px; font-size: 0.8rem; color: var(--muted); }

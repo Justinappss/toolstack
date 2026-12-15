@@ -240,3 +240,23 @@ if (form) {
 }
 
 startPage();
+
+const callAudio = document.getElementById("call-audio");
+const callPlay = document.getElementById("call-play");
+if (callAudio && callPlay) {
+  const call = document.getElementById("call");
+  const fill = document.getElementById("call-fill");
+  const sync = () => {
+    const on = !callAudio.paused && !callAudio.ended;
+    call.classList.toggle("is-playing", on);
+    callPlay.setAttribute("aria-label", on ? "Pause the sample call" : "Play the sample call");
+  };
+  callPlay.addEventListener("click", () => {
+    if (callAudio.paused) callAudio.play().catch(sync);
+    else callAudio.pause();
+  });
+  ["play", "pause", "ended"].forEach((name) => callAudio.addEventListener(name, sync));
+  callAudio.addEventListener("timeupdate", () => {
+    if (callAudio.duration) fill.style.width = `${(callAudio.currentTime / callAudio.duration) * 100}%`;
+  });
+}
