@@ -4,6 +4,10 @@ import { price as local } from "/vora/currency.js";
 const reduce = document.documentElement.classList.contains("reduce");
 const money = (pkg) => pkg.setup ? `${local(pkg.setup)} setup + ${local(pkg.monthly)}/month` : `${local(pkg.monthly)}/month`;
 
+// Gumroad still charges in US dollars. Set this to true once all 11 products are priced in GBP,
+// and the buy buttons come back. Until then people book a demo instead.
+const CHECKOUT_IN_POUNDS = false;
+
 function cartOffers(pkg) {
   const checkout = pkg && pkg.checkout;
   if (!checkout) return [];
@@ -39,6 +43,10 @@ function cartLink(offer) {
 }
 
 function appendCartLinks(parent, pkg) {
+  if (!CHECKOUT_IN_POUNDS) {
+    parent.append(cartLink({ href: "#demo", label: "Book a demo call", aria: `Book a demo call about ${pkg.name}` }));
+    return;
+  }
   cartOffers(pkg).forEach((offer) => parent.append(cartLink(offer)));
 }
 
@@ -263,7 +271,7 @@ function fillDrawer(id) {
   body.append(head);
   const price = el("div", "drawer-price");
   price.append(el("p", "pkg-price", money(pkg)));
-  price.append(el("p", "note", "Covers Grok Bot Super + set-up and care by Justin"));
+  price.append(el("p", "note", "Includes set-up and care by Justin"));
   if (id === "allin") price.append(el("p", "note", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
   body.append(price);
 
@@ -293,7 +301,7 @@ function fillDrawer(id) {
 
   body.append(el("p", "trust-line", "Drafts everything. Nothing goes out without your yes."));
   const actions = el("div", "drawer-actions");
-  appendCartLinks(actions, pkg);
+  if (CHECKOUT_IN_POUNDS) appendCartLinks(actions, pkg);
   const add = el("button", "btn btn-primary", state.crew.includes(id) ? "Remove from my team" : "Add to my team");
   add.type = "button";
   add.addEventListener("click", () => toggleCrew(id));
