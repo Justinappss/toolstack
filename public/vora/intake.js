@@ -1,3 +1,5 @@
+import { price as money, localText } from "/vora/currency.js";
+
 const log = document.getElementById("intake-log");
 const form = document.getElementById("intake-form");
 const field = document.getElementById("intake-text");
@@ -29,10 +31,6 @@ if (log && form && field && choices && result) {
       document.dispatchEvent(new CustomEvent("vora-muddy", { detail: "talk" }));
     }
     log.scrollTop = log.scrollHeight;
-  }
-
-  function money(amount) {
-    return "$" + Number(amount).toLocaleString("en-US");
   }
 
   function setWaiting(on) {
@@ -98,7 +96,7 @@ if (log && form && field && choices && result) {
       button.textContent = "Book a demo call";
       button.addEventListener("click", () => {
         const notes = document.getElementById("notes");
-        if (notes && reply.prefill) notes.value = reply.prefill;
+        if (notes && reply.prefill) notes.value = localText(reply.prefill);
       });
       card.append(title, price, button);
       result.append(card);
@@ -124,7 +122,7 @@ if (log && form && field && choices && result) {
       setWaiting(false);
       return;
     }
-    bubble(reply.text, "bot");
+    bubble(localText(reply.text), "bot");
     if (reply.expect === "choice" && Array.isArray(reply.choices)) showChoices(reply.choices);
     else if (reply.expect === "done") {
       form.hidden = true;
@@ -148,7 +146,6 @@ if (log && form && field && choices && result) {
 const quoteForm = document.getElementById("quote-form");
 const quoteResult = document.getElementById("quote-result");
 if (quoteForm && quoteResult) {
-  const dollars = (amount) => "$" + Number(amount).toLocaleString("en-US");
   quoteForm.addEventListener("submit", async (event) => {
     event.preventDefault();
     const data = new FormData(quoteForm);
@@ -185,11 +182,11 @@ if (quoteForm && quoteResult) {
     const title = document.createElement("h3");
     title.textContent = reply.card ? reply.card.name : "A one-off, built for this";
     const body = document.createElement("p");
-    body.textContent = reply.text;
+    body.textContent = localText(reply.text);
     const price = document.createElement("p");
     price.className = "pkg-price";
-    if (reply.card) price.textContent = reply.card.setup ? `${dollars(reply.card.setup)} setup + ${dollars(reply.card.monthly)}/month` : `${dollars(reply.card.monthly)}/month`;
-    else if (reply.custom) price.textContent = `${dollars(reply.custom.setup)} setup + ${dollars(reply.custom.monthly)}/month`;
+    if (reply.card) price.textContent = reply.card.setup ? `${money(reply.card.setup)} setup + ${money(reply.card.monthly)}/month` : `${money(reply.card.monthly)}/month`;
+    else if (reply.custom) price.textContent = `${money(reply.custom.setup)} setup + ${money(reply.custom.monthly)}/month`;
     card.append(title, body, price);
     if (reply.card) {
       const open = document.createElement("button");

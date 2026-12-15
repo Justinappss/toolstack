@@ -22,11 +22,11 @@ The dashboard on the page is a sample preview, not a live product screen.
 
 ## Price
 
-Prices on the page are in US dollars.
+Prices are in pounds. Visitors outside the UK see a converted guide price.
 
-- Nine packages, from $179 a month for The Cleaner to $279 a month for Sales Team.
-- All-In, all nine packages: $1,295 to set up and $549 a month.
-- Custom builds are quoted per job, with a $100 a month usage minimum. The proposal stays on the page.
+- Nine packages, from £179 a month for The Cleaner to £279 a month for Sales Team.
+- All-In, all nine packages: £1,295 to set up and £549 a month.
+- Custom builds are quoted per job, with a £100 a month usage minimum. The proposal stays on the page.
 
 ## Early access
 

@@ -1,7 +1,8 @@
-import { ALLIN, CHIPS, PACKAGES, POPULAR, TRADES, byId, usd } from "/vora/roster.js";
+import { ALLIN, CHIPS, PACKAGES, POPULAR, TRADES, byId } from "/vora/roster.js";
+import { price as local } from "/vora/currency.js";
 
 const reduce = document.documentElement.classList.contains("reduce");
-const money = (pkg) => pkg.setup ? `${usd(pkg.setup)} setup + ${usd(pkg.monthly)}/month` : `${usd(pkg.monthly)}/month`;
+const money = (pkg) => pkg.setup ? `${local(pkg.setup)} setup + ${local(pkg.monthly)}/month` : `${local(pkg.monthly)}/month`;
 
 function cartOffers(pkg) {
   const checkout = pkg && pkg.checkout;
@@ -13,15 +14,15 @@ function cartOffers(pkg) {
   if (checkout.setup) {
     offers.push({
       href: checkout.setup,
-      label: `Buy one-time setup · ${usd(pkg.setup)}`,
-      aria: `Buy ${pkg.name} one-time setup for ${usd(pkg.setup)}`,
+      label: `Buy one-time setup · ${local(pkg.setup)}`,
+      aria: `Buy ${pkg.name} one-time setup for ${local(pkg.setup)}`,
     });
   }
   if (checkout.monthly) {
     offers.push({
       href: checkout.monthly,
-      label: `Add membership · ${usd(pkg.monthly)}/mo`,
-      aria: `Add ${pkg.name} monthly membership, ${usd(pkg.monthly)} a month`,
+      label: `Add membership · ${local(pkg.monthly)}/mo`,
+      aria: `Add ${pkg.name} monthly membership, ${local(pkg.monthly)} a month`,
     });
   }
   return offers;
@@ -216,11 +217,11 @@ copy.append(el("p", "allin-kicker", "Best value · all 9 packages · 27 bots"));
   copy.append(el("p", "pkg-who", "The Whole Crew"));
   copy.append(el("p", "pkg-pitch", ALLIN.pitch));
   const prices = el("p", "allin-prices");
-  const was = el("s", "", `${usd(ALLIN.wasMonthly)}/month`);
-  prices.append(was, document.createTextNode(`  ${usd(ALLIN.setup)} setup + ${usd(ALLIN.monthly)}/month`));
+  const was = el("s", "", `${local(ALLIN.wasMonthly)}/month`);
+  prices.append(was, document.createTextNode(`  ${local(ALLIN.setup)} setup + ${local(ALLIN.monthly)}/month`));
   copy.append(prices);
-  copy.append(el("p", "note", `You save ${usd(ALLIN.saveMonthly)} a month versus buying the packages separately.`));
-  copy.append(el("p", "note", "The $549/mo membership starts after setup."));
+  copy.append(el("p", "note", `You save ${local(ALLIN.saveMonthly)} a month versus buying the packages separately.`));
+  copy.append(el("p", "note", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
   const actions = el("div", "pkg-actions");
   appendCartLinks(actions, ALLIN);
   const open = el("button", "btn btn-quiet", "See the Whole Crew");
@@ -263,7 +264,7 @@ function fillDrawer(id) {
   const price = el("div", "drawer-price");
   price.append(el("p", "pkg-price", money(pkg)));
   price.append(el("p", "note", "Covers Grok Bot Super + set-up and care by Justin"));
-  if (id === "allin") price.append(el("p", "note", "The $549/mo membership starts after setup."));
+  if (id === "allin") price.append(el("p", "note", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
   body.append(price);
 
   if (id === "allin") {
@@ -356,7 +357,7 @@ function renderTray() {
   tray.hidden = false;
   tray.replaceChildren();
   if (state.crew.includes("allin")) {
-    tray.append(el("p", "", "Your team: All-In · $549/month"));
+    tray.append(el("p", "", `Your team: All-In · ${local(ALLIN.monthly)}/month`));
     const clear = el("button", "btn btn-ghost", "Clear");
     clear.type = "button";
     clear.addEventListener("click", () => toggleCrew("allin"));
@@ -365,9 +366,9 @@ function renderTray() {
   }
   const monthly = state.crew.reduce((sum, id) => sum + (byId(id)?.monthly || 0), 0);
   const noun = state.crew.length === 1 ? "package" : "packages";
-  tray.append(el("p", "", `Your team: ${state.crew.length} ${noun} · ${usd(monthly)}/month`));
+  tray.append(el("p", "", `Your team: ${state.crew.length} ${noun} · ${local(monthly)}/month`));
   if (state.crew.length >= 3) {
-    tray.append(el("p", "crew-hint", "All-In is cheaper at $549/month"));
+    tray.append(el("p", "crew-hint", `All-In is cheaper at ${local(ALLIN.monthly)}/month`));
     const swap = el("button", "btn btn-primary", "Switch");
     swap.type = "button";
     swap.addEventListener("click", () => {
@@ -382,6 +383,12 @@ function renderTray() {
 }
 
 function bind() {
+  document.addEventListener("vora-currency", () => {
+    renderGrid();
+    renderAllIn();
+    renderTray();
+    if (state.open) fillDrawer(state.open);
+  });
   document.addEventListener("vora-open-package", (event) => {
     const id = event.detail;
     if (!id) return;

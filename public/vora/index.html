@@ -119,7 +119,7 @@
       "name": "VORA AI receptionist and AI team",
       "serviceType": "AI receptionist, call answering, quotes and appointment booking for service businesses",
       "url": "https://toolstack.tech/vora",
-      "description": "An AI receptionist and AI team for small service businesses in the UK. Nine packages from $179 to $279 a month, and All-In at $1,295 to set up and $549 a month. Nothing goes out without your yes.",
+      "description": "An AI receptionist and AI team for small service businesses in the UK. Nine packages from £179 to £279 a month, and All-In at £1,295 to set up and £549 a month. Nothing goes out without your yes.",
       "areaServed": {
         "@type": "Country",
         "name": "United Kingdom"
@@ -136,17 +136,17 @@
           "@type": "AggregateOffer",
           "lowPrice": "179",
           "highPrice": "279",
-          "priceCurrency": "USD",
+          "priceCurrency": "GBP",
           "offerCount": 9,
-          "description": "Nine packages from $179 to $279 a month."
+          "description": "Nine packages from £179 to £279 a month."
         },
         {
           "@type": "Offer",
           "name": "All-In: The Whole Crew",
           "url": "https://toolstack.tech/vora",
           "price": "549",
-          "priceCurrency": "USD",
-          "description": "All-In is $1,295 to set up and $549 a month."
+          "priceCurrency": "GBP",
+          "description": "All-In is £1,295 to set up and £549 a month."
         }
       ]
     },
@@ -234,7 +234,7 @@
           "name": "What does a package cost?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Each package is a monthly price, from $179 for The Cleaner to $279 for Sales Team. All-In is $1,295 to set up and $549 a month."
+            "text": "Each package is a monthly price, from £179 for The Cleaner to £279 for Sales Team. All-In is £1,295 to set up and £549 a month."
           }
         },
         {
@@ -242,7 +242,7 @@
           "name": "What about a custom bot?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Custom builds are quoted per job, with a $100 a month usage minimum. The proposal is shown on the page. It is not sent to a live inbox."
+            "text": "Custom builds are quoted per job, with a £100 a month usage minimum. The proposal is shown on the page. It is not sent to a live inbox."
           }
         }
       ]
@@ -396,12 +396,13 @@
         <p class="eyebrow">Packages</p>
         <h2>What does each package cost?</h2>
         <p class="lede">Each package is a character who runs one part of the business, with the bots listed on the card. Every bot drafts. Nothing is sent, posted, or paid without your yes. The same packages are set out for <a href="/vora/trades">trades</a>, <a href="/vora/beauty">salons and beauty</a>, and <a href="/vora/dental">dental practices</a>.</p>
+        <p class="note" data-price-note hidden></p>
         <div class="pkg-grid" id="pkg-grid"></div>
         <p id="pkg-empty" hidden>No packages in this filter.</p>
         <article class="allin" id="allin"></article>
         <div class="quote-block" id="custom-quote">
           <h2>Need something that isn't on the list?</h2>
-          <p>Describe the job. Custom builds are quoted per job, with a $100 a month usage minimum. This stays on the page. It does not send your details to a live inbox.</p>
+          <p data-price>Describe the job. Custom builds are quoted per job, with a £100 a month usage minimum. This stays on the page. It does not send your details to a live inbox.</p>
           <form id="quote-form" class="quote-form">
             <div class="f2">
               <div class="field"><label for="quote-name">Name</label><input id="quote-name" name="name" required maxlength="100" autocomplete="name"></div>
@@ -788,7 +789,7 @@
               <div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="100" placeholder="Sam Taylor"><div class="err" data-for="name"></div></div>
               <div class="field"><label for="business">Business name</label><input type="text" id="business" name="business" autocomplete="organization" required maxlength="120" placeholder="Taylor Plumbing"><div class="err" data-for="business"></div></div>
               <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" required maxlength="200" placeholder="sam@taylorplumbing.com"><div class="err" data-for="email"></div></div>
-              <div class="field"><label for="phone">Best number to call <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="(555) 123-4567"><div class="err" data-for="phone"></div></div>
+              <div class="field"><label for="phone">Best number to call <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="07700 900123"><div class="err" data-for="phone"></div></div>
             </div>
             <div class="field">
               <label for="type">Type of business</label>
@@ -845,8 +846,8 @@
           <details class="faq reveal"><summary><h3>Do I approve what goes out?</h3></summary><p>Yes. Every bot drafts, and nothing is sent, posted or paid without your yes. The team uses your business details so replies sound like you. Exact capabilities are confirmed during your demo.</p></details>
           <details class="faq reveal"><summary><h3>Is the dashboard on this page a live product?</h3></summary><p>No. It is an illustrative preview with sample data, and a concept, not a live product screen.</p></details>
 <details class="faq reveal"><summary><h3>How do I request a demo?</h3></summary><p>Use the form on this page. We read what you send, then call you to talk through the work. Nothing is set up until you say yes.</p></details>
-          <details class="faq reveal"><summary><h3>What does a package cost?</h3></summary><p>Each package is a monthly price, from $179 for The Cleaner to $279 for Sales Team. All-In is $1,295 to set up and $549 a month.</p></details>
-          <details class="faq reveal"><summary><h3>What about a custom bot?</h3></summary><p>Custom builds are quoted per job, with a $100 a month usage minimum. The proposal is shown on the page. It is not sent to a live inbox.</p></details>
+          <details class="faq reveal"><summary><h3>What does a package cost?</h3></summary><p data-price>Each package is a monthly price, from £179 for The Cleaner to £279 for Sales Team. All-In is £1,295 to set up and £549 a month.</p></details>
+          <details class="faq reveal"><summary><h3>What about a custom bot?</h3></summary><p data-price>Custom builds are quoted per job, with a £100 a month usage minimum. The proposal is shown on the page. It is not sent to a live inbox.</p></details>
         </div>
       </div>
     </section>

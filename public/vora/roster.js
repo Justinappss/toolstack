@@ -107,7 +107,7 @@ export const PACKAGES = [
       step("30 days overdue", "Invoice still open"),
       step("Reminder", "A polite note, for your yes"),
       step("Pay-now", "The customer taps the link"),
-      step("Paid $640", "Marked paid", "Paid $640"),
+      step("Paid £640", "Marked paid", "Paid £640"),
     ],
     bots: [
       { id: "bolt", name: "Bolt", role: "Invoice chaser", line: "Sends invoices on completion, then polite reminders at 7, 14 and 30 days overdue.", loop: [step("Overdue", "30 days past terms"), step("Reminder", "Polite, waiting on you"), step("Sent", "You said yes"), step("Paid", "The invoice clears", "Paid")] },
@@ -259,10 +259,6 @@ who: "The Whole Crew",
     step("Customer care", "Muddy lights up", "Whole team"),
   ],
 };
-
-export function usd(amount) {
-  return "$" + amount.toLocaleString("en-US");
-}
 
 export function byId(id) {
   if (id === "allin") return ALLIN;

@@ -75,7 +75,7 @@ function scrub(text: string): string {
 }
 
 function money(amount: number): string {
-  return "$" + amount.toLocaleString("en-US");
+  return "£" + amount.toLocaleString("en-GB");
 }
 
 function hasVolume(text: string): boolean {
@@ -179,7 +179,7 @@ function routed(problem: string, extra: string): { reply: Reply; log: QuoteLog }
   return {
     log,
     reply: seal({
-      text: `${spec} This one isn't a catalog package, so it's a one-off. Custom builds are quoted per job, with a $100 a month usage minimum. Nothing goes out without your yes.`,
+      text: `${spec} This one isn't a catalog package, so it's a one-off. Custom builds are quoted per job, with a £100 a month usage minimum. Nothing goes out without your yes.`,
       expect: "done",
       custom: { setup: price.setup, monthly: price.monthly, spec: guard(spec) },
       prefill: spec,
