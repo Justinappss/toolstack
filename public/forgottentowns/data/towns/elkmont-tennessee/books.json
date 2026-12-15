@@ -3,17 +3,19 @@
  "town": "elkmont-tennessee",
  "books": [
   {
-   "id": "elkmont-tennessee-01",
-   "title": "The Story of Elkmont",
-   "subtitle": "A history e-book (placeholder)",
-   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
-   "placeholder": true,
-   "price": null,
+   "id": "elkmont-great-smoky-mountains-where-the-fireflies-keep-time",
+   "title": "Where the Fireflies Keep Time",
+   "subtitle": "Elkmont, the Lumber Town and the Lost Summer Colonies of the Great Smoky Mountains",
+   "series": "Forgotten Towns, Book Five",
+   "placeholder": false,
    "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced history of Elkmont, Tennessee, the lumber town and summer colony inside Great Smoky Mountains National Park. EPUB and illustrated PDF, with public-domain archive pictures.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
    "cover": {
-    "style": "svg",
-    "palette": "crimson",
-    "motif": "emblem"
+    "style": "image",
+    "image": "books/elkmont-great-smoky-mountains/assets/cover-800.jpg",
+    "palette": "burgundy"
    }
   },
   {

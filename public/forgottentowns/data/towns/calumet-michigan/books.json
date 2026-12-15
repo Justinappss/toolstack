@@ -3,17 +3,19 @@
  "town": "calumet-michigan",
  "books": [
   {
-   "id": "calumet-michigan-01",
-   "title": "The Story of Calumet",
-   "subtitle": "A history e-book (placeholder)",
-   "blurb": "Placeholder text. A real description of this e-book will go here once it has been written.",
-   "placeholder": true,
-   "price": null,
+   "id": "calumet-keweenaw-michigan-when-copper-was-king",
+   "title": "When Copper Was King",
+   "subtitle": "Calumet, the Italian Hall and the Lost Mining Towns of Michigan's Keweenaw",
+   "series": "Forgotten Towns, Book Four",
+   "placeholder": false,
    "status": "coming-soon",
+   "price": null,
+   "blurb": "An illustrated, fully sourced history of Calumet, Michigan, the copper capital of the Keweenaw, from the copper rush to the 1913 strike and the Italian Hall. EPUB and illustrated PDF, with public-domain archive pictures.",
+   "note": "Written and illustrated. Coming soon, not on sale yet.",
    "cover": {
-    "style": "svg",
-    "palette": "burgundy",
-    "motif": "mine"
+    "style": "image",
+    "image": "books/calumet-keweenaw-michigan/assets/cover-800.jpg",
+    "palette": "burgundy"
    }
   },
   {
