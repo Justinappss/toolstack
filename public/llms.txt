@@ -245,7 +245,7 @@ VORA is an AI receptionist and AI team for small service businesses in the Unite
 
 VORA is for owners of small service businesses, including trades, cleaners, salons and clinics, and shops. Named agents answer calls, reply when a call is missed, draft quotes, gather appointment bookings, and clear admin. Nothing is sent, posted or paid without the owner's yes. The dashboard shown on the page is a sample preview, not a live product screen.
 
-Prices published on the page, in pounds: nine packages from £179 to £279 a month. All-In, covering all nine packages, is £1,295 to set up and £549 a month. Custom builds are quoted per job, with a £100 a month usage minimum. The proposal for a custom build is shown on the page and is not sent to a live inbox.
+Prices published on the page, in pounds: nine packages from £179 to £279 a month. All-In, covering all nine packages, is £1,295 to set up and £549 a month. Custom builds are quoted per job, with a £100 a month usage minimum. The proposal for a custom build is shown on the page, and VORA gets a copy to follow up.
 
 VORA is in early access. A demo is requested with the form on the page. Exact capabilities are confirmed during that demo.
 

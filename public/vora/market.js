@@ -50,6 +50,8 @@ function appendCartLinks(parent, pkg) {
   cartOffers(pkg).forEach((offer) => parent.append(cartLink(offer)));
 }
 
+const LEAD = 3;
+
 const state = {
   chip: "all",
   trade: "all",
@@ -58,6 +60,7 @@ const state = {
   open: null,
   tab: "front",
   playing: null,
+  all: false,
 };
 
 function el(tag, cls, text) {
@@ -160,6 +163,7 @@ function card(pkg) {
   article.dataset.id = pkg.id;
   article.dataset.fn = pkg.fn;
   article.append(face(pkg.id, pkg.who));
+  if (pkg.id === "front") article.append(el("span", "pkg-start", "Start here"));
   const body = el("div", "pkg-body");
   body.append(el("h3", "pkg-name", pkg.name));
   body.append(el("p", "pkg-who", `${pkg.who} · ${pkg.title}`));
@@ -198,8 +202,9 @@ function renderGrid() {
     return order.indexOf(a.id) - order.indexOf(b.id);
   });
   grid.replaceChildren();
-  list.forEach((pkg) => {
+  list.forEach((pkg, index) => {
     const node = card(pkg);
+    node.hidden = !state.all && index >= LEAD;
     if (state.crew.includes(pkg.id)) node.classList.add("is-in");
     const boosted = state.trade !== "all" && order.indexOf(pkg.id) < 3;
     node.classList.toggle("is-fit", boosted);
@@ -405,6 +410,23 @@ function bind() {
   });
   const bar = document.getElementById("market-bar");
   if (!bar) return;
+  const more = document.getElementById("pkg-more");
+  more?.addEventListener("click", () => {
+    state.all = !state.all;
+    if (!state.all) {
+      state.chip = "all";
+      bar.querySelectorAll("[data-chip]").forEach((item) => item.setAttribute("aria-pressed", String(item.dataset.chip === "all")));
+      state.trade = "all";
+      state.sort = "popular";
+      ["trade", "sheet-trade"].forEach((id) => { const node = document.getElementById(id); if (node) node.value = "all"; });
+      ["sort", "sheet-sort"].forEach((id) => { const node = document.getElementById(id); if (node) node.value = "popular"; });
+    }
+    bar.hidden = !state.all;
+    more.setAttribute("aria-expanded", String(state.all));
+    more.textContent = state.all ? "Show fewer" : `See all ${PACKAGES.length} packages`;
+    renderGrid();
+    if (!state.all) document.getElementById("pricing")?.scrollIntoView({ behavior: reduce ? "auto" : "smooth" });
+  });
   bar.querySelectorAll("[data-chip]").forEach((button) => {
     button.addEventListener("click", () => {
       state.chip = button.dataset.chip;

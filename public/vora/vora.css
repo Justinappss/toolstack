@@ -1305,3 +1305,31 @@ section.hero.night { display: block; position: relative; min-height: 0; padding:
 .night .dawn .eyebrow { font-size: 1rem; color: #5a3408; }
 @media (min-width: 901px) and (max-width: 1280px) { .mates { width: 54%; } .night .hero-copy { max-width: 440px; } }
 @media (max-width: 900px) { .night-scene, .dawn-pic { height: clamp(340px, 74vw, 660px); } }
+
+/* Packages: three first, one accent colour */
+#pricing .market-bar[hidden], #pricing .pkg[hidden] { display: none; }
+#pricing h2 { max-width: 16em; font-size: clamp(2.1rem, 4vw, 3.4rem); font-weight: 600; letter-spacing: -0.05em; line-height: 1.04; text-wrap: balance; }
+#pricing .pkg { position: relative; }
+.pkg-start { position: absolute; top: 28px; left: 28px; z-index: 5; padding: 6px 12px; border-radius: 999px; background: #ffc766; color: #14203a; font-size: 0.82rem; font-weight: 750; }
+#pricing .pkg-price { font-size: 1.5rem; font-weight: 700; letter-spacing: -0.03em; }
+#pricing .pkg-buy { background: transparent; border: 1.5px solid rgba(255, 255, 255, 0.45); color: #fff; box-shadow: none; }
+#pricing .pkg-buy:hover { background: rgba(255, 255, 255, 0.12); border-color: #fff; }
+#pricing .pkg[data-id="front"] .pkg-buy, #pricing .allin .pkg-buy { background: #ffc766; border-color: #ffc766; color: #14203a; }
+#pricing .pkg[data-id="front"] .pkg-buy:hover, #pricing .allin .pkg-buy:hover { background: #ffd58a; border-color: #ffd58a; }
+.pkg-more { margin: 28px 0 8px; text-align: center; }
+#pricing .pkg-more .btn { background: transparent; border-color: rgba(255, 255, 255, 0.5); color: #fff; }
+#pricing .pkg-more .btn:hover { background: #fff; color: #14203a; }
+#pricing .quote-block { background: #fff; color: #14203a; }
+#pricing .quote-block h2 { max-width: none; font-size: clamp(1.5rem, 2.5vw, 2rem); letter-spacing: -0.03em; color: #14203a; }
+#pricing .quote-block p { color: #4a5872; }
+#pricing .quote-block a { color: #14203a; }
+.quote-form .field input { width: 100%; padding: 13px 14px; border: 1.5px solid #d9d4ca; border-radius: 14px; background: #fff; font: inherit; color: #14203a; }
+.quote-form .field label { display: block; margin-bottom: 6px; }
+.intake-privacy { margin: 12px 0 0; font-size: 0.82rem; color: #a9a9a9; }
+.intake-privacy a { color: inherit; }
+#pricing .quote-form .btn-primary { justify-self: start; background: #14203a; color: #fff; box-shadow: none; }
+#pricing .quote-form .btn-primary:hover { background: #22345c; }
+#pricing .quote-form textarea { background: #fff; color: #14203a; }
+#intake-form .btn-primary { background: #ffc766; color: #14203a; box-shadow: none; }
+#intake-form .btn-primary:hover { background: #ffd58a; }
+#features .eyebrow { color: #0b5f58; }
