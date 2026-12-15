@@ -58,36 +58,6 @@ document.querySelectorAll(".agent").forEach((card) => {
   });
 });
 
-const needsText = document.getElementById("needs-text");
-const needsFeedback = document.getElementById("need-feedback");
-const samples = [
-  "Send a quote for a new inquiry",
-  "Confirm Thursday's appointment",
-  "Reply to a customer who called",
-  "Review this week's social post",
-];
-let sampleIndex = 0;
-let sampleTimer = 0;
-function showSample(index) {
-  if (!needsText) return;
-  sampleIndex = index % samples.length;
-  needsText.textContent = samples[sampleIndex];
-}
-if (needsText && !reduce) {
-  sampleTimer = window.setInterval(() => showSample(sampleIndex + 1), 4200);
-}
-function stopSamples(message) {
-  window.clearInterval(sampleTimer);
-  if (needsFeedback) needsFeedback.textContent = message;
-}
-document.getElementById("approve")?.addEventListener("click", () => {
-  stopSamples("Sample only. In your workspace, you would approve this before it is sent.");
-});
-document.getElementById("dismiss")?.addEventListener("click", () => {
-  stopSamples("Sample only. Nothing was sent.");
-  showSample(sampleIndex + 1);
-});
-
 const team = [
   { id: "dot", name: "Dot", role: "AI receptionist", job: "Greets customers and gathers the details of every inquiry." },
   { id: "pip", name: "Pip", role: "Customer support", job: "Answers the questions customers ask again and again, in your business's words." },
@@ -259,4 +229,111 @@ if (callAudio && callPlay) {
   callAudio.addEventListener("timeupdate", () => {
     if (callAudio.duration) fill.style.width = `${(callAudio.currentTime / callAudio.duration) * 100}%`;
   });
+}
+
+// Night hero: a light that visits each teammate, or follows the visitor's pointer.
+const night = document.querySelector(".hero.night");
+const nightScene = document.getElementById("night-scene");
+if (night && nightScene) {
+  const reduce = document.documentElement.classList.contains("reduce");
+  const mates = [...nightScene.querySelectorAll(".mate")];
+  const dot = mates.find((mate) => mate.dataset.mate === "dot");
+  const light = { x: 0, y: 0, toX: 0, toY: 0 };
+  let active = null;
+  let pointerAt = -Infinity;
+  let frame = 0;
+  let visible = true;
+
+  const aim = (mate) => {
+    const a = mate.getBoundingClientRect();
+    const b = nightScene.getBoundingClientRect();
+    light.toX = a.left - b.left + a.width / 2;
+    light.toY = a.top - b.top + a.height / 2;
+  };
+  const wake = (mate) => {
+    active = mate;
+    mates.forEach((item) => item.classList.toggle("is-on", item === mate));
+  };
+  const paint = () => {
+    light.x += (light.toX - light.x) * 0.09;
+    light.y += (light.toY - light.y) * 0.09;
+    nightScene.style.setProperty("--lx", `${light.x.toFixed(1)}px`);
+    nightScene.style.setProperty("--ly", `${light.y.toFixed(1)}px`);
+    frame = visible && Math.hypot(light.toX - light.x, light.toY - light.y) > 0.5 ? requestAnimationFrame(paint) : 0;
+  };
+  const move = () => {
+    if (reduce) { light.x = light.toX; light.y = light.toY; }
+    if (!frame) frame = requestAnimationFrame(paint);
+  };
+  const onCall = () => callAudio && !callAudio.paused;
+
+  wake(dot);
+  aim(dot);
+  light.x = light.toX;
+  light.y = light.toY;
+  move();
+
+  night.addEventListener("pointermove", (event) => {
+    const box = nightScene.getBoundingClientRect();
+    light.toX = event.clientX - box.left;
+    light.toY = event.clientY - box.top;
+    pointerAt = performance.now();
+    move();
+  });
+  mates.forEach((mate) => {
+    const show = () => { if (!onCall()) wake(mate); pointerAt = performance.now(); };
+    mate.addEventListener("pointerenter", show);
+    mate.addEventListener("focus", () => { show(); aim(mate); move(); });
+    mate.addEventListener("click", () => { show(); if (mate === dot) callPlay?.click(); });
+  });
+  ["play", "pause", "ended"].forEach((name) => callAudio?.addEventListener(name, () => {
+    dot.classList.toggle("is-calling", onCall());
+    if (onCall()) { wake(dot); aim(dot); move(); }
+  }));
+  window.addEventListener("resize", () => { if (active) { aim(active); move(); } });
+  if ("IntersectionObserver" in window) new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; }).observe(nightScene);
+  if (!reduce) {
+    window.setInterval(() => {
+      if (!visible || onCall() || performance.now() - pointerAt < 3500) return;
+      if (nightScene.classList.contains("is-dawn")) return;
+      wake(mates[(mates.indexOf(active) + 1) % mates.length]);
+      aim(active);
+      move();
+    }, 3200);
+  }
+
+  // Scrolling turns night into morning. Only where the scene is pinned (see the CSS for when that is).
+  const pin = document.getElementById("night-pin");
+  const dawn = document.getElementById("dawn");
+  const copy = night.querySelector(".hero-copy");
+  const site = document.querySelector(".site");
+  const ramp = (value, from, to) => {
+    const t = Math.min(1, Math.max(0, (value - from) / (to - from)));
+    return t * t * (3 - 2 * t);
+  };
+  const fade = (node, amount, shift) => {
+    node.style.opacity = amount;
+    node.style.transform = `translateY(${shift}px)`;
+    node.style.visibility = amount < 0.02 ? "hidden" : "visible";
+  };
+  const scrub = () => {
+    const pinned = getComputedStyle(pin).position === "sticky";
+    const box = night.getBoundingClientRect();
+    const room = box.height - pin.offsetHeight;
+    const p = pinned && room > 0 ? Math.min(1, Math.max(0, (pin.offsetTop) / room)) : 0;
+    const light = ramp(p, 0.12, 0.72);
+    nightScene.style.setProperty("--sun", light.toFixed(3));
+    nightScene.classList.toggle("is-dawn", light > 0.3);
+    if (pinned) {
+      fade(copy, 1 - ramp(p, 0.1, 0.36), -50 * ramp(p, 0.1, 0.36));
+      fade(dawn, ramp(p, 0.5, 0.74), 40 * (1 - ramp(p, 0.5, 0.74)));
+    } else {
+      [copy, dawn].forEach((node) => { node.style.cssText = ""; });
+    }
+    night.classList.toggle("has-moved", p > 0.04);
+    site?.classList.toggle("on-night", light < 0.45 && box.bottom > 120);
+  };
+  document.addEventListener("scroll", scrub, { passive: true });
+  window.addEventListener("resize", scrub);
+  scrub();
 }

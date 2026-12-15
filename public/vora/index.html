@@ -6,6 +6,8 @@
   <title>VORA: AI Receptionist for UK Service Businesses</title>
   <meta name="description" content="VORA is an AI receptionist for UK service businesses. It answers calls and missed calls, and drafts quotes, appointment bookings and admin for your yes.">
   <link rel="canonical" href="https://toolstack.tech/vora">
+  <link rel="preload" as="image" href="/vora/hero/night.webp" media="(min-width: 901px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/vora/hero/night-phone.webp" media="(max-width: 900px)" fetchpriority="high">
   <link rel="icon" href="/vora/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/vora/apple-touch-icon.png">
   <meta name="theme-color" content="#0b1b33">
@@ -251,6 +253,7 @@
 }
   </script>
   <style>.js .reveal{opacity:0}.js .reveal.in{opacity:1}@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1}}</style>
+  <link rel="preload" as="font" type="font/woff2" href="/vora/fonts/manrope.woff2" crossorigin>
   <link rel="stylesheet" href="/vora/vora.css">
   <script>document.documentElement.classList.add("js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("reduce");</script>
 </head>
@@ -288,7 +291,8 @@
   </svg>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero night" id="top">
+      <div class="night-pin" id="night-pin">
       <div class="hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span class="pill">Early access</span> For UK small businesses</p>
@@ -303,7 +307,7 @@
             <button type="button" class="call-play" id="call-play" aria-label="Play the sample call"><span aria-hidden="true"></span></button>
             <div class="call-copy">
               <p class="call-title">Hear Dot take a call</p>
-              <p class="call-sub">7:40pm, a leak under the sink · 42 seconds</p>
+              <p class="call-sub">Scripted sample, AI voices · 42 seconds</p>
               <div class="call-bar" aria-hidden="true"><i id="call-fill"></i></div>
               <details class="call-words"><summary>Read the call</summary>
                 <p><strong>Dot:</strong> Good evening, Harris Plumbing. I'm Dot, the AI receptionist. How can I help?</p>
@@ -315,34 +319,65 @@
                 <p><strong>Dot:</strong> Thanks, Dan. That's Thursday at nine, for a leak under the kitchen sink. I'll let the team know tonight.</p>
                 <p><strong>Caller:</strong> Brilliant. That was easy. Thank you.</p>
                 <p><strong>Dot:</strong> You're welcome. Bye for now.</p>
+                <p class="call-note">Harris Plumbing is made up, and the jobs in the picture are examples.</p>
               </details>
-              <p class="call-note">Scripted sample with AI voices. Harris Plumbing is made up.</p>
             </div>
             <audio id="call-audio" src="/vora/audio/dot-sample-call.mp3" preload="none"></audio>
           </div>
         </div>
-        <div class="stage">
-          <div class="mock needs">
-            <span class="mono"><i class="pulse" aria-hidden="true"></i> Waiting on you · sample</span>
-            <p id="needs-text">Send a quote for a new inquiry</p>
-            <div class="need-actions">
-              <button type="button" id="approve">Approve</button>
-              <button type="button" id="dismiss">Not now</button>
-            </div>
-            <p class="need-feedback" id="need-feedback" aria-live="polite"></p>
-          </div>
-          <div class="mock done">
-            <div class="mono dh"><span>Already handled · sample</span><span>4 tasks · sample</span></div>
-            <ul class="done-list">
-              <li><span>Replied to new inquiries</span><em>Dot</em></li>
-              <li><span>Booked jobs into the diary</span><em>Tick</em></li>
-              <li><span>Chased unpaid invoices</span><em>Bolt</em></li>
-              <li><span>Drafted this week's social post</span><em>Spark</em></li>
-            </ul>
-          </div>
+      </div>
+      <div class="night-scene" id="night-scene">
+        <picture>
+          <source media="(max-width: 900px)" srcset="/vora/hero/night-phone.webp">
+          <img class="night-bg" src="/vora/hero/night.webp" alt="A tradesperson asleep in an armchair in their workshop at night while the VORA team works at the bench." width="2048" height="1152" fetchpriority="high">
+        </picture>
+        <div class="night-dark" aria-hidden="true"></div>
+        <img class="dawn-bg" src="/vora/hero/morning.webp" alt="" width="2048" height="1152" loading="lazy">
+        <div class="mates" role="group" aria-label="Sample jobs the VORA team handles overnight">
+          <button type="button" class="mate" data-mate="pip" aria-label="Pip, 9:02pm: Answered a question on WhatsApp">
+            <span class="mate-say" aria-hidden="true"><small>Pip · 9:02pm</small><b>Answered a question on WhatsApp</b></span>
+            <img src="/vora/hands/team-pip.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="tally" aria-label="Tally, 9:40pm: Quote drafted, ready for your yes">
+            <span class="mate-say" aria-hidden="true"><small>Tally · 9:40pm</small><b>Quote drafted, ready for your yes</b></span>
+            <img src="/vora/hero/tally.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="dot" aria-label="Dot, 7:40pm: Answered a call about a leak. Play the sample call">
+            <span class="mate-say" aria-hidden="true"><small>Dot · 7:40pm</small><b>Answered a call about a leak</b></span>
+            <img src="/vora/hands/team-dot.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="tick" aria-label="Tick, 7:42pm: Booked it in for Thursday at 9">
+            <span class="mate-say" aria-hidden="true"><small>Tick · 7:42pm</small><b>Booked it in for Thursday at 9</b></span>
+            <img src="/vora/hands/team-tick.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="spark" aria-label="Spark, 10:15pm: Wrote this week's post to check">
+            <span class="mate-say" aria-hidden="true"><small>Spark · 10:15pm</small><b>Wrote this week's post to check</b></span>
+            <img src="/vora/hands/team-spark.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="bolt" aria-label="Bolt, 10:30pm: Invoice reminder ready to send">
+            <span class="mate-say" aria-hidden="true"><small>Bolt · 10:30pm</small><b>Invoice reminder ready to send</b></span>
+            <img src="/vora/hands/team-bolt.webp" alt="" width="512" height="512" draggable="false">
+          </button>
         </div>
       </div>
-</section>
+      <div class="dawn" id="dawn">
+        <img class="dawn-pic" src="/vora/hero/morning-phone.webp" alt="The same tradesperson awake in the morning sun, smiling with a mug of tea." width="900" height="873" loading="lazy">
+        <div class="dawn-copy">
+          <p class="eyebrow">7:00am</p>
+          <h2>Wake up to the work done.</h2>
+          <ul>
+            <li><b>1 call answered</b> and a leak booked for Thursday</li>
+            <li><b>1 quote drafted</b>, waiting for your yes</li>
+            <li><b>1 post written</b> for you to check</li>
+            <li><b>1 invoice reminder</b> ready to send</li>
+          </ul>
+          <a class="btn btn-primary" href="#demo">Book a demo call</a>
+          <p class="note">An example night. You approve what goes out.</p>
+        </div>
+      </div>
+      <p class="night-hint" aria-hidden="true">Scroll for morning ↓</p>
+      </div>
+    </section>
 
     <section id="build" class="intake">
       <div class="wrap">

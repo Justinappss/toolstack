@@ -1,3 +1,4 @@
+@font-face { font-family: Manrope; src: url("/vora/fonts/manrope.woff2") format("woff2"); font-weight: 400 800; font-display: swap; }
 :root {
   --navy: #0b1b33;
   --ink: #17294a;
@@ -11,9 +12,9 @@
   --gold: #f5b942;
   --r: 26px;
   --sh: 0 18px 40px -24px rgba(11, 27, 51, 0.45);
-  --sans: "Avenir Next", Nunito, "Segoe UI", "Liberation Sans", sans-serif;
+  --sans: Manrope, "Avenir Next", Nunito, "Segoe UI", "Liberation Sans", sans-serif;
   --display: "Iowan Old Style", Palatino, "Palatino Linotype", "Liberation Serif", Georgia, serif;
-  --header: 76px;
+  --header: 72px;
   color-scheme: light;
 }
 
@@ -1200,3 +1201,107 @@ section.hero { padding-bottom: 16px; }
 .call-words summary { cursor: pointer; font-size: 0.9rem; font-weight: 650; }
 .call-words p { margin-top: 8px; font-size: 0.9rem; }
 .call-copy .call-note { margin-top: 6px; font-size: 0.8rem; color: var(--muted); }
+
+/* Night hero */
+section.hero.night { display: block; position: relative; min-height: 0; padding: 0; overflow: visible; background: #050d24; color: #fff; }
+.night-pin { position: relative; min-height: clamp(720px, calc(100svh - var(--header)), 1000px); overflow: hidden; }
+.night .hero-grid { display: block; z-index: 3; padding-top: clamp(36px, 6vh, 72px); pointer-events: none; }
+.night .hero-copy { max-width: 470px; padding: 0; background: none; border-radius: 0; pointer-events: auto; }
+.night h1 { margin: 14px 0 0; font-size: clamp(2.4rem, 4.4vw, 3.8rem); font-weight: 600; letter-spacing: -0.05em; text-wrap: balance; color: #fff; }
+.night .eyebrow { color: #d5dcec; }
+.night .eyebrow .pill { background: rgba(255, 255, 255, 0.14); color: #fff; }
+.night .stat-line { color: #fff; }
+.night .lede { color: #d5dcec; }
+.night .btn-primary { background: #ffc766; color: #14203a; box-shadow: none; }
+.night .btn-primary:hover { background: #ffd58a; }
+.night .btn-ghost { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.5); }
+.night .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); border-color: #fff; }
+.night .call { position: relative; gap: 14px; margin-top: 20px; padding: 12px 14px; background: rgba(10, 22, 52, 0.82); border-color: rgba(255, 255, 255, 0.18); border-radius: 20px; }
+.night .call-title, .night .call-words { color: #fff; }
+.night .call-sub, .night .call-copy .call-note { color: #b9c4dc; }
+.night .call-bar { margin: 8px 0; background: rgba(255, 255, 255, 0.2); }
+.night .call-bar i { background: #ffc766; }
+.night .call-play { width: 48px; height: 48px; background: #ffc766; }
+.night .call-play:hover { background: #ffd58a; }
+.night .call-play span { border-left-color: #14203a; }
+.night .call.is-playing .call-play span { border-color: #14203a; }
+.night .call-words[open] { max-height: 190px; overflow-y: auto; }
+
+.night-scene { position: absolute; inset: 0; --lx: 60%; --ly: 80%; }
+.night-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right bottom; }
+.night-dark { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: rgba(3, 9, 28, 0.66); -webkit-mask-image: radial-gradient(circle 380px at var(--lx) var(--ly), transparent 0, rgba(0, 0, 0, 0.25) 45%, #000 100%); mask-image: radial-gradient(circle 380px at var(--lx) var(--ly), transparent 0, rgba(0, 0, 0, 0.25) 45%, #000 100%); }
+.mates { position: absolute; right: 2.5%; bottom: 6%; width: min(56%, 860px); display: grid; grid-template-columns: repeat(6, 1fr); align-items: end; }
+.mate { position: relative; padding: 0; border: 0; background: none; cursor: pointer; }
+.mate img { display: block; width: 124%; max-width: none; margin-left: -12%; height: auto; filter: drop-shadow(0 12px 8px rgba(30, 10, 0, 0.45)); transform-origin: 50% 92%; transition: transform 0.35s cubic-bezier(0.3, 1.6, 0.5, 1); }
+.mate.is-on { z-index: 2; }
+.mate.is-on img { transform: translateY(-6px) scale(1.12); }
+.mate:focus-visible { outline: 3px solid #ffc766; outline-offset: 4px; border-radius: 20px; }
+.mate-say { position: absolute; left: 50%; bottom: calc(100% + 10px); width: 178px; padding: 10px 12px; border-radius: 16px; background: #fff; color: #14203a; text-align: left; line-height: 1.25; box-shadow: 0 14px 30px -12px rgba(0, 0, 0, 0.6); opacity: 0; transform: translate(-50%, 8px) scale(0.94); transform-origin: 50% 100%; transition: opacity 0.25s, transform 0.25s; pointer-events: none; }
+.mate-say::after { content: ""; position: absolute; left: 50%; bottom: -6px; width: 14px; height: 14px; margin-left: -7px; background: #fff; transform: rotate(45deg); border-radius: 2px; }
+.mate-say small { display: block; font-size: 0.72rem; font-weight: 650; color: #5c6880; }
+.mate-say b { display: block; margin-top: 2px; font-size: 0.88rem; font-weight: 700; }
+.mate.is-on .mate-say { opacity: 1; transform: translate(-50%, 0); }
+.is-dawn .mate .mate-say { opacity: 0; }
+.mate:last-child .mate-say { left: auto; right: 0; transform: translateY(8px); }
+.mate:last-child.is-on .mate-say { transform: none; }
+.mate:last-child .mate-say::after { left: auto; right: 22%; }
+@media (prefers-reduced-motion: no-preference) {
+  .mate.is-calling img { animation: mate-talk 0.5s ease-in-out infinite alternate; }
+  @keyframes mate-talk { from { transform: translateY(-6px) scale(1.12) rotate(-2deg); } to { transform: translateY(-10px) scale(1.14) rotate(2deg); } }
+}
+
+/* Sunrise: spreads out from the window as --sun goes from 0 to 1 */
+.dawn-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: right bottom; display: none; pointer-events: none; -webkit-mask-image: radial-gradient(circle at 66% 34%, #000 calc(var(--sun, 0) * 150% - 30%), transparent calc(var(--sun, 0) * 150%)); mask-image: radial-gradient(circle at 66% 34%, #000 calc(var(--sun, 0) * 150% - 30%), transparent calc(var(--sun, 0) * 150%)); }
+.night-dark { opacity: calc(1 - var(--sun, 0)); }
+.is-dawn .mate { z-index: 2; }
+.dawn { background: #f6e6c8; color: #14203a; }
+.dawn-pic { display: block; width: 100%; height: 320px; object-fit: cover; object-position: 60% 40%; }
+.dawn-copy { width: min(1080px, calc(100% - 48px)); margin-inline: auto; padding: 28px 0 36px; }
+.night .dawn .eyebrow { color: #7a4a10; }
+.dawn h2 { margin: 10px 0 0; font-size: clamp(2.1rem, 4.2vw, 3.6rem); font-weight: 600; letter-spacing: -0.05em; line-height: 1.04; text-wrap: balance; color: #14203a; }
+.dawn ul { list-style: none; margin: 22px 0 24px; padding: 0; }
+.dawn li { position: relative; margin: 0 0 12px; padding-left: 32px; font-size: 1.05rem; }
+.dawn li::before { content: ""; position: absolute; left: 2px; top: 0.3em; width: 16px; height: 9px; border: solid #14203a; border-width: 0 0 3px 3px; transform: rotate(-45deg); }
+.night .dawn .btn-primary { background: #14203a; color: #fff; }
+.dawn .note { margin: 14px 0 0; color: #4d4330; }
+.night-hint { display: none; }
+@media (min-width: 901px) and (min-height: 700px) {
+  html:not(.reduce) section.hero.night { height: 230vh; }
+  html:not(.reduce) .night-pin { position: sticky; top: var(--header); height: calc(100svh - var(--header)); min-height: 0; max-height: none; }
+  html:not(.reduce) .dawn-bg { display: block; }
+  html:not(.reduce) .dawn-pic { display: none; }
+  html:not(.reduce) .dawn { position: absolute; inset: 0 0 auto; z-index: 3; background: none; visibility: hidden; opacity: 0; pointer-events: none; }
+  html:not(.reduce) .dawn-copy { padding: clamp(36px, 8vh, 96px) 0 0; }
+  html:not(.reduce) .dawn-copy > * { max-width: 440px; pointer-events: auto; }
+  html:not(.reduce) .night-hint { display: block; position: absolute; left: 0; right: 0; bottom: 12px; z-index: 3; margin: 0; text-align: center; font-size: 0.85rem; font-weight: 650; color: #fff; text-shadow: 0 1px 6px rgba(0, 0, 0, 0.7); transition: opacity 0.3s; pointer-events: none; }
+  html:not(.reduce) .has-moved .night-hint { opacity: 0; }
+}
+
+/* Header sits in the night scene until the sun comes up */
+.site { transition: background 0.4s, color 0.4s; }
+.site.on-night { background: rgba(5, 13, 36, 0.92); border-bottom-color: transparent; }
+.site.on-night .logo { color: #fff; }
+@media (min-width: 981px) {
+  .site.on-night .main a { color: #fff; }
+  .site.on-night .main a:not(.btn):hover { color: #ffc766; }
+  .site.on-night .main .btn { background: transparent; border-color: rgba(255, 255, 255, 0.5); box-shadow: none; }
+}
+@media (max-width: 900px) {
+  .night-pin { display: flex; flex-direction: column; min-height: 0; }
+  .dawn { margin-top: 32px; }
+  .night-scene { position: relative; order: -1; inset: auto; flex: none; width: 100%; height: 340px; }
+  .night-scene::after { content: ""; position: absolute; inset: auto 0 0; height: 40px; background: linear-gradient(transparent, #050d24); pointer-events: none; }
+  .night-bg { object-position: 60% bottom; }
+  .night-dark { background: rgba(3, 9, 28, 0.5); -webkit-mask-image: radial-gradient(circle 190px at var(--lx) var(--ly), transparent 0, rgba(0, 0, 0, 0.25) 45%, #000 100%); mask-image: radial-gradient(circle 190px at var(--lx) var(--ly), transparent 0, rgba(0, 0, 0, 0.25) 45%, #000 100%); }
+  .mates { right: 3%; bottom: 8%; width: 94%; }
+  .mate-say { width: 150px; }
+  .mate:first-child .mate-say { left: 0; right: auto; transform: translateY(8px); }
+  .mate:first-child.is-on .mate-say { transform: none; }
+  .mate:first-child .mate-say::after { left: 20%; }
+  .night .hero-grid { padding-top: 18px; }
+  .night .hero-copy { max-width: 560px; }
+}
+.site:not(.on-night) { background: #f7f6f3; }
+.night .dawn .eyebrow { font-size: 1rem; color: #5a3408; }
+@media (min-width: 901px) and (max-width: 1280px) { .mates { width: 54%; } .night .hero-copy { max-width: 440px; } }
+@media (max-width: 900px) { .night-scene, .dawn-pic { height: clamp(340px, 74vw, 660px); } }
