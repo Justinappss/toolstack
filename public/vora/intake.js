@@ -1,146 +1,356 @@
 import { price as money, localText } from "/vora/currency.js";
+import { PACKAGES, ALLIN } from "/vora/roster.js";
 
-const log = document.getElementById("intake-log");
-const form = document.getElementById("intake-form");
-const field = document.getElementById("intake-text");
-const choices = document.getElementById("intake-choices");
-const result = document.getElementById("intake-result");
-if (log && form && field && choices && result) {
-  const turns = [];
+// The problem tiles. `hints` light a tile up while someone types; the server does the real matching.
+const PROBLEMS = [
+  { id: "front", hand: "front-desk", label: "Missed calls", say: "Rosie's team picks up, even when you're on a job.", hints: /\b(calls?|phones?|missed|voicemail|reception\w*|bookings?|no.?shows?)\b/i },
+  { id: "sales", hand: "sales-team", label: "Slow quotes", say: "Max's team drafts your quotes and chases the quiet ones.", hints: /\b(quot\w+|leads?|enquir\w+|inquir\w+|estimates?)\b/i },
+  { id: "accounts", hand: "accounting", label: "Unpaid invoices", say: "Penny's team gets invoices out and chases the late ones.", hints: /\b(invoic\w+|paid|payments?|overdue|xero|quickbooks|receipts?|bookkeeping)\b/i },
+  { id: "care", hand: "customer-care", label: "Customer follow-up", say: "That's my team. We answer the questions and check in after every job.", hints: /\b(complain\w*|refunds?|aftercare|follow.?ups?|check.?ins?|rebook\w*|unhappy)\b/i },
+  { id: "cleaner", hand: "cleaner", label: "Messy inbox", say: "Suds's team clears the inbox and tidies your files.", hints: /\b(inbox|emails?|spam|files?|filing|duplicates?|contacts)\b/i },
+  { id: "ops", hand: "operations", label: "Rota and routes", say: "Otto's team sorts who goes where, and with which parts.", hints: /\b(rota|staff|sick|routes?|vans?|stock|suppliers?|schedul\w+)\b/i },
+  { id: "marketing", hand: "marketing", label: "Quiet months", say: "Skye's team writes your posts and newsletters for you to approve.", hints: /\b(market\w+|social|posts?|posting|instagram|facebook|newsletters?|quiet)\b/i },
+  { id: "reputation", hand: "reputation", label: "Too few reviews", say: "Ruby's team asks for reviews and keeps your Google profile right.", hints: /\b(reviews?|google|stars?|listings?|reputation)\b/i },
+  { id: "compliance", hand: "compliance", label: "Certificates due", say: "Cass's team tracks renewals before they run out.", hints: /\b(certificat\w+|gas safe|niceic|insurance|renewals?|mot|compliance)\b/i },
+];
+const HELLO = "What would you hand over first? Tap as many as you like and I'll price it as you go.";
+const packOf = (id) => PACKAGES.find((item) => item.id === id);
+const problemOf = (id) => PROBLEMS.find((item) => item.id === id);
+const $ = (id) => document.getElementById(id);
 
-  function bubble(text, who) {
-    if (who === "you") {
-      const item = document.createElement("p");
-      item.className = "intake-you";
-      item.textContent = text;
-      log.append(item);
-    } else {
-      const row = document.createElement("div");
-      row.className = "intake-row";
-      const img = document.createElement("img");
-      img.className = "intake-mini";
-      img.src = "/vora/hands/customer-care.webp";
-      img.alt = "Muddy";
-      img.width = 72;
-      img.height = 72;
-      const item = document.createElement("p");
-      item.className = "intake-bot";
-      item.textContent = text;
-      row.append(img, item);
-      log.append(row);
-      document.dispatchEvent(new CustomEvent("vora-muddy", { detail: "talk" }));
-    }
-    log.scrollTop = log.scrollHeight;
+const form = $("intake-form");
+const field = $("intake-text");
+if (form && field) {
+  const say = $("mud-say");
+  const youSaid = $("mud-you");
+  const picksBox = $("mud-picks");
+  const replies = $("mud-replies");
+  const ticket = $("mud-ticket");
+  const lines = $("mud-lines");
+  const total = $("mud-total");
+  const setup = $("mud-setup");
+  const offer = $("mud-offer");
+  const talk = $("mud-ask");
+  const reset = $("mud-reset");
+  const still = document.documentElement.classList.contains("reduce") || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const picked = []; // package ids, in the order they were tapped
+  let whole = false; // All-In chosen
+  let custom = null; // one-off priced by the server
+  let turns = [];
+  let busy = false;
+  let run = 0; // goes up on reset, so a late answer from an old chat is ignored
+  let shown = 0;
+  let lastNote = "";
+
+  const mood = (kind) => document.dispatchEvent(new CustomEvent("vora-muddy", { detail: kind }));
+
+  function make(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
   }
 
-  function setWaiting(on) {
-    form.hidden = on;
-    choices.replaceChildren();
-    if (on) document.dispatchEvent(new CustomEvent("vora-muddy", { detail: "thinking" }));
-    if (!on && turns.length) field.focus();
+  function button(className, text, onClick) {
+    const node = make("button", className, text);
+    node.type = "button";
+    node.addEventListener("click", onClick);
+    return node;
   }
 
-  function showChoices(items) {
-    form.hidden = true;
-    choices.replaceChildren();
-    items.forEach((item) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = item.id === "yes" ? "btn btn-primary" : "btn btn-ghost";
-      button.textContent = item.label;
-      button.addEventListener("click", () => {
-        bubble(item.label, "you");
-        turns.push({ type: "choice", choice: item.id });
-        ask();
-      });
-      choices.append(button);
+  function hand(name) {
+    const img = make("img");
+    img.src = `/vora/hands/${name}.webp`;
+    img.alt = "";
+    img.width = 512;
+    img.height = 512;
+    img.decoding = "async";
+    return img;
+  }
+
+  function speak(text) {
+    say.textContent = text;
+    if (!still) say.animate([{ opacity: 0.2, transform: "translateY(6px) scale(.98)" }, { opacity: 1, transform: "none" }], { duration: 260, easing: "cubic-bezier(.2,.8,.3,1)" });
+    mood("talk");
+  }
+
+  /* ---- The quote ---- */
+
+  const sum = () => (whole ? ALLIN.monthly : picked.reduce((all, id) => all + packOf(id).monthly, 0)) + (custom ? custom.monthly : 0);
+  const setupSum = () => (whole ? ALLIN.setup : 0) + (custom ? custom.setup : 0);
+
+  let counting = 0;
+  function countTo(end) {
+    cancelAnimationFrame(counting);
+    const start = shown;
+    shown = end;
+    if (still || start === end) { total.textContent = money(end); return; }
+    const began = performance.now();
+    const tick = (now) => {
+      const t = Math.min(1, (now - began) / 480);
+      total.textContent = money(Math.round(start + (end - start) * (1 - (1 - t) ** 3)));
+      if (t < 1) counting = requestAnimationFrame(tick);
+    };
+    counting = requestAnimationFrame(tick);
+  }
+
+  function line(key, handName, name, job, amount, onOpen, onRemove) {
+    const row = make("li", "mud-line");
+    row.dataset.key = key;
+    const face = make("span", "mud-face");
+    face.append(hand(handName));
+    const copy = make("div", "mud-line-copy");
+    if (onOpen) {
+      const open = button("mud-open", name, onOpen);
+      open.setAttribute("aria-label", `See what's in ${name}`);
+      copy.append(open);
+    } else copy.append(make("b", "", name));
+    copy.append(make("span", "", job));
+    const cross = button("mud-x", "×", onRemove);
+    cross.setAttribute("aria-label", `Remove ${name}`);
+    row.append(face, copy, make("b", "mud-amount", money(amount)), cross);
+    return row;
+  }
+
+  const openPackage = (id) => document.dispatchEvent(new CustomEvent("vora-open-package", { detail: id }));
+
+  function render() {
+    const before = new Set([...lines.children].map((row) => row.dataset.key));
+    const rows = [];
+    if (whole) rows.push(line("allin", "all-in", "The Whole Crew", "All 9 packages, 27 assistants", ALLIN.monthly, () => openPackage("allin"), () => { whole = false; render(); speakTotal(); focusTiles(); }));
+    else picked.forEach((id) => rows.push(line(id, problemOf(id).hand, packOf(id).name, problemOf(id).label, packOf(id).monthly, () => openPackage(id), () => { toggle(id); focusTiles(); })));
+    if (custom) rows.push(line("custom", "customer-care", "Built for you", custom.job, custom.monthly, null, () => { custom = null; render(); speakTotal(); focusTiles(); }));
+    lines.replaceChildren(...rows);
+    if (!still) rows.filter((row) => !before.has(row.dataset.key)).forEach((row) => row.animate([{ opacity: 0, transform: "translateY(-14px)" }, { opacity: 1, transform: "none" }], { duration: 320, easing: "cubic-bezier(.2,.8,.3,1)" }));
+
+    const filled = rows.length > 0;
+    ticket.classList.toggle("has-lines", filled);
+    const once = setupSum();
+    setup.textContent = once ? `Plus ${money(once)} once, to set up` : "No set-up fee";
+    countTo(sum());
+
+    const separate = picked.reduce((all, id) => all + packOf(id).monthly, 0);
+    offer.hidden = whole || separate <= ALLIN.monthly;
+    $("mud-offer-text").textContent = `All 9 packages cost ${money(ALLIN.monthly)} a month, after ${money(ALLIN.setup)} to set up.`;
+
+    picksBox.querySelectorAll("button").forEach((tile) => {
+      const on = whole || picked.includes(tile.dataset.id);
+      tile.classList.toggle("is-in", on);
+      tile.setAttribute("aria-pressed", String(on));
     });
+    reset.hidden = !filled && !turns.length;
   }
 
-  function showResult(reply) {
-    result.replaceChildren();
+  // The button that was just pressed has gone, so put keyboard users somewhere sensible.
+  function focusTiles() {
+    (picksBox.hidden ? reset : picksBox.querySelector("button")).focus({ preventScroll: true });
+  }
+
+  function jump(from, key) {
+    const target = lines.querySelector(`[data-key="${key}"] .mud-face`);
+    if (still || !from || !target) return;
+    const a = from.getBoundingClientRect();
+    const b = target.getBoundingClientRect();
+    if (b.top > window.innerHeight) return; // quote is off screen on phones
+    const flyer = from.cloneNode();
+    flyer.className = "mud-flyer";
+    Object.assign(flyer.style, { left: `${a.left}px`, top: `${a.top}px`, width: `${a.width}px`, height: `${a.height}px` });
+    document.body.append(flyer);
+    target.style.visibility = "hidden";
+    const dx = b.left + b.width / 2 - a.left - a.width / 2;
+    const dy = b.top + b.height / 2 - a.top - a.height / 2;
+    const hop = flyer.animate([
+      { transform: "none" },
+      { transform: `translate(${dx * 0.5}px, ${Math.min(0, dy) - 70}px) scale(1.35) rotate(14deg)`, offset: 0.5 },
+      { transform: `translate(${dx}px, ${dy}px) scale(${b.width / a.width})` },
+    ], { duration: 560, easing: "cubic-bezier(.4,0,.3,1)" });
+    const land = () => { flyer.remove(); target.style.visibility = ""; };
+    hop.onfinish = land;
+    hop.oncancel = land;
+  }
+
+  const speakTotal = () => speak(sum() ? `No problem, I've taken that off. You're at ${money(sum())} a month.` : HELLO);
+
+  function toggle(id, from) {
+    if (whole) {
+      speak("The Whole Crew already covers that one.");
+      return;
+    }
+    const at = picked.indexOf(id);
+    if (at >= 0) {
+      picked.splice(at, 1);
+      render();
+      speakTotal();
+      return;
+    }
+    picked.push(id);
+    render();
+    jump(from, id);
+    const separate = sum();
+    speak(`${problemOf(id).say} ${picked.length + (custom ? 1 : 0) > 1 ? `That makes ${money(separate)} a month.` : `That's ${money(separate)} a month.`}`);
+  }
+
+  function takeWhole() {
+    whole = true;
+    custom = null;
+    render();
+    speak(`Everyone's in. ${money(ALLIN.monthly)} a month for all 9 packages, after ${money(ALLIN.setup)} to set up.`);
+  }
+
+  PROBLEMS.forEach((item) => {
+    const tile = button("mud-tile", "", () => toggle(item.id, tile.querySelector("img")));
+    tile.dataset.id = item.id;
+    tile.append(hand(item.hand), make("span", "", item.label));
+    picksBox.append(tile);
+  });
+
+  $("mud-switch").addEventListener("click", () => { takeWhole(); talk.focus({ preventScroll: true }); });
+
+  talk.addEventListener("click", () => {
+    const notes = $("notes");
+    if (!notes || (notes.value.trim() && notes.value !== lastNote)) return; // keep anything they wrote
+    const names = whole ? ["The Whole Crew"] : picked.map((id) => packOf(id).name);
+    if (custom) names.push(`a one-off for "${custom.job}"`);
+    const once = setupSum();
+    notes.value = `I'm interested in ${names.join(", ")}. Muddy's price was ${money(sum())} a month${once ? ` plus ${money(once)} to set up` : ""}.`;
+    lastNote = notes.value;
+  });
+
+  /* ---- Typing to Muddy ---- */
+
+  field.addEventListener("input", () => {
+    if (turns.length) return;
+    let count = 0;
+    let first = null;
+    PROBLEMS.forEach((item) => {
+      const hit = item.hints.test(field.value);
+      picksBox.querySelector(`[data-id="${item.id}"]`).classList.toggle("is-hint", hit);
+      if (hit) { count += 1; first = first || item; }
+    });
+    const text = !count ? "Go on, I'm listening." : count === 1 ? `Sounds like one for ${packOf(first.id).who}. Send it and I'll check.` : "A few of the team could help with that. Send it and I'll check.";
+    if (field.value.trim() && say.textContent !== text) speak(text);
+  });
+
+  function setBusy(on) {
+    busy = on;
+    say.classList.toggle("is-thinking", on);
+    form.querySelector("button").disabled = on;
+    if (on) {
+      replies.replaceChildren();
+      say.textContent = "Let me think…";
+      mood("thinking");
+    }
+  }
+
+  function showReplies(items) {
+    replies.replaceChildren(...items.map(({ label, turn, main }) => button(main ? "mud-chip is-main" : "mud-chip", label, () => send(label, turn))));
+  }
+
+  function land(reply) {
     if (reply.card) {
-      const card = document.createElement("article");
-      card.className = "intake-offer";
-      const title = document.createElement("h3");
-      title.textContent = reply.card.name;
-      const who = document.createElement("p");
-      who.className = "pkg-who";
-      who.textContent = reply.card.title ? `${reply.card.who} · ${reply.card.title}` : reply.card.who;
-      const pitch = document.createElement("p");
-      pitch.textContent = reply.card.pitch;
-      const price = document.createElement("p");
-      price.className = "pkg-price";
-      price.textContent = reply.card.setup ? `${money(reply.card.setup)} setup + ${money(reply.card.monthly)}/month` : `${money(reply.card.monthly)}/month`;
-      const button = document.createElement("button");
-      button.type = "button";
-      button.className = "btn btn-primary";
-      button.textContent = `Open ${reply.card.name}`;
-      button.addEventListener("click", () => {
-        document.dispatchEvent(new CustomEvent("vora-open-package", { detail: reply.card.id }));
-      });
-      card.append(title, who, pitch, price, button);
-      result.append(card);
+      if (reply.card.id === "allin") { whole = true; custom = null; }
+      else if (!whole && !picked.includes(reply.card.id)) picked.push(reply.card.id);
+    } else if (reply.custom) {
+      const job = turns.find((turn) => turn.type === "text").text;
+      custom = { ...reply.custom, job: job.length > 70 ? `${job.slice(0, 69)}…` : job };
     }
-    if (reply.custom) {
-      const card = document.createElement("article");
-      card.className = "intake-offer";
-      const title = document.createElement("h3");
-      title.textContent = "A one-off, built for this";
-      const price = document.createElement("p");
-      price.className = "pkg-price";
-      price.textContent = `${money(reply.custom.setup)} setup + ${money(reply.custom.monthly)}/month`;
-      const button = document.createElement("a");
-      button.className = "btn btn-primary";
-      button.href = "#demo";
-      button.textContent = "Book a demo call";
-      button.addEventListener("click", () => {
-        const notes = document.getElementById("notes");
-        if (notes && reply.prefill) notes.value = localText(reply.prefill);
-      });
-      card.append(title, price, button);
-      result.append(card);
-    }
+    render();
+    if (!reply.card && !reply.custom) return;
+    if (reply.card) speak(`${reply.card.name.replace(/^All-In: /, "")} is on your quote. That makes ${money(sum())} a month.`);
+    else speak(`I've put that on your quote as a one-off, at ${money(custom.monthly)} a month plus ${money(custom.setup)} to set up.`);
+    if (window.matchMedia("(max-width: 1100px)").matches) ticket.scrollIntoView({ behavior: still ? "auto" : "smooth", block: "center" });
   }
 
-  async function ask() {
-    setWaiting(true);
-    let reply;
+  async function send(label, turn) {
+    if (busy) return;
+    const mine = run;
+    turns.push(turn);
+    picksBox.hidden = true;
+    reset.hidden = false;
+    youSaid.hidden = false;
+    youSaid.textContent = label;
+    setBusy(true);
+    let reply = null;
     try {
       const response = await fetch("/api/vora-intake", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ turns }),
       });
-      const data = await response.json();
-      reply = data.reply;
+      reply = (await response.json()).reply;
     } catch {
       reply = null;
     }
+    if (mine !== run) return;
+    setBusy(false);
     if (!reply || typeof reply.text !== "string") {
-      bubble("Something got in the way. Try that once more.", "bot");
-      setWaiting(false);
+      turns.pop();
+      speak("That didn't go through. Try it once more.");
+      showReplies([{ label: "Try again", turn, main: true }]);
       return;
     }
-    bubble(localText(reply.text), "bot");
-    if (reply.expect === "choice" && Array.isArray(reply.choices)) showChoices(reply.choices);
-    else if (reply.expect === "done") {
-      form.hidden = true;
-      showResult(reply);
-    } else setWaiting(false);
+    if (!reply.card && !reply.custom) speak(localText(reply.text));
+    form.hidden = reply.expect !== "text";
+    if (reply.expect === "choice" && Array.isArray(reply.choices)) {
+      showReplies(reply.choices.map((item) => ({ label: item.label, turn: { type: "choice", choice: item.id }, main: item.id === "yes" })));
+      replies.firstChild.focus({ preventScroll: true });
+    } else if (reply.expect === "done") {
+      land(reply);
+      replies.replaceChildren(button("mud-chip is-main", "Add something else", () => { startAgain(false); focusTiles(); }));
+    } else {
+      field.placeholder = "Or type your answer";
+      if (Array.isArray(reply.suggest)) showReplies(reply.suggest.map((text) => ({ label: text, turn: { type: "text", text } })));
+      (replies.firstChild || field).focus({ preventScroll: true });
+    }
   }
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const text = field.value.trim();
-    if (!text) return;
+    if (!text || busy) return;
     field.value = "";
-    bubble(text, "you");
-    turns.push({ type: "text", text });
-    ask();
+    send(text, { type: "text", text });
   });
 
-  ask();
+  function startAgain(clear) {
+    run += 1;
+    turns = [];
+    if (clear) {
+      picked.length = 0;
+      whole = false;
+      custom = null;
+    }
+    setBusy(false);
+    replies.replaceChildren();
+    youSaid.hidden = true;
+    form.hidden = false;
+    picksBox.hidden = false;
+    field.value = "";
+    field.placeholder = "Or type it here";
+    picksBox.querySelectorAll(".is-hint").forEach((tile) => tile.classList.remove("is-hint"));
+    render();
+    speak(clear ? HELLO : "What else is eating your time?");
+  }
+  reset.addEventListener("click", () => { startAgain(true); focusTiles(); });
+
+  document.addEventListener("vora-currency", render);
+
+  // Muddy leans towards the pointer.
+  const card = document.querySelector(".mud");
+  const avatar = card.querySelector(".intake-avatar");
+  if (!still && window.matchMedia("(hover: hover)").matches) {
+    card.addEventListener("pointermove", (event) => {
+      const box = avatar.getBoundingClientRect();
+      const x = Math.max(-1, Math.min(1, (event.clientX - box.left - box.width / 2) / 420));
+      const y = Math.max(-1, Math.min(1, (event.clientY - box.top - box.height / 2) / 420));
+      avatar.style.transform = `translate(${x * 7}px, ${y * 5}px) rotate(${x * 9}deg)`;
+    });
+    card.addEventListener("pointerleave", () => { avatar.style.transform = ""; });
+  }
+
+  say.textContent = HELLO;
+  render();
 }
 
 const quoteForm = document.getElementById("quote-form");

@@ -23,6 +23,7 @@ export type Reply = {
   card?: Card;
   custom?: { setup: number; monthly: number; spec: string };
   prefill?: string;
+  suggest?: string[];
 };
 
 export type QuoteLog = {
@@ -144,7 +145,7 @@ if (card) {
   const job = clip(problem, 140);
   const found = (problem + " " + extra).match(/\b(phone|whatsapp|email|spreadsheet|excel|xero|quickbooks|google|calendar|instagram|facebook|sms)\b/gi);
   const tools = found ? [...new Set(found.map((word) => word.toLowerCase()))].slice(0, 3).join(", ") : "the tools you already use";
-  return `A custom bot for ${job}, using ${tools}. ${money(price.setup)} to set up, then ${money(price.monthly)} a month.`;
+  return `A custom bot for this: "${job}". Tools: ${tools}. ${money(price.setup)} to set up, then ${money(price.monthly)} a month.`;
 }
 
 const YES_NO = [
@@ -179,7 +180,7 @@ function routed(problem: string, extra: string): { reply: Reply; log: QuoteLog }
   return {
     log,
     reply: seal({
-      text: `${spec} This one isn't a catalog package, so it's a one-off. Custom builds are quoted per job, with a £100 a month usage minimum. Nothing goes out without your yes.`,
+      text: `${spec} This isn't one of our 9 packages, so it's a one-off. Custom builds are quoted per job, with a £100 a month usage minimum. Nothing goes out without your yes.`,
       expect: "done",
       custom: { setup: price.setup, monthly: price.monthly, spec: guard(spec) },
       prefill: spec,
@@ -187,11 +188,21 @@ function routed(problem: string, extra: string): { reply: Reply; log: QuoteLog }
   };
 }
 
-function followUp(problem: string, answers: string[]): string | null {
+function followUp(problem: string, answers: string[]): { text: string; suggest: string[] } | null {
   const blob = [problem, ...answers].join(" ");
   if (answers.length >= 2) return null;
-  if (!hasTools(blob) && answers.length === 0) return "What do you use for this today? Phone, email, a spreadsheet, or something else?";
-  if (!hasVolume(blob)) return "How often does this come up? A few times a day, or more like a few times a week?";
+  if (!hasTools(blob) && answers.length === 0) {
+    return {
+      text: "What do you use for this today? Phone, email, a spreadsheet, or something else?",
+      suggest: ["Phone", "Email", "WhatsApp", "A spreadsheet", "Pen and paper"],
+    };
+  }
+  if (!hasVolume(blob)) {
+    return {
+      text: "How often does this come up? A few times a day, or more like a few times a week?",
+      suggest: ["A few times a day", "A few times a week", "A few times a month"],
+    };
+  }
   return null;
 }
 
@@ -219,7 +230,7 @@ export function advance(turns: Turn[]): { reply: Reply; log?: QuoteLog } {
 
   if (!choices.length) {
     const question = followUp(problem, beforeChoice);
-    if (question && beforeChoice.length < 2) return { reply: seal({ text: question, expect: "text" }) };
+    if (question && beforeChoice.length < 2) return { reply: seal({ ...question, expect: "text" }) };
     const extra = beforeChoice.join(" ");
     const found = match(`${problem} ${extra}`);
     const price = found.card ? { setup: found.card.setup, monthly: found.card.monthly } : customQuote(found.tools);

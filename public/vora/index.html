@@ -381,26 +381,46 @@
 
     <section id="build" class="intake">
       <div class="wrap">
-        <div class="intake-card">
-          <div class="intake-head">
-            <div class="intake-avatar">
-              <img src="/vora/hands/customer-care.webp" alt="Muddy, customer care" width="512" height="512">
+        <div class="intake-card mud">
+          <div class="mud-main">
+            <p class="eyebrow">Build your own</p>
+            <h2>What's eating your time?</h2>
+            <div class="mud-talk">
+              <div class="intake-avatar">
+                <img src="/vora/hands/customer-care.webp" alt="Muddy, customer care" width="512" height="512">
+              </div>
+              <div class="mud-chat">
+                <p id="mud-you" class="mud-you" hidden></p>
+                <p id="mud-say" class="mud-say" aria-live="polite">What would you hand over first? Tap as many as you like and I'll price it as you go.</p>
+              </div>
             </div>
-            <div>
-              <p class="eyebrow">Build your own</p>
-              <h2>What problem should Muddy price?</h2>
-              <p class="lede">Tell Muddy what is eating your time. He matches a package or prices a one-off. Nothing is sent without your yes.</p>
-            </div>
+            <div id="mud-picks" class="mud-picks" role="group" aria-label="Jobs to hand over"></div>
+            <div id="mud-replies" class="mud-replies"></div>
+            <form id="intake-form" class="intake-form">
+              <label class="sr-only" for="intake-text">Tell Muddy in your own words</label>
+              <input id="intake-text" name="problem" maxlength="500" autocomplete="off" placeholder="Or type it here">
+              <button class="btn btn-primary" type="submit">Send</button>
+            </form>
+            <p class="intake-privacy">We read the messages you send here so we can help, so please leave out private details. <a href="/vora/privacy">Privacy notice</a></p>
           </div>
-          <div id="intake-log" class="intake-log" aria-live="polite"></div>
-          <div id="intake-choices" class="intake-choices"></div>
-          <div id="intake-result"></div>
-          <form id="intake-form" class="intake-form">
-            <label class="sr-only" for="intake-text">Your reply</label>
-            <input id="intake-text" name="problem" maxlength="500" autocomplete="off" placeholder="The problem, in a sentence">
-            <button class="btn btn-primary" type="submit">Send</button>
-          </form>
-          <p class="intake-privacy">We read these messages so we can help, so please leave out private details. <a href="/vora/privacy">Privacy notice</a></p>
+          <section id="mud-ticket" class="mud-ticket" aria-label="Your quote">
+            <div class="mud-ticket-top">
+              <h3>Your quote</h3>
+              <button id="mud-reset" class="mud-reset" type="button" hidden>Start again</button>
+            </div>
+            <p class="mud-empty">Tap a job and the right team member hops on here, with the price.</p>
+            <ul id="mud-lines" class="mud-lines"></ul>
+            <div class="mud-sum">
+              <p class="mud-price"><b id="mud-total">£0</b> a month</p>
+              <p id="mud-setup" class="mud-setup">No set-up fee</p>
+            </div>
+            <div id="mud-offer" class="mud-offer" hidden>
+              <p id="mud-offer-text"></p>
+              <button id="mud-switch" type="button">Switch to the Whole Crew</button>
+            </div>
+            <a id="mud-ask" class="btn mud-ask" href="#demo">Talk to us about this</a>
+            <p class="mud-fine" data-price-note hidden></p>
+          </section>
         </div>
       </div>
     </section>
