@@ -2,7 +2,33 @@ import { ALLIN, CHIPS, PACKAGES, POPULAR, TRADES, byId } from "/vora/roster.js";
 import { price as local } from "/vora/currency.js";
 
 const reduce = document.documentElement.classList.contains("reduce");
-const money = (pkg) => pkg.setup ? `${local(pkg.setup)} setup + ${local(pkg.monthly)}/month` : `${local(pkg.monthly)}/month`;
+// Every package has a one-time set-up fee. The holiday offer waives it until the end date, then it comes back by itself.
+// All-In keeps its own set-up fee (ALLIN.setup) and is not part of the offer.
+const STANDARD_SETUP = 249;
+const OFFER = { name: "Christmas offer", ends: "2027-01-06", endsText: "6 January" };
+const offerOn = () => new Date() <= new Date(`${OFFER.ends}T23:59:59`);
+const setupOf = (pkg) => pkg.id === "allin" ? pkg.setup || 0 : offerOn() ? 0 : STANDARD_SETUP;
+const waived = (pkg) => pkg.id !== "allin" && offerOn() ? STANDARD_SETUP : 0;
+const money = (pkg) => setupOf(pkg) ? `${local(setupOf(pkg))} setup + ${local(pkg.monthly)}/month` : `${local(pkg.monthly)}/month`;
+
+function offerLine(pkg) {
+  if (!waived(pkg)) return null;
+  const line = el("p", "pkg-offer");
+  line.append(el("s", "", `${local(STANDARD_SETUP)} set-up`), el("b", "", "Free"), document.createTextNode(` · ${OFFER.name}, ends ${OFFER.endsText}`));
+  return line;
+}
+
+function renderOffer() {
+  const host = document.getElementById("offer-banner");
+  if (!host) return;
+  host.hidden = !offerOn();
+  if (host.hidden) return;
+  host.replaceChildren();
+  const tag = el("span", "offer-tag", `❄ ${OFFER.name}`);
+  const text = el("p", "");
+  text.append(el("b", "", "No set-up fee on any package."), document.createTextNode(` Normally ${local(STANDARD_SETUP)}. Start before ${OFFER.endsText} and it's free.`));
+  host.append(tag, text);
+}
 
 // All 11 Gumroad products charge in pounds (checked 17 Dec 2026). Set false to swap buying for demo calls.
 export const CHECKOUT_IN_POUNDS = true;
@@ -10,6 +36,9 @@ export const CHECKOUT_IN_POUNDS = true;
 function cartOffers(pkg) {
   const checkout = pkg && pkg.checkout;
   if (!checkout) return [];
+  if (typeof checkout === "string" && setupOf(pkg)) {
+    return [{ href: "#demo", label: "Book a demo call", aria: `Book a demo call about ${pkg.name}` }];
+  }
   if (typeof checkout === "string") {
     return [{ href: checkout, label: "Get started", aria: `Get started with ${pkg.name}, ${money(pkg)}` }];
   }
@@ -173,6 +202,8 @@ function card(pkg) {
   body.append(el("p", "pkg-pitch", pkg.pitch));
   body.append(roster(pkg));
   body.append(el("p", "pkg-price", money(pkg)));
+  const cardOffer = offerLine(pkg);
+  if (cardOffer) body.append(cardOffer);
   body.append(el("p", "pkg-each", perStaff(pkg)));
   const actions = el("div", "pkg-actions");
   appendCartLinks(actions, pkg);
@@ -304,6 +335,8 @@ function fillDrawer(id) {
   who.append(el("p", "pkg-pitch", pkg.pitch));
   const price = el("div", "drawer-price");
   price.append(el("p", "pkg-price", money(pkg)));
+  const drawerOffer = offerLine(pkg);
+  if (drawerOffer) price.append(drawerOffer);
   price.append(el("p", "pkg-each", `${staffCount} AI staff · about ${local(Math.round(pkg.monthly / staffCount))} each a month`));
   if (id === "allin") price.append(el("p", "pkg-each", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
   who.append(price);
@@ -414,7 +447,8 @@ function crewTotals() {
   return {
     items,
     monthly: items.reduce((sum, pkg) => sum + pkg.monthly, 0),
-    setup: items.reduce((sum, pkg) => sum + (pkg.setup || 0), 0),
+    setup: items.reduce((sum, pkg) => sum + setupOf(pkg), 0),
+    saved: items.reduce((sum, pkg) => sum + waived(pkg), 0),
     staff: items.reduce((sum, pkg) => sum + staffOf(pkg), 0),
     staffOf,
   };
@@ -480,7 +514,7 @@ function cartSheet() {
 function fillCart() {
   const sheet = cartSheet();
   const body = document.getElementById("cart-body");
-  const { items, monthly, setup, staff, staffOf } = crewTotals();
+  const { items, monthly, setup, saved, staff, staffOf } = crewTotals();
   body.replaceChildren();
   if (!items.length) {
     body.append(el("p", "cart-empty", "Your team is empty. Open a package and tap \"Add to my team\"."));
@@ -538,7 +572,12 @@ function fillCart() {
   const total = el("div", "cart-total");
   total.append(el("p", "cart-total-label", "Total"));
   total.append(el("p", "pkg-price", `${local(monthly)}/month`));
-  total.append(el("p", "pkg-each", setup ? `Plus ${local(setup)} once, to set up · ${staff} AI staff` : `${staff} AI staff · no set-up fee`));
+  total.append(el("p", "pkg-each", setup ? `Plus ${local(setup)} once, to set up · ${staff} AI staff` : `${staff} AI staff`));
+  if (saved) {
+    const deal = el("p", "pkg-offer cart-saved");
+    deal.append(document.createTextNode("Set-up "), el("s", "", local(saved)), el("b", "", local(0)), document.createTextNode(` · ${OFFER.name}, you save ${local(saved)}`));
+    total.append(deal);
+  }
   body.append(total);
 
   if (!state.crew.includes("allin") && monthly > ALLIN.monthly) {
@@ -756,6 +795,7 @@ function boot() {
     chips.append(button);
   });
   loadCrew();
+  renderOffer();
   renderGrid();
   renderAllIn();
   renderTray();
