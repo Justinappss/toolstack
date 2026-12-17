@@ -38,15 +38,15 @@ export type QuoteLog = {
 type Pack = Card & { keys: string[] };
 
 const PACKS: Pack[] = [
-{ id: "front", name: "Front Desk", who: "Rosie", title: "Front Desk Manager", pitch: "Every call answered, every job on the calendar.", setup: 0, monthly: 269, bots: ["Dot", "Pip", "Tick"], keys: ["call", "calls", "phone", "reception", "receptionist", "calendar", "booking", "bookings", "missed", "after hours", "no-show", "whatsapp"] },
-  { id: "care", name: "Muddy Customer Care", who: "Muddy", title: "Customer Care Manager", pitch: "Every customer question answered, every job followed up.", setup: 0, monthly: 259, bots: ["Natter", "Mend", "Follow"], keys: ["customer care", "complaint", "complaints", "refund", "refunds", "aftercare", "after care", "check-in", "check in", "rebook", "rebooking", "website chat", "web chat", "support inbox", "unhappy customer"] },
+{ id: "front", name: "Front Desk", who: "Rosie", title: "Front Desk Manager", pitch: "Every call answered, every job on the calendar.", setup: 0, monthly: 279, bots: ["Dot", "Pip", "Tick", "Echo"], keys: ["call", "calls", "phone", "reception", "receptionist", "calendar", "booking", "bookings", "missed", "after hours", "no-show", "whatsapp"] },
+  { id: "care", name: "Muddy Customer Care", who: "Muddy", title: "Customer Care Manager", pitch: "Every customer question answered, every job followed up.", setup: 0, monthly: 279, bots: ["Natter", "Mend", "Follow", "Lingo"], keys: ["customer care", "complaint", "complaints", "refund", "refunds", "aftercare", "after care", "check-in", "check in", "rebook", "rebooking", "website chat", "web chat", "support inbox", "unhappy customer"] },
   { id: "sales", name: "Sales Team", who: "Max", title: "Sales Manager", pitch: "Quotes out fast, chased until they land.", setup: 0, monthly: 279, bots: ["Tally", "Quill", "Nudge", "Ring"], keys: ["quote", "quotes", "pipeline", "lead", "leads", "chase", "follow up", "follow-up", "win back", "win-back", "outbound", "inquiry", "inquiries", "enquiry", "enquiries"] },
-  { id: "accounts", name: "Accounting", who: "Penny", title: "Accounts Manager", pitch: "Invoices out, money in, books tidy.", setup: 0, monthly: 229, bots: ["Bolt", "Coin", "Ledger"], keys: ["invoice", "invoices", "payment", "payments", "overdue", "xero", "quickbooks", "books", "receipt", "receipts", "chase money"] },
-  { id: "cleaner", name: "The Cleaner", who: "Suds", title: "Head of Housekeeping", pitch: "A clean inbox, tidy files and one contact list, every week.", setup: 0, monthly: 179, bots: ["Sort", "Sweep", "Pair", "Fold"], keys: ["inbox", "email", "emails", "spam", "files", "filing", "duplicate", "contacts", "unsubscribe", "paperwork pile"] },
-  { id: "ops", name: "Operations", who: "Otto", title: "Operations Manager", pitch: "The right person, at the right job, with the right parts.", setup: 0, monthly: 239, bots: ["Shift", "Route", "Crate"], keys: ["rota", "staff", "sick", "route", "van", "stock", "supplier", "job sheet", "running order", "cover"] },
-  { id: "marketing", name: "Marketing", who: "Skye", title: "Marketing Lead", pitch: "Stay busy in the quiet months without writing a post yourself.", setup: 0, monthly: 219, bots: ["Spark", "Buzz", "Snap"], keys: ["marketing", "social", "post", "posts", "instagram", "facebook", "newsletter", "before and after", "gallery", "quiet months"] },
-  { id: "reputation", name: "Reputation", who: "Ruby", title: "Reputation Manager", pitch: "More five-star reviews and a Google profile that's always right.", setup: 0, monthly: 199, bots: ["Star", "Pin"], keys: ["review", "reviews", "google", "listing", "listings", "stars", "five-star", "reputation"] },
-  { id: "compliance", name: "Compliance", who: "Cass", title: "Compliance Officer", pitch: "Certificates, renewals and job sheets, never left to the last minute.", setup: 0, monthly: 189, bots: ["Badge", "Jot"], keys: ["certificate", "certificates", "gas safe", "niceic", "insurance", "renewal", "renewals", "mot", "cscs", "pat", "compliance"] },
+  { id: "accounts", name: "Accounting", who: "Penny", title: "Accounts Manager", pitch: "Invoices out, money in, books tidy.", setup: 0, monthly: 279, bots: ["Bolt", "Coin", "Ledger", "Sum"], keys: ["invoice", "invoices", "payment", "payments", "overdue", "xero", "quickbooks", "books", "receipt", "receipts", "chase money"] },
+  { id: "cleaner", name: "The Cleaner", who: "Suds", title: "Head of Housekeeping", pitch: "A clean inbox, tidy files and one contact list, every week.", setup: 0, monthly: 279, bots: ["Sort", "Sweep", "Pair", "Fold"], keys: ["inbox", "email", "emails", "spam", "files", "filing", "duplicate", "contacts", "unsubscribe", "paperwork pile"] },
+  { id: "ops", name: "Operations", who: "Otto", title: "Operations Manager", pitch: "The right person, at the right job, with the right parts.", setup: 0, monthly: 279, bots: ["Shift", "Route", "Crate", "Clock"], keys: ["rota", "staff", "sick", "route", "van", "stock", "supplier", "job sheet", "running order", "cover"] },
+  { id: "marketing", name: "Marketing", who: "Skye", title: "Marketing Lead", pitch: "Stay busy in the quiet months without writing a post yourself.", setup: 0, monthly: 279, bots: ["Spark", "Buzz", "Snap", "Scribe"], keys: ["marketing", "social", "post", "posts", "instagram", "facebook", "newsletter", "before and after", "gallery", "quiet months"] },
+  { id: "reputation", name: "Reputation", who: "Ruby", title: "Reputation Manager", pitch: "More five-star reviews and a Google profile that's always right.", setup: 0, monthly: 279, bots: ["Star", "Pin", "Shine", "Shield"], keys: ["review", "reviews", "google", "listing", "listings", "stars", "five-star", "reputation"] },
+  { id: "compliance", name: "Compliance", who: "Cass", title: "Compliance Officer", pitch: "Certificates, renewals and job sheets, never left to the last minute.", setup: 0, monthly: 279, bots: ["Badge", "Jot", "Guard", "Keep"], keys: ["certificate", "certificates", "gas safe", "niceic", "insurance", "renewal", "renewals", "mot", "cscs", "pat", "compliance"] },
 ];
 
 const ALLIN: Card = {
@@ -54,9 +54,9 @@ const ALLIN: Card = {
   name: "All-In: The Whole Crew",
 who: "The Whole Crew",
   title: "",
-  pitch: "The whole business in one plan. All 9 packages, 27 bots.",
+  pitch: "The whole business in one plan. All 9 packages, 36 AI staff.",
   setup: 1295,
-  monthly: 549,
+  monthly: 749,
   bots: ["All 27"],
 };
 

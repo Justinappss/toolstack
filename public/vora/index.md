@@ -24,8 +24,8 @@ The dashboard on the page is a sample preview, not a live product screen.
 
 Prices are in pounds. Visitors outside the UK see a converted guide price.
 
-- Nine packages, from £179 a month for The Cleaner to £279 a month for Sales Team.
-- All-In, all nine packages: £1,295 to set up and £549 a month.
+- Nine packages, each a team of 4 AI staff: £279 a month plus £249 to set up.
+- All-In, all nine packages (36 AI staff): £1,295 to set up and £749 a month.
 - Custom builds are quoted per job, with a £100 a month usage minimum. The proposal is shown on the page, and VORA gets a copy to follow up.
 
 ## Early access

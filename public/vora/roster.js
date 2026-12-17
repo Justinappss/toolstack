@@ -31,7 +31,7 @@ export const PACKAGES = [
     pitch: "Every call answered, every job on the calendar.",
     fn: "answer",
     setup: 0,
-    monthly: 269,
+    monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-front-desk",
     loop: [
       step("7:40pm", "The phone rings after hours"),
@@ -43,6 +43,7 @@ export const PACKAGES = [
       { id: "dot", name: "Dot", role: "Receptionist", line: "Answers calls day and night, takes the name, address and job, takes messages, and books straight into the diary.", loop: [step("Call", "A customer rings"), step("Dot answers", "Name, address, the job"), step("Message", "Passed to you"), step("Diary", "Booked in", "Booked")] },
       { id: "pip", name: "Pip", role: "Customer support", line: "Answers the usual questions on WhatsApp, web chat and email, in your voice.", loop: [step("WhatsApp", "What are your hours?"), step("Pip replies", "Open until 1pm Saturday"), step("Your voice", "Held for your yes"), step("Sent", "You approved it", "Answered")] },
       { id: "tick", name: "Tick", role: "Bookings and reminders", line: "Confirms bookings, sends a reminder the day before, and offers a no-show two new slots.", loop: [step("Reminder", "Tomorrow, 9am"), step("No-show", "The slot goes empty"), step("Two slots", "Thu 2pm or Fri 9am"), step("Rebooked", "Fri 9am", "Rebooked")] },
+      { id: "echo", name: "Echo", role: "Missed-call text-back", line: "If the line is busy or a call drops, texts the caller within a minute so they don't ring the next firm.", loop: [step("Missed", "The line was busy"), step("Text", "Sorry we missed you"), step("Reply", "They send the job"), step("Saved", "Passed to you", "Caught")] },
     ],
   },
   {
@@ -54,7 +55,7 @@ export const PACKAGES = [
     pitch: "Every customer question answered, every job followed up.",
     fn: "care",
     setup: 0,
-    monthly: 259,
+    monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-muddy-customer-care",
     loop: [
       step("A question", "A customer writes on the site"),
@@ -66,6 +67,7 @@ export const PACKAGES = [
       { id: "natter", name: "Natter", role: "Website and WhatsApp chat", line: "Answers questions on the website and WhatsApp, and books inquiries.", loop: [step("Chat", "A question on the site"), step("Natter answers", "Hours and a price"), step("Book", "An inquiry is booked"), step("Passed to you", "Waiting on your yes", "Booked")] },
       { id: "mend", name: "Mend", role: "Support inbox", line: "Drafts replies to complaints, changes and refunds, and holds them for your yes.", loop: [step("Complaint", "A customer is unhappy"), step("Draft", "A careful reply"), step("Your yes", "Nothing is sent yet"), step("Ready", "Waiting to send", "Draft ready")] },
       { id: "follow", name: "Follow", role: "Aftercare", line: "Sends aftercare check-ins and rebooking reminders after a job is done.", loop: [step("Job done", "A week has passed"), step("Check-in", "How did it go?"), step("Rebook", "A reminder drafted"), step("Ready", "Waiting on your yes", "Checked in")] },
+      { id: "lingo", name: "Lingo", role: "Any-language replies", line: "Replies to customers in their own language, and shows you the English before anything goes out.", loop: [step("Message", "Written in Polish"), step("English", "Shown to you"), step("Reply", "Drafted in Polish"), step("Your yes", "Ready to send", "Translated")] },
     ],
   },
   {
@@ -101,7 +103,7 @@ export const PACKAGES = [
     pitch: "Invoices out, money in, books tidy.",
     fn: "paid",
     setup: 0,
-    monthly: 229,
+    monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-accounting",
     loop: [
       step("30 days overdue", "Invoice still open"),
@@ -113,6 +115,7 @@ export const PACKAGES = [
       { id: "bolt", name: "Bolt", role: "Invoice chaser", line: "Sends invoices on completion, then polite reminders at 7, 14 and 30 days overdue.", loop: [step("Overdue", "30 days past terms"), step("Reminder", "Polite, waiting on you"), step("Sent", "You said yes"), step("Paid", "The invoice clears", "Paid")] },
       { id: "coin", name: "Coin", role: "Payments", line: "Adds pay-now links, takes deposits, turns an accepted quote into an invoice, and sends receipts.", loop: [step("Quote accepted", "Ready to invoice"), step("Deposit", "Pay-now link drafted"), step("Receipt", "Held for your yes"), step("Paid", "Receipt ready", "Link ready")] },
       { id: "ledger", name: "Ledger", role: "Books tidy", line: "Matches payments to invoices, files receipts, and has a clean export ready for Xero or QuickBooks at month end.", loop: [step("Payment in", "Matched to the invoice"), step("Receipt", "Filed against the job"), step("Month end", "Export lined up"), step("Ready", "Ready for Xero", "Ready for Xero")] },
+      { id: "sum", name: "Sum", role: "Money snapshot", line: "Sends you one simple page each month: what came in, what is owed, and what bills and tax dates are coming.", loop: [step("Month end", "The numbers are in"), step("In", "Paid this month"), step("Owed", "Still to chase"), step("Snapshot", "One page for you", "Snapshot ready")] },
     ],
   },
   {
@@ -124,7 +127,7 @@ export const PACKAGES = [
     pitch: "A clean inbox, tidy files and one contact list, every week.",
     fn: "tidy",
     setup: 0,
-    monthly: 179,
+    monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-the-cleaner",
     loop: [
       step("Inbox", "A cluttered pile"),
@@ -148,7 +151,7 @@ export const PACKAGES = [
     pitch: "The right person, at the right job, with the right parts.",
     fn: "team",
     setup: 0,
-    monthly: 239,
+    monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-operations",
     loop: [
       step("Saturday", "A cell turns red"),
@@ -160,6 +163,7 @@ export const PACKAGES = [
       { id: "shift", name: "Shift", role: "Staff Rota", line: "Keeps the week's rota, matches it to booked jobs, and drafts a cover message when someone calls in sick.", loop: [step("Rota", "The week, against the jobs"), step("Sick", "Saturday turns red"), step("Cover", "A message drafted"), step("Green", "Someone is on it", "Covered")] },
       { id: "route", name: "Route", role: "Day planner and job sheets", line: "Plans the day's running order and sends each person their jobs, addresses and notes.", loop: [step("Jobs", "Today's list"), step("Order", "A sensible running order"), step("Sheets", "Address and notes"), step("Sent", "Waiting on your yes", "Day planned")] },
       { id: "crate", name: "Crate", role: "Stock and suppliers", line: "Tracks van and shop stock and drafts the supplier order before you run out.", loop: [step("Low stock", "The van is short"), step("Order", "A supplier draft"), step("Your yes", "Nothing is ordered yet"), step("Ready", "Draft order", "Draft order")] },
+      { id: "clock", name: "Clock", role: "Timesheets and job hours", line: "Logs hours against each job and flags any job running over the time you quoted.", loop: [step("Clock in", "On site at 8am"), step("Hours", "Logged to the job"), step("Over", "Past the quoted time"), step("Flag", "Sent to you", "Flagged")] },
     ],
   },
   {
@@ -171,7 +175,7 @@ export const PACKAGES = [
     pitch: "Stay busy in the quiet months without writing a post yourself.",
     fn: "look",
     setup: 0,
-    monthly: 219,
+    monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-marketing",
     loop: [
       step("Photos", "Before and after"),
@@ -183,6 +187,7 @@ export const PACKAGES = [
       { id: "spark", name: "Spark", role: "Social", line: "Drafts the week's posts for approval.", loop: [step("This week", "Jobs worth showing"), step("Drafts", "A short set of posts"), step("Your yes", "Held for approval"), step("Week", "Ready to schedule", "Drafts ready")] },
       { id: "buzz", name: "Buzz", role: "Offers and reminders", line: "Seasonal emails and texts, like boiler service before winter or spring deep-clean slots.", loop: [step("Season", "Winter is coming"), step("Offer", "Boiler service before winter"), step("List", "Past customers due"), step("Draft", "Waiting on your yes", "Draft ready")] },
       { id: "snap", name: "Snap", role: "Job photos", line: "Turns before-and-after photos into posts and a website gallery, with the customer's OK.", loop: [step("Photos", "Before and after"), step("Post", "A gallery draft"), step("Customer OK", "Asked before it goes up"), step("Gallery", "Ready for the site", "Gallery ready")] },
+      { id: "scribe", name: "Scribe", role: "Website articles", line: "Writes short, useful articles for your website from the jobs you do, for you to check before they go live.", loop: [step("Topic", "Common customer question"), step("Draft", "A short article"), step("Your yes", "Checked by you"), step("Live", "Ready for your site", "Article ready")] },
     ],
   },
   {
@@ -194,7 +199,7 @@ export const PACKAGES = [
     pitch: "More five-star reviews and a Google profile that's always right.",
     fn: "look",
     setup: 0,
-    monthly: 199,
+    monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-reputation",
     loop: [
       step("Job done", "The work is finished"),
@@ -205,6 +210,8 @@ export const PACKAGES = [
     bots: [
       { id: "star", name: "Star", role: "Review Replies", line: "Asks for a Google review after each finished job and drafts replies to new reviews. A bad review goes to you first.", loop: [step("Job done", "Time to ask"), step("Request", "A short review ask"), step("5 stars", "A review arrives"), step("Reply", "Drafted for your yes", "Reply drafted")] },
       { id: "pin", name: "Pin", role: "Listings Watch", line: "Checks Google, Bing and Apple for a wrong phone number, address or opening hours, and drafts the fix.", loop: [step("Google", "Hours look wrong"), step("Red", "Hours wrong on Google"), step("Fix", "The right hours drafted"), step("Green", "Ready for you to confirm", "Fix drafted")] },
+      { id: "shine", name: "Shine", role: "Review showcase", line: "Puts your best reviews on your website and turns them into posts, so new customers see them first.", loop: [step("5 stars", "A great review"), step("Pick", "The best lines"), step("Post", "A review card drafted"), step("Your yes", "Ready to share", "Showcased")] },
+      { id: "shield", name: "Shield", role: "Unhappy-customer rescue", line: "Spots an unhappy customer early and drafts a private, careful reply before it turns into a bad review.", loop: [step("Upset", "A cross message"), step("Flag", "Sent to you first"), step("Draft", "A careful private reply"), step("Your yes", "Ready to send", "Handled")] },
     ],
   },
   {
@@ -216,7 +223,7 @@ export const PACKAGES = [
     pitch: "Certificates, renewals and job sheets, never left to the last minute.",
     fn: "tidy",
     setup: 0,
-    monthly: 189,
+    monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-compliance",
     loop: [
       step("Timeline", "Insurance renews in 30 days"),
@@ -227,6 +234,8 @@ export const PACKAGES = [
     bots: [
       { id: "badge", name: "Badge", role: "Certificates and renewals", line: "Tracks Gas Safe, NICEIC or NAPIT, insurance, van MOT, CSCS and PAT, and reminds you 30 days ahead.", loop: [step("Dates", "Insurance, MOT, cards"), step("30 days", "Insurance renews in 30 days"), step("Reminder", "Drafted for you"), step("Renewed", "Ticked off", "Renewed")] },
       { id: "jot", name: "Jot", role: "Job sheets and customer certs", line: "Drafts job sheets and certificate paperwork from your notes, and reminds landlord customers when their annual check is due.", loop: [step("Notes", "From the job"), step("Job sheet", "Drafted for your yes"), step("Landlord", "Annual check due"), step("Repeat", "A reminder ready", "Sheet drafted")] },
+      { id: "guard", name: "Guard", role: "Risk assessments (RAMS)", line: "Drafts the risk assessment and method statement for each job from your notes, ready for you to check and sign.", loop: [step("New job", "Loft conversion"), step("Risks", "Working at height"), step("RAMS", "Drafted from your notes"), step("Sign", "Ready for your yes", "RAMS ready")] },
+      { id: "keep", name: "Keep", role: "Customer data and records", line: "Handles customer data requests, tidies old records on time, and keeps your privacy paperwork up to date.", loop: [step("Request", "Delete my details"), step("Find", "Every record found"), step("Draft", "Reply and deletion list"), step("Your yes", "Done on time", "Handled")] },
     ],
   },
 ];
@@ -237,11 +246,11 @@ export const ALLIN = {
   lead: "muddy",
 who: "The Whole Crew",
   title: "",
-  pitch: "The whole business in one plan. All 9 packages, 27 bots.",
+  pitch: "The whole business in one plan. All 9 packages, 36 AI staff.",
   setup: 1295,
-  monthly: 549,
-  wasMonthly: 2061,
-  saveMonthly: 1512,
+  monthly: 749,
+  wasMonthly: 2511,
+  saveMonthly: 1762,
   checkout: {
     setup: "https://forgottentowns.gumroad.com/l/vora-whole-crew-setup",
     monthly: "https://forgottentowns.gumroad.com/l/vora-whole-crew-monthly",

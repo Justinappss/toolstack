@@ -4,9 +4,9 @@ import { price as local } from "/vora/currency.js";
 const reduce = document.documentElement.classList.contains("reduce");
 // Every package has a one-time set-up fee. The holiday offer waives it until the end date, then it comes back by itself.
 // All-In keeps its own set-up fee (ALLIN.setup) and is not part of the offer.
-const STANDARD_SETUP = 249;
-const OFFER = { name: "Christmas offer", ends: "2027-01-06", endsText: "6 January" };
-const offerOn = () => new Date() <= new Date(`${OFFER.ends}T23:59:59`);
+export const STANDARD_SETUP = 249;
+export const OFFER = { name: "Christmas offer", ends: "2027-01-06", endsText: "6 January" };
+export const offerOn = () => new Date() <= new Date(`${OFFER.ends}T23:59:59`);
 const setupOf = (pkg) => pkg.id === "allin" ? pkg.setup || 0 : offerOn() ? 0 : STANDARD_SETUP;
 const waived = (pkg) => pkg.id !== "allin" && offerOn() ? STANDARD_SETUP : 0;
 const money = (pkg) => setupOf(pkg) ? `${local(setupOf(pkg))} setup + ${local(pkg.monthly)}/month` : `${local(pkg.monthly)}/month`;
@@ -258,7 +258,7 @@ function renderAllIn() {
   const stage = el("div", "allin-stage");
   stage.append(face("allin", "The Whole Crew"));
   const copy = el("div", "allin-copy");
-copy.append(el("p", "allin-kicker", "Best value · all 9 packages · 27 bots"));
+copy.append(el("p", "allin-kicker", `Best value · all 9 packages · ${PACKAGES.reduce((sum, item) => sum + item.bots.length, 0)} AI staff`));
   copy.append(el("h3", "", "All-In: The Whole Crew"));
   copy.append(el("p", "pkg-who", "The Whole Crew"));
   copy.append(el("p", "pkg-pitch", ALLIN.pitch));
@@ -337,6 +337,7 @@ function fillDrawer(id) {
   price.append(el("p", "pkg-price", money(pkg)));
   const drawerOffer = offerLine(pkg);
   if (drawerOffer) price.append(drawerOffer);
+  if (id === "front") price.append(el("p", "pkg-each", "Includes up to 300 call minutes a month."));
   price.append(el("p", "pkg-each", `${staffCount} AI staff · about ${local(Math.round(pkg.monthly / staffCount))} each a month`));
   if (id === "allin") price.append(el("p", "pkg-each", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
   who.append(price);

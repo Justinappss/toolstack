@@ -1,6 +1,6 @@
 import { price as money, localText } from "/vora/currency.js";
 import { PACKAGES, ALLIN } from "/vora/roster.js";
-import { CHECKOUT_IN_POUNDS } from "/vora/market.js";
+import { CHECKOUT_IN_POUNDS, OFFER, STANDARD_SETUP, offerOn } from "/vora/market.js";
 
 // The problem tiles. `hints` light a tile up while someone types; the server does the real matching.
 const PROBLEMS = [
@@ -80,7 +80,8 @@ if (form && field) {
   /* ---- The quote ---- */
 
   const sum = () => (whole ? ALLIN.monthly : picked.reduce((all, id) => all + packOf(id).monthly, 0)) + (custom ? custom.monthly : 0);
-  const setupSum = () => (whole ? ALLIN.setup : 0) + (custom ? custom.setup : 0);
+  const packSetup = () => (whole || offerOn() ? 0 : picked.length * STANDARD_SETUP);
+  const setupSum = () => (whole ? ALLIN.setup : 0) + (custom ? custom.setup : 0) + packSetup();
 
   let counting = 0;
   function countTo(end) {
@@ -120,7 +121,7 @@ if (form && field) {
   function render() {
     const before = new Set([...lines.children].map((row) => row.dataset.key));
     const rows = [];
-    if (whole) rows.push(line("allin", "all-in", "The Whole Crew", "All 9 packages, 27 assistants", ALLIN.monthly, () => openPackage("allin"), () => { whole = false; render(); speakTotal(); focusTiles(); }));
+    if (whole) rows.push(line("allin", "all-in", "The Whole Crew", "All 9 packages, 36 AI staff", ALLIN.monthly, () => openPackage("allin"), () => { whole = false; render(); speakTotal(); focusTiles(); }));
     else picked.forEach((id) => rows.push(line(id, problemOf(id).hand, packOf(id).name, problemOf(id).label, packOf(id).monthly, () => openPackage(id), () => { toggle(id); focusTiles(); })));
     if (custom) rows.push(line("custom", "customer-care", "Built for you", custom.job, custom.monthly, null, () => { custom = null; render(); speakTotal(); focusTiles(); }));
     lines.replaceChildren(...rows);
@@ -129,7 +130,8 @@ if (form && field) {
     const filled = rows.length > 0;
     ticket.classList.toggle("has-lines", filled);
     const once = setupSum();
-    setup.textContent = once ? `Plus ${money(once)} once, to set up` : "No set-up fee";
+    const free = !whole && offerOn() && picked.length ? ` · ${OFFER.name}: no set-up fee` : "";
+    setup.textContent = once ? `Plus ${money(once)} once, to set up${free}` : free ? free.slice(3) : "No set-up fee";
     countTo(sum());
 
     const separate = picked.reduce((all, id) => all + packOf(id).monthly, 0);
