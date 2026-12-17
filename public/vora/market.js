@@ -486,20 +486,51 @@ function fillCart() {
     body.append(el("p", "cart-empty", "Your team is empty. Open a package and tap \"Add to my team\"."));
     return;
   }
+  const glowOf = (id) => {
+    const source = document.querySelector(id === "allin" ? "#allin" : `.pkg[data-id="${id}"]`);
+    return (source && getComputedStyle(source).getPropertyValue("--glow").trim()) || "#5eead4";
+  };
+  const everyone = items.flatMap((pkg) => (pkg.id === "allin" ? PACKAGES : [pkg]).flatMap((item) => item.bots.map((bot) => ({ bot, glow: glowOf(item.id) }))));
+  const hero = el("div", "cart-hero");
+  const stack = el("div", "cart-stack");
+  stack.setAttribute("aria-hidden", "true");
+  everyone.slice(0, 14).forEach(({ bot, glow }, index) => {
+    const mark = el("span", "staff-mark", bot.name[0]);
+    mark.style.setProperty("--glow", glow);
+    mark.style.setProperty("--i", index);
+    stack.append(mark);
+  });
+  if (everyone.length > 14) stack.append(el("span", "staff-mark cart-more", `+${everyone.length - 14}`));
+  hero.append(stack);
+  hero.append(el("p", "cart-hero-big", `${staff} AI staff joining your business`));
+  hero.append(el("p", "cart-hero-small", everyone.length <= 8 ? everyone.map(({ bot }) => bot.name).join(", ") : `Across ${items.reduce((sum, pkg) => sum + (pkg.id === "allin" ? PACKAGES.length : 1), 0)} departments`));
+  body.append(hero);
+
   const list = el("ul", "cart-list");
   items.forEach((pkg) => {
-    const source = document.querySelector(pkg.id === "allin" ? "#allin" : `.pkg[data-id="${pkg.id}"]`);
     const row = el("li", "cart-item");
-    row.style.setProperty("--glow", (source && getComputedStyle(source).getPropertyValue("--glow").trim()) || "#5eead4");
+    row.style.setProperty("--glow", glowOf(pkg.id));
     const pic = face(pkg.id, "");
     pic.classList.add("cart-pic");
     const copy = el("div", "cart-copy");
-    copy.append(el("h3", "", pkg.name), el("p", "", `${staffOf(pkg)} AI staff · ${money(pkg)}`));
+    copy.append(el("h3", "", pkg.name), el("p", "", `Team of ${staffOf(pkg)} · ${money(pkg)}`));
     const remove = el("button", "cart-remove", "Remove");
     remove.type = "button";
     remove.setAttribute("aria-label", `Remove ${pkg.name}`);
     remove.addEventListener("click", () => toggleCrew(pkg.id));
-    row.append(pic, copy, remove);
+    const crew = el("ul", "cart-crew");
+    if (pkg.id === "allin") {
+      PACKAGES.forEach((item) => crew.append(el("li", "cart-dept", `${item.name} · ${item.bots.length}`)));
+    } else {
+      pkg.bots.forEach((bot) => {
+        const li = el("li", "");
+        const mark = el("span", "staff-mark", bot.name[0]);
+        mark.setAttribute("aria-hidden", "true");
+        li.append(mark, el("b", "", bot.name), el("span", "", bot.role));
+        crew.append(li);
+      });
+    }
+    row.append(pic, copy, remove, crew);
     list.append(row);
   });
   body.append(list);
@@ -530,13 +561,23 @@ function fillCart() {
   const pay = el("div", "cart-pay");
   if (CHECKOUT_IN_POUNDS) {
     pay.append(el("h3", "drawer-label", "Check out"));
-    if (items.length > 1 || setup) pay.append(el("p", "cart-help", "Each package is its own membership, so pay for them one at a time. Each opens a secure Gumroad checkout."));
-    const links = el("div", "cart-links");
-    items.forEach((pkg) => cartOffers(pkg).forEach((offer) => {
+    if (items.length > 1 || setup) pay.append(el("p", "cart-help", "Each package is its own monthly membership, so you pay for them one at a time. Each step opens a secure Gumroad checkout."));
+    const links = el("ol", "cart-steps");
+    const offers = items.flatMap((pkg) => cartOffers(pkg).map((offer) => ({ pkg, offer })));
+    offers.forEach(({ pkg, offer }, index) => {
+      const li = el("li", "cart-step");
+      li.style.setProperty("--glow", glowOf(pkg.id));
       const link = cartLink(offer);
-      if (items.length > 1) link.textContent = `${pkg.name} · ${offer.label.replace("Get started", `${local(pkg.monthly)}/mo`)}`;
-      links.append(link);
-    }));
+      link.className = "cart-step-link pkg-buy";
+      link.replaceChildren();
+      const num = el("span", "cart-step-num", offers.length > 1 ? String(index + 1) : "✓");
+      const text = el("span", "cart-step-text");
+      text.append(el("b", "", offers.length > 1 ? `Step ${index + 1} of ${offers.length}: ${pkg.name}` : `Start ${pkg.name}`));
+      text.append(el("span", "", pkg.id === "allin" ? offer.label : `${pkg.bots.map((bot) => bot.name).join(", ")} · ${local(pkg.monthly)}/month`));
+      link.append(num, text, el("span", "cart-step-go", "Pay ›"));
+      li.append(link);
+      links.append(li);
+    });
     pay.append(links);
   }
   const talk = el("a", "btn btn-ghost cart-talk", "Book a call about this team");
