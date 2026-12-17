@@ -1471,3 +1471,50 @@ section.hero.night { display: block; position: relative; min-height: 0; padding:
 @media (prefers-reduced-motion: reduce) { .staff { transition: none; } .staff:hover { transform: none; } }
 .staff-grid > .staff:last-child:nth-child(odd) { grid-column: 1 / -1; }
 @media (max-width: 640px) { .staff-grid > .staff:last-child:nth-child(odd) { grid-column: auto; } }
+
+/* Team cart: bar at the bottom + sheet */
+.crew { bottom: 20px; gap: 12px; padding: 8px 8px 8px 10px; color: #fff; background: rgba(11, 16, 32, 0.94); border: 1px solid rgba(255, 255, 255, 0.16); backdrop-filter: blur(12px); box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 199, 102, 0.12); max-width: calc(100% - 24px); }
+.crew p { display: grid; gap: 1px; font-weight: 600; font-size: 0.86rem; color: #b9c3e2; line-height: 1.25; }
+.crew p b { color: #fff; font-size: 0.95rem; }
+.crew-count { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 50%; background: #ffc766; color: #14203a; font-weight: 800; }
+.crew .crew-view { flex: none; background: #ffc766; border-color: #ffc766; color: #14203a; }
+.crew .crew-view:hover { background: #ffd58a; }
+.crew.bump { animation: crew-bump 0.6s cubic-bezier(0.22, 0.8, 0.24, 1); }
+.crew.bump .crew-count { animation: crew-pop 0.6s ease; }
+@keyframes crew-bump { 0% { transform: translate(-50%, 24px); opacity: 0; } 60% { transform: translate(-50%, -6px); opacity: 1; } 100% { transform: translate(-50%, 0); } }
+@keyframes crew-pop { 40% { transform: scale(1.35); } }
+body.drawer-open .crew { display: none; }
+
+.cart-sheet .drawer-panel { width: min(560px, 100%); }
+.cart-sheet #cart-body { padding: 22px 28px 28px; }
+.cart-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.cart-item { --glow: #5eead4; display: grid; grid-template-columns: 64px 1fr auto; align-items: center; gap: 14px; padding: 10px 14px 10px 10px; border-radius: 20px; background: linear-gradient(180deg, rgba(255, 255, 255, 0.07), rgba(255, 255, 255, 0.025)); border: 1px solid color-mix(in srgb, var(--glow) 35%, rgba(255, 255, 255, 0.1)); }
+.cart-pic.pkg-panel { position: relative; width: 64px; height: 64px; min-height: 0; border-radius: 16px; background: radial-gradient(circle at 50% 56%, color-mix(in srgb, var(--glow) 45%, transparent), transparent 70%), #070b18; }
+.cart-pic .pkg-hand { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 6px; mix-blend-mode: lighten; }
+.cart-pic .pkg-loop { display: none; }
+.cart-copy h3 { margin: 0; color: #fff; font-size: 1.05rem; }
+.cart-copy p { margin: 2px 0 0; color: #b9c3e2; font-size: 0.86rem; }
+.cart-remove { background: none; border: 0; color: #93a0c8; font: inherit; font-size: 0.82rem; text-decoration: underline; cursor: pointer; padding: 6px; }
+.cart-remove:hover { color: #fff; }
+.cart-total { margin-top: 18px; padding: 16px; border-radius: 18px; background: rgba(255, 255, 255, 0.05); border: 1px solid rgba(255, 255, 255, 0.1); }
+.cart-total-label { margin: 0; color: #93a0c8; font-size: 0.78rem; font-weight: 750; letter-spacing: 0.08em; text-transform: uppercase; }
+.cart-total .pkg-price { margin: 2px 0 0; color: #fff; font-size: 1.9rem; font-weight: 700; letter-spacing: -0.03em; }
+.cart-total .pkg-each { color: #b9c3e2; }
+.cart-nudge { margin-top: 12px; padding: 14px 16px; border-radius: 18px; background: linear-gradient(135deg, rgba(255, 179, 71, 0.16), rgba(163, 92, 255, 0.12)); border: 1px solid rgba(255, 199, 102, 0.4); display: grid; gap: 10px; justify-items: start; }
+.cart-nudge p { margin: 0; color: #fff; font-size: 0.92rem; }
+.cart-nudge .btn { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.5); }
+.cart-pay .drawer-label { margin: 26px 0 6px; }
+.cart-help { margin: 8px 0 0; color: #93a0c8; font-size: 0.85rem; }
+.cart-links { display: grid; gap: 8px; margin-top: 12px; }
+.cart-links .pkg-buy { width: 100%; justify-content: center; text-align: center; background: #ffc766; border-color: #ffc766; color: #14203a; }
+.cart-links .pkg-buy .logo-full { display: none; }
+.cart-pay .cart-talk { margin-top: 10px; width: 100%; justify-content: center; text-align: center; background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.4); }
+.cart-empty { color: #b9c3e2; }
+@media (max-width: 640px) {
+  .crew { left: 12px; right: 12px; transform: none; bottom: 12px; }
+  .crew.bump { animation-name: crew-bump-m; }
+  @keyframes crew-bump-m { 0% { transform: translateY(24px); opacity: 0; } 60% { transform: translateY(-6px); opacity: 1; } 100% { transform: none; } }
+  .crew p span { font-size: 0.8rem; }
+  .cart-sheet #cart-body { padding: 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .crew.bump, .crew.bump .crew-count { animation: none; } }

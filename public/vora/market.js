@@ -339,7 +339,11 @@ function fillDrawer(id) {
   if (CHECKOUT_IN_POUNDS) appendCartLinks(actions, pkg);
   const add = el("button", "btn btn-primary", state.crew.includes(id) ? "Remove from my team" : "Add to my team");
   add.type = "button";
-  add.addEventListener("click", () => toggleCrew(id));
+  add.addEventListener("click", () => {
+    const adding = !state.crew.includes(id);
+    toggleCrew(id);
+    if (adding) closeDrawer();
+  });
   const demo = el("a", "btn btn-ghost", "Book a demo call");
   demo.href = "#demo";
   demo.addEventListener("click", closeDrawer);
@@ -371,55 +375,197 @@ function closeDrawer() {
   document.querySelector(`.pkg[data-id="${id}"]`)?.focus();
 }
 
+const CART_KEY = "vora-team";
+
+function saveCrew() {
+  try { localStorage.setItem(CART_KEY, JSON.stringify(state.crew)); } catch {}
+}
+
+function loadCrew() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(CART_KEY) || "[]");
+    state.crew = Array.isArray(saved) ? saved.filter((id) => byId(id)) : [];
+  } catch {
+    state.crew = [];
+  }
+}
+
 function toggleCrew(id) {
+  const adding = !state.crew.includes(id);
   if (id === "allin") {
-    state.crew = state.crew.includes("allin") ? [] : ["allin"];
-  } else if (state.crew.includes(id)) {
+    state.crew = adding ? ["allin"] : [];
+  } else if (!adding) {
     state.crew = state.crew.filter((item) => item !== id);
   } else {
     state.crew = state.crew.filter((item) => item !== "allin");
     state.crew.push(id);
   }
+  saveCrew();
   renderGrid();
   renderAllIn();
-  renderTray();
+  renderTray(adding);
+  if (document.getElementById("cart-sheet")?.hidden === false) fillCart();
   if (state.open) fillDrawer(state.open);
 }
 
-function renderTray() {
+function crewTotals() {
+  const items = state.crew.map(byId).filter(Boolean);
+  const staffOf = (pkg) => pkg.id === "allin" ? PACKAGES.reduce((sum, item) => sum + item.bots.length, 0) : pkg.bots.length;
+  return {
+    items,
+    monthly: items.reduce((sum, pkg) => sum + pkg.monthly, 0),
+    setup: items.reduce((sum, pkg) => sum + (pkg.setup || 0), 0),
+    staff: items.reduce((sum, pkg) => sum + staffOf(pkg), 0),
+    staffOf,
+  };
+}
+
+function renderTray(bump) {
   const tray = document.getElementById("crew");
   if (!tray) return;
-  if (!state.crew.length) {
+  const { items, monthly, staff } = crewTotals();
+  if (!items.length) {
     tray.hidden = true;
     tray.replaceChildren();
     return;
   }
   tray.hidden = false;
   tray.replaceChildren();
-  if (state.crew.includes("allin")) {
-    tray.append(el("p", "", `Your team: All-In · ${local(ALLIN.monthly)}/month`));
-    const clear = el("button", "btn btn-ghost", "Clear");
-    clear.type = "button";
-    clear.addEventListener("click", () => toggleCrew("allin"));
-    tray.append(clear);
+  const count = el("span", "crew-count", String(items.length));
+  count.setAttribute("aria-hidden", "true");
+  const text = el("p", "");
+  const noun = items.length === 1 ? "package" : "packages";
+  text.append(el("b", "", "Your team"), el("span", "", `${items.length} ${noun} · ${staff} AI staff · ${local(monthly)}/month`));
+  const view = el("button", "btn crew-view", "View team ›");
+  view.type = "button";
+  view.addEventListener("click", openCart);
+  tray.append(count, text, view);
+  tray.setAttribute("aria-live", "polite");
+  if (bump && !reduce) {
+    tray.classList.remove("bump");
+    void tray.offsetWidth;
+    tray.classList.add("bump");
+  }
+}
+
+function cartSheet() {
+  let sheet = document.getElementById("cart-sheet");
+  if (sheet) return sheet;
+  sheet = el("div", "drawer cart-sheet");
+  sheet.id = "cart-sheet";
+  sheet.hidden = true;
+  const scrim = el("div", "drawer-scrim");
+  scrim.addEventListener("click", closeCart);
+  const panel = el("div", "drawer-panel");
+  panel.setAttribute("role", "dialog");
+  panel.setAttribute("aria-modal", "true");
+  panel.setAttribute("aria-labelledby", "cart-title");
+  const top = el("div", "drawer-top");
+  const title = el("h2", "", "Your AI team");
+  title.id = "cart-title";
+  const close = el("button", "btn btn-ghost", "Close");
+  close.type = "button";
+  close.id = "cart-close";
+  close.addEventListener("click", closeCart);
+  top.append(title, close);
+  const body = el("div", "");
+  body.id = "cart-body";
+  panel.append(top, body);
+  sheet.append(scrim, panel);
+  document.body.append(sheet);
+  sheet.addEventListener("keydown", (event) => { if (event.key === "Escape") closeCart(); });
+  return sheet;
+}
+
+function fillCart() {
+  const sheet = cartSheet();
+  const body = document.getElementById("cart-body");
+  const { items, monthly, setup, staff, staffOf } = crewTotals();
+  body.replaceChildren();
+  if (!items.length) {
+    body.append(el("p", "cart-empty", "Your team is empty. Open a package and tap \"Add to my team\"."));
     return;
   }
-  const monthly = state.crew.reduce((sum, id) => sum + (byId(id)?.monthly || 0), 0);
-  const noun = state.crew.length === 1 ? "package" : "packages";
-  tray.append(el("p", "", `Your team: ${state.crew.length} ${noun} · ${local(monthly)}/month`));
-  if (state.crew.length >= 3) {
-    tray.append(el("p", "crew-hint", `All-In is cheaper at ${local(ALLIN.monthly)}/month`));
-    const swap = el("button", "btn btn-primary", "Switch");
+  const list = el("ul", "cart-list");
+  items.forEach((pkg) => {
+    const source = document.querySelector(pkg.id === "allin" ? "#allin" : `.pkg[data-id="${pkg.id}"]`);
+    const row = el("li", "cart-item");
+    row.style.setProperty("--glow", (source && getComputedStyle(source).getPropertyValue("--glow").trim()) || "#5eead4");
+    const pic = face(pkg.id, "");
+    pic.classList.add("cart-pic");
+    const copy = el("div", "cart-copy");
+    copy.append(el("h3", "", pkg.name), el("p", "", `${staffOf(pkg)} AI staff · ${money(pkg)}`));
+    const remove = el("button", "cart-remove", "Remove");
+    remove.type = "button";
+    remove.setAttribute("aria-label", `Remove ${pkg.name}`);
+    remove.addEventListener("click", () => toggleCrew(pkg.id));
+    row.append(pic, copy, remove);
+    list.append(row);
+  });
+  body.append(list);
+
+  const total = el("div", "cart-total");
+  total.append(el("p", "cart-total-label", "Total"));
+  total.append(el("p", "pkg-price", `${local(monthly)}/month`));
+  total.append(el("p", "pkg-each", setup ? `Plus ${local(setup)} once, to set up · ${staff} AI staff` : `${staff} AI staff · no set-up fee`));
+  body.append(total);
+
+  if (!state.crew.includes("allin") && monthly > ALLIN.monthly) {
+    const nudge = el("div", "cart-nudge");
+    nudge.append(el("p", "", `All 9 packages cost ${local(ALLIN.monthly)}/month with All-In (plus ${local(ALLIN.setup)} to set up). That's ${local(monthly - ALLIN.monthly)} a month less than this team.`));
+    const swap = el("button", "btn btn-ghost", "Switch to All-In");
     swap.type = "button";
     swap.addEventListener("click", () => {
       state.crew = ["allin"];
+      saveCrew();
       renderGrid();
       renderAllIn();
       renderTray();
-      document.getElementById("allin")?.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
+      fillCart();
     });
-    tray.append(swap);
+    nudge.append(swap);
+    body.append(nudge);
   }
+
+  const pay = el("div", "cart-pay");
+  if (CHECKOUT_IN_POUNDS) {
+    pay.append(el("h3", "drawer-label", "Check out"));
+    if (items.length > 1 || setup) pay.append(el("p", "cart-help", "Each package is its own membership, so pay for them one at a time. Each opens a secure Gumroad checkout."));
+    const links = el("div", "cart-links");
+    items.forEach((pkg) => cartOffers(pkg).forEach((offer) => {
+      const link = cartLink(offer);
+      if (items.length > 1) link.textContent = `${pkg.name} · ${offer.label.replace("Get started", `${local(pkg.monthly)}/mo`)}`;
+      links.append(link);
+    }));
+    pay.append(links);
+  }
+  const talk = el("a", "btn btn-ghost cart-talk", "Book a call about this team");
+  talk.href = "#demo";
+  talk.addEventListener("click", () => {
+    const notes = document.getElementById("notes");
+    if (notes && !notes.value.trim()) notes.value = `I'm interested in: ${items.map((pkg) => pkg.name).join(", ")} (${local(monthly)}/month).`;
+    closeCart();
+  });
+  pay.append(talk);
+  pay.append(el("p", "cart-help", "Nothing goes out without your yes. Set up and looked after by Justin."));
+  body.append(pay);
+  return sheet;
+}
+
+function openCart() {
+  if (state.open) closeDrawer();
+  const sheet = fillCart();
+  sheet.hidden = false;
+  document.body.classList.add("drawer-open");
+  document.getElementById("cart-close")?.focus();
+}
+
+function closeCart() {
+  const sheet = document.getElementById("cart-sheet");
+  if (!sheet || sheet.hidden) return;
+  sheet.hidden = true;
+  document.body.classList.remove("drawer-open");
+  document.querySelector("#crew .crew-view")?.focus();
 }
 
 function bind() {
@@ -568,6 +714,7 @@ function boot() {
     button.setAttribute("aria-pressed", String(index === 0));
     chips.append(button);
   });
+  loadCrew();
   renderGrid();
   renderAllIn();
   renderTray();
