@@ -74,22 +74,6 @@ function el(tag, cls, text) {
   return node;
 }
 
-function panel(agent) {
-  const wrap = el("div", "pkg-panel");
-  const canvas = document.createElement("canvas");
-  canvas.className = "bot-live";
-  canvas.dataset.agent = agent;
-  canvas.dataset.view = "card";
-  canvas.width = 280;
-  canvas.height = 320;
-  canvas.setAttribute("aria-hidden", "true");
-  const loop = el("div", "pkg-loop");
-  loop.hidden = true;
-  loop.append(el("p", "pkg-loop-title"), el("p", "pkg-loop-line"), el("p", "pkg-loop-end"));
-  wrap.append(canvas, loop);
-  return wrap;
-}
-
 const HANDS = {
   front: "front-desk",
   care: "customer-care",
@@ -266,17 +250,38 @@ copy.append(el("p", "allin-kicker", "Best value · all 9 packages · 27 bots"));
   host.classList.toggle("is-in", state.crew.includes("allin"));
 }
 
-function botRow(bot) {
-  const row = el("article", "bot-row");
-  row._steps = bot.loop;
-  row.append(panel(bot.id));
-  const copy = el("div", "bot-copy");
-  copy.append(el("h4", "", bot.name));
-  copy.append(el("p", "pkg-who", bot.role));
-  copy.append(el("p", "", bot.line));
-  row.append(copy);
-  return row;
+function staffCard(bot) {
+  const card = el("article", "staff");
+  const top = el("div", "staff-top");
+  const mark = el("span", "staff-mark", bot.name[0]);
+  mark.setAttribute("aria-hidden", "true");
+  const name = el("div", "");
+  name.append(el("h4", "", bot.name), el("p", "staff-role", bot.role));
+  top.append(mark, name);
+  card.append(top, el("p", "staff-line", bot.line));
+  const steps = el("ol", "staff-steps");
+  steps.setAttribute("aria-label", `How ${bot.name} works`);
+  bot.loop.forEach((item) => {
+    const li = el("li", "");
+    li.append(el("b", "", item.title), el("span", "", item.line));
+    steps.append(li);
+  });
+  card.append(steps);
+  return card;
 }
+
+function staffGrid(bots) {
+  const grid = el("div", "staff-grid");
+  bots.forEach((bot) => grid.append(staffCard(bot)));
+  return grid;
+}
+
+const PROMISES = [
+  "Set up and looked after by Justin",
+  "Uses your business details, so replies sound like you",
+  "Drafts everything. Nothing goes out without your yes",
+  "One monthly price for the whole team",
+];
 
 function fillDrawer(id) {
   const pkg = byId(id);
@@ -287,20 +292,25 @@ function fillDrawer(id) {
   state.open = id;
   title.textContent = pkg.name;
   body.replaceChildren();
+  const source = document.querySelector(id === "allin" ? "#allin" : `.pkg[data-id="${id}"]`);
+  const glow = source ? getComputedStyle(source).getPropertyValue("--glow").trim() : "";
+  drawer.querySelector(".drawer-panel").style.setProperty("--glow", glow || "#5eead4");
+  const staffCount = id === "allin" ? PACKAGES.reduce((sum, item) => sum + item.bots.length, 0) : pkg.bots.length;
+
   const head = el("div", "drawer-head");
-  head.append(panel(pkg.lead));
-  const who = el("div", "");
-  who.append(el("p", "pkg-who", pkg.title ? `${pkg.who} · ${pkg.title}` : pkg.who));
+  head.append(face(id, pkg.who));
+  const who = el("div", "drawer-intro");
+  who.append(el("p", "pkg-team", id === "allin" ? `All 9 packages · ${staffCount} AI staff` : `Team of ${staffCount} · led by ${pkg.who}`));
   who.append(el("p", "pkg-pitch", pkg.pitch));
-  head.append(who);
-  body.append(head);
   const price = el("div", "drawer-price");
   price.append(el("p", "pkg-price", money(pkg)));
-  if (id !== "allin") price.append(el("p", "pkg-each", perStaff(pkg)));
-  price.append(el("p", "note", "Includes set-up and care by Justin"));
-  if (id === "allin") price.append(el("p", "note", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
-  body.append(price);
+  price.append(el("p", "pkg-each", `${staffCount} AI staff · about ${local(Math.round(pkg.monthly / staffCount))} each a month`));
+  if (id === "allin") price.append(el("p", "pkg-each", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
+  who.append(price);
+  head.append(who);
+  body.append(head);
 
+  body.append(el("h3", "drawer-label", id === "allin" ? "Who you get, department by department" : `Who you get: ${staffCount} AI staff`));
   if (id === "allin") {
     const tabs = el("div", "drawer-tabs");
     tabs.setAttribute("role", "tablist");
@@ -317,15 +327,14 @@ function fillDrawer(id) {
       tabs.append(tab);
     });
     body.append(tabs);
-    const current = byId(state.tab);
-    current.bots.forEach((bot) => body.append(botRow(bot)));
+    body.append(staffGrid(byId(state.tab).bots));
   } else {
-    const label = el("h4", "drawer-label", "Bots inside");
-    body.append(label);
-    pkg.bots.forEach((bot) => body.append(botRow(bot)));
+    body.append(staffGrid(pkg.bots));
   }
 
-  body.append(el("p", "trust-line", "Drafts everything. Nothing goes out without your yes."));
+  const promises = el("ul", "drawer-promises");
+  PROMISES.forEach((line) => promises.append(el("li", "", line)));
+  body.append(el("h3", "drawer-label", "Every package includes"), promises);
   const actions = el("div", "drawer-actions");
   if (CHECKOUT_IN_POUNDS) appendCartLinks(actions, pkg);
   const add = el("button", "btn btn-primary", state.crew.includes(id) ? "Remove from my team" : "Add to my team");
@@ -345,9 +354,6 @@ function fillDrawer(id) {
   drawer.hidden = false;
   document.body.classList.add("drawer-open");
   document.getElementById("drawer-close")?.focus();
-  document.dispatchEvent(new Event("vora-scan"));
-  const headPanel = body.querySelector(".drawer-head .pkg-panel");
-  if (headPanel) playOnce(headPanel, pkg.loop);
 }
 
 function openDrawer(id) {
