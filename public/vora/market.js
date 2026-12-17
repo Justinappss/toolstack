@@ -2,7 +2,7 @@ import { ALLIN, CHIPS, PACKAGES, POPULAR, TRADES, byId } from "/vora/roster.js";
 import { price as local } from "/vora/currency.js";
 
 const reduce = document.documentElement.classList.contains("reduce");
-// Every package has a one-time set-up fee. The holiday offer waives it until the end date, then it comes back by itself.
+// Every package has a one-time set-up fee (Gumroad product: setupCheckout in roster.js). The holiday offer waives it until the end date, then it comes back by itself.
 // All-In keeps its own set-up fee (ALLIN.setup) and is not part of the offer.
 export const STANDARD_SETUP = 249;
 export const OFFER = { name: "Christmas offer", ends: "2027-01-06", endsText: "6 January" };
@@ -37,7 +37,11 @@ function cartOffers(pkg) {
   const checkout = pkg && pkg.checkout;
   if (!checkout) return [];
   if (typeof checkout === "string" && setupOf(pkg)) {
-    return [{ href: "#demo", label: "Book a demo call", aria: `Book a demo call about ${pkg.name}` }];
+    if (!pkg.setupCheckout) return [{ href: "#demo", label: "Book a demo call", aria: `Book a demo call about ${pkg.name}` }];
+    return [
+      { href: pkg.setupCheckout, label: `Buy one-time setup · ${local(setupOf(pkg))}`, aria: `Buy ${pkg.name} one-time setup for ${local(setupOf(pkg))}` },
+      { href: checkout, label: `Add membership · ${local(pkg.monthly)}/mo`, aria: `Add ${pkg.name} monthly membership, ${local(pkg.monthly)} a month` },
+    ];
   }
   if (typeof checkout === "string") {
     return [{ href: checkout, label: "Get started", aria: `Get started with ${pkg.name}, ${money(pkg)}` }];
@@ -612,8 +616,10 @@ function fillCart() {
       link.replaceChildren();
       const num = el("span", "cart-step-num", offers.length > 1 ? String(index + 1) : "✓");
       const text = el("span", "cart-step-text");
-      text.append(el("b", "", offers.length > 1 ? `Step ${index + 1} of ${offers.length}: ${pkg.name}` : `Start ${pkg.name}`));
-      text.append(el("span", "", pkg.id === "allin" ? offer.label : `${pkg.bots.map((bot) => bot.name).join(", ")} · ${local(pkg.monthly)}/month`));
+      const isSetup = offer.href === pkg.setupCheckout || offer.href === pkg.checkout?.setup;
+      const part = isSetup ? "set-up" : "monthly plan";
+      text.append(el("b", "", offers.length > 1 ? `Step ${index + 1} of ${offers.length}: ${pkg.name} ${part}` : `Start ${pkg.name}`));
+      text.append(el("span", "", isSetup ? `One-time · ${local(setupOf(pkg))}` : pkg.id === "allin" ? `${local(pkg.monthly)}/month` : `${pkg.bots.map((bot) => bot.name).join(", ")} · ${local(pkg.monthly)}/month`));
       link.append(num, text, el("span", "cart-step-go", "Pay ›"));
       li.append(link);
       links.append(li);

@@ -33,6 +33,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-front-desk",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-front-desk-setup",
     loop: [
       step("7:40pm", "The phone rings after hours"),
       step("Dot answers", "Name, address and the job"),
@@ -57,6 +58,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-muddy-customer-care",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-muddy-customer-care-setup",
     loop: [
       step("A question", "A customer writes on the site"),
       step("Natter answers", "Hours, price, then a booking"),
@@ -81,6 +83,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-sales-team",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-sales-team-setup",
     loop: [
       step("Visit notes", "Notes and photos from the job"),
       step("Priced quote", "Built from your rate card"),
@@ -105,6 +108,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-accounting",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-accounting-setup",
     loop: [
       step("30 days overdue", "Invoice still open"),
       step("Reminder", "A polite note, for your yes"),
@@ -129,6 +133,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-the-cleaner",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-the-cleaner-setup",
     loop: [
       step("Inbox", "A cluttered pile"),
       step("Sorted", "Now, Later and Done"),
@@ -153,6 +158,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-operations",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-operations-setup",
     loop: [
       step("Saturday", "A cell turns red"),
       step("Off sick", "Cover is needed"),
@@ -177,6 +183,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-marketing",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-marketing-setup",
     loop: [
       step("Photos", "Before and after"),
       step("Draft post", "Written for you"),
@@ -201,6 +208,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-reputation",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-reputation-setup",
     loop: [
       step("Job done", "The work is finished"),
       step("Request", "A review ask, for your yes"),
@@ -225,6 +233,7 @@ export const PACKAGES = [
     setup: 0,
     monthly: 279,
     checkout: "https://forgottentowns.gumroad.com/l/vora-compliance",
+    setupCheckout: "https://forgottentowns.gumroad.com/l/vora-compliance-setup",
     loop: [
       step("Timeline", "Insurance renews in 30 days"),
       step("Reminder", "A note, 30 days ahead"),
