@@ -162,6 +162,21 @@ function playOnce(host, steps) {
   }, 1500);
 }
 
+const perStaff = (pkg) => `${pkg.bots.length} AI staff in one package · about ${local(Math.round(pkg.monthly / pkg.bots.length))} each a month`;
+
+function roster(pkg) {
+  const list = el("ul", "pkg-roster");
+  list.setAttribute("aria-label", `${pkg.bots.length} AI staff included`);
+  pkg.bots.forEach((bot) => {
+    const row = el("li", "");
+    const badge = el("span", "pkg-roster-mark", bot.name[0]);
+    badge.setAttribute("aria-hidden", "true");
+    row.append(badge, el("strong", "", bot.name), el("span", "", bot.role));
+    list.append(row);
+  });
+  return list;
+}
+
 function card(pkg) {
   const article = el("article", "pkg");
   article.dataset.id = pkg.id;
@@ -169,13 +184,12 @@ function card(pkg) {
   article.append(face(pkg.id, pkg.who));
   if (pkg.id === "front") article.append(el("span", "pkg-start", "Start here"));
   const body = el("div", "pkg-body");
+  body.append(el("p", "pkg-team", `Team of ${pkg.bots.length} · led by ${pkg.who}`));
   body.append(el("h3", "pkg-name", pkg.name));
-  body.append(el("p", "pkg-who", `${pkg.who} · ${pkg.title}`));
   body.append(el("p", "pkg-pitch", pkg.pitch));
-  const chips = el("ul", "pkg-bots");
-  pkg.bots.forEach((bot) => chips.append(el("li", "", bot.name)));
-  body.append(chips);
+  body.append(roster(pkg));
   body.append(el("p", "pkg-price", money(pkg)));
+  body.append(el("p", "pkg-each", perStaff(pkg)));
   const actions = el("div", "pkg-actions");
   appendCartLinks(actions, pkg);
   const open = el("button", "pkg-open", "Open ›");
@@ -237,6 +251,8 @@ copy.append(el("p", "allin-kicker", "Best value · all 9 packages · 27 bots"));
   const was = el("s", "", `${local(ALLIN.wasMonthly)}/month`);
   prices.append(was, document.createTextNode(`  ${local(ALLIN.setup)} setup + ${local(ALLIN.monthly)}/month`));
   copy.append(prices);
+  const staff = PACKAGES.reduce((sum, item) => sum + item.bots.length, 0);
+  copy.append(el("p", "pkg-each", `${staff} AI staff · about ${local(Math.round(ALLIN.monthly / staff))} each a month`));
   copy.append(el("p", "note", `You save ${local(ALLIN.saveMonthly)} a month versus buying the packages separately.`));
   copy.append(el("p", "note", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
   const actions = el("div", "pkg-actions");
@@ -280,6 +296,7 @@ function fillDrawer(id) {
   body.append(head);
   const price = el("div", "drawer-price");
   price.append(el("p", "pkg-price", money(pkg)));
+  if (id !== "allin") price.append(el("p", "pkg-each", perStaff(pkg)));
   price.append(el("p", "note", "Includes set-up and care by Justin"));
   if (id === "allin") price.append(el("p", "note", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
   body.append(price);
