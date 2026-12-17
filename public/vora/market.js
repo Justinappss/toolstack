@@ -4,15 +4,14 @@ import { price as local } from "/vora/currency.js";
 const reduce = document.documentElement.classList.contains("reduce");
 const money = (pkg) => pkg.setup ? `${local(pkg.setup)} setup + ${local(pkg.monthly)}/month` : `${local(pkg.monthly)}/month`;
 
-// Gumroad still charges in US dollars. Set this to true once all 11 products are priced in GBP,
-// and the buy buttons come back. Until then people book a demo instead.
-const CHECKOUT_IN_POUNDS = false;
+// All 11 Gumroad products charge in pounds (checked 17 Dec 2026). Set false to swap buying for demo calls.
+export const CHECKOUT_IN_POUNDS = true;
 
 function cartOffers(pkg) {
   const checkout = pkg && pkg.checkout;
   if (!checkout) return [];
   if (typeof checkout === "string") {
-    return [{ href: checkout, label: "Add to cart", aria: `Add ${pkg.name} to cart, ${money(pkg)}` }];
+    return [{ href: checkout, label: "Get started", aria: `Get started with ${pkg.name}, ${money(pkg)}` }];
   }
   const offers = [];
   if (checkout.setup) {
@@ -48,6 +47,11 @@ function appendCartLinks(parent, pkg) {
     return;
   }
   cartOffers(pkg).forEach((offer) => parent.append(cartLink(offer)));
+  if (parent.classList.contains("drawer-actions")) return; // the panel has its own demo button
+  const talk = el("a", "pkg-talk", "Got a question? Talk to us");
+  talk.href = "#demo";
+  talk.addEventListener("click", (event) => event.stopPropagation());
+  parent.append(talk);
 }
 
 const LEAD = 3;

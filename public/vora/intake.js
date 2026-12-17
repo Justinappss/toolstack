@@ -1,5 +1,6 @@
 import { price as money, localText } from "/vora/currency.js";
 import { PACKAGES, ALLIN } from "/vora/roster.js";
+import { CHECKOUT_IN_POUNDS } from "/vora/market.js";
 
 // The problem tiles. `hints` light a tile up while someone types; the server does the real matching.
 const PROBLEMS = [
@@ -32,6 +33,7 @@ if (form && field) {
   const offer = $("mud-offer");
   const talk = $("mud-ask");
   const reset = $("mud-reset");
+  const buy = $("mud-buy");
   const still = document.documentElement.classList.contains("reduce") || window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   const picked = []; // package ids, in the order they were tapped
@@ -140,6 +142,14 @@ if (form && field) {
       tile.setAttribute("aria-pressed", String(on));
     });
     reset.hidden = !filled && !turns.length;
+
+    // One package: buy it here. The Whole Crew is two purchases, so open its panel. Anything else: talk to us.
+    const one = !whole && !custom && picked.length === 1 ? packOf(picked[0]) : null;
+    buy.hidden = !CHECKOUT_IN_POUNDS || !(one || (whole && !custom));
+    if (one) { buy.href = one.checkout; buy.textContent = `Get started with ${one.name}`; }
+    else if (whole) { buy.href = "#pricing"; buy.textContent = "Get started with the Whole Crew"; }
+    talk.classList.toggle("is-quiet", !buy.hidden);
+    talk.textContent = buy.hidden ? "Talk to us about this" : "Got a question? Talk to us";
   }
 
   // The button that was just pressed has gone, so put keyboard users somewhere sensible.
@@ -206,6 +216,12 @@ if (form && field) {
   });
 
   $("mud-switch").addEventListener("click", () => { takeWhole(); talk.focus({ preventScroll: true }); });
+
+  buy.addEventListener("click", (event) => {
+    if (!whole) return;
+    event.preventDefault();
+    openPackage("allin");
+  });
 
   talk.addEventListener("click", () => {
     const notes = $("notes");
