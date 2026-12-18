@@ -42,6 +42,7 @@ const nextConfig: NextConfig = {
         { source: "/vora/trades", destination: "/vora/trades/index.html" },
         { source: "/vora/beauty", destination: "/vora/beauty/index.html" },
         { source: "/vora/dental", destination: "/vora/dental/index.html" },
+        { source: "/jingles", destination: "/jingles/index.html" },
         {
           source: "/sweet-motion/:path*",
           destination: "https://melodic-cobbler-ac348f.netlify.app/sweet-motion/:path*",
@@ -67,6 +68,7 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       { source: "/vora/index.html", destination: "/vora", permanent: true },
+      { source: "/jingles/index.html", destination: "/jingles", permanent: true },
     ];
   },
   async headers() {

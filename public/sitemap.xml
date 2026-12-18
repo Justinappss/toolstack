@@ -53,6 +53,14 @@
     <priority>0.3</priority>
   </url>
 
+  <!-- Jingles -->
+  <url>
+    <loc>https://toolstack.tech/jingles</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
   <!-- Category pages -->
   <url>
     <loc>https://toolstack.tech/tools/category/ai</loc>
