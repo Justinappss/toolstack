@@ -270,7 +270,7 @@
       </a>
       <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="main" id="nav" aria-label="Main">
-        <a href="#how">How It Works</a>
+        <a href="#features">How It Works</a>
         <a href="#pricing">Packages</a>
         <a href="#team">Your AI Team</a>
         <a href="#features">Features</a>
@@ -502,8 +502,8 @@
         <p class="pkg-more"><button class="btn btn-ghost" id="pkg-more" type="button" aria-expanded="false" aria-controls="pkg-grid">See all 9 packages</button></p>
         <p id="pkg-empty" hidden>No packages in this filter.</p>
         <article class="allin" id="allin"></article>
-        <div class="quote-block" id="custom-quote">
-          <h2>Need something that isn't on the list?</h2>
+        <details class="quote-block" id="custom-quote">
+          <summary><h2>Need something that isn't on the list?</h2><span class="quote-open">Describe it</span></summary>
           <p>Describe the job. <span data-price>Custom builds are quoted per job, with a £100 a month usage minimum.</span> You'll see a proposal here straight away, and we get a copy so we can follow up by email. <a href="/vora/privacy">Privacy notice</a>.</p>
           <form id="quote-form" class="quote-form">
             <div class="f2">
@@ -515,7 +515,7 @@
             <button class="btn btn-primary" type="submit">See a proposal</button>
           </form>
           <div id="quote-result"></div>
-        </div>
+        </details>
       </div>
     </section>
     <div class="drawer" id="pkg-drawer" hidden>
@@ -753,20 +753,6 @@
       </div>
     </section>
 
-    <section>
-      <div class="wrap center">
-        <p class="eyebrow">What you notice</p>
-        <h2>What keeps moving while you are on a job?</h2>
-        <div class="grid g3 caps" style="margin-top:36px">
-          <article class="card cap reveal"><h3>Calls answered</h3><p>Someone picks up, takes the details and passes them to you, even when you are on a job.</p></article>
-          <article class="card cap reveal"><h3>Quotes sent</h3><p>Open quotes get a follow-up, so a possible job does not go quiet by accident.</p></article>
-          <article class="card cap reveal"><h3>Bookings made</h3><p>Requests land in the diary, with a reminder before the visit.</p></article>
-          <article class="card cap reveal"><h3>Admin done</h3><p>Routine notes, invoices and messages are organised so you are not catching up at night.</p></article>
-        </div>
-        <p class="note" style="margin-top:18px">You still approve anything important before it goes out. Exact capabilities are confirmed on your demo.</p>
-      </div>
-    </section>
-
     <section id="features" style="background:var(--cream)">
       <div class="wrap center">
         <p class="eyebrow">The work</p>
@@ -839,37 +825,11 @@
       </div>
     </section>
 
-    <section>
-      <div class="wrap center">
-        <p class="eyebrow">Your week</p>
-        <h2>What does the team do while you are on the job?</h2>
-        <p class="lede">The point is simple. Customers get an answer, quotes leave the building, and the diary stays full, without you doing it after hours.</p>
-        <div class="grid g4" style="margin-top:28px;text-align:left">
-          <article class="card cap reveal"><h3>Answer the phone</h3><p>New callers are greeted and their details are written down.</p></article>
-          <article class="card cap reveal"><h3>Send the quote</h3><p>A quiet quote gets a nudge before the customer goes elsewhere.</p></article>
-          <article class="card cap reveal"><h3>Fill the diary</h3><p>A request becomes a booking, with a reminder attached.</p></article>
-          <article class="card cap reveal"><h3>Clear the admin</h3><p>Invoices, notes and follow-ups stop sitting in a pile.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="band" id="how">
-      <div class="wrap center">
-        <p class="eyebrow">How it works</p>
-        <h2>How is the team set up?</h2>
-        <div class="steps" style="margin-top:36px">
-          <article class="step reveal"><div class="n">1</div><h3>Tell us about your business.</h3><p>We learn how your business works and which tasks you would like help with.</p></article>
-          <article class="step reveal"><div class="n">2</div><h3>Build your AI team.</h3><p>Choose the agents that suit your business and configure them around your requirements.</p></article>
-          <article class="step reveal"><div class="n">3</div><h3>Let your team help.</h3><p>Use your AI agents to assist with everyday business tasks and save time.</p></article>
-        </div>
-      </div>
-    </section>
-
 <section class="band demo" id="demo">
       <div class="wrap demo-grid">
         <div class="demo-pitch">
           <p class="eyebrow">Early access</p>
-          <h2>Book A Free Demo Call.</h2>
+          <h2>Book a free demo call</h2>
           <p class="lede">Tell us about your business and we'll call you to talk through the calls, quotes and bookings you want handled. Nothing is set up until you say yes.</p>
           <ol class="demo-steps">
             <li><span class="demo-num">1</span><div><strong>Tell us about your business</strong><p>About a minute. Name, contact details and what's eating your time.</p></div></li>

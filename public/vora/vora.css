@@ -1616,3 +1616,13 @@ html.reduce .calc-dots i, html.reduce .calc-bars i { animation: none; transition
 .more-trades { margin-top: 24px; color: var(--muted); }
 html.reduce .fit-card, html.reduce .fit-card img { transition: none; }
 @media (max-width: 860px) { .fit-grid { grid-template-columns: 1fr; } }
+
+/* Custom-build form folded behind one line */
+details.quote-block > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+details.quote-block > summary::-webkit-details-marker { display: none; }
+details.quote-block > summary h2 { margin: 0; }
+.quote-open { flex: none; font-weight: 750; font-size: 0.9rem; border: 1px solid currentColor; border-radius: 999px; padding: 8px 16px; }
+.quote-open::after { content: " +"; }
+details.quote-block[open] .quote-open::after { content: " −"; }
+details.quote-block[open] > summary { margin-bottom: 12px; }
+details.quote-block:not([open]) { padding-top: 22px; padding-bottom: 22px; }
