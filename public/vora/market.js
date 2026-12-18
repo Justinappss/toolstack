@@ -236,6 +236,9 @@ function renderGrid() {
   list.sort((a, b) => {
     if (state.sort === "price") return a.monthly - b.monthly || a.name.localeCompare(b.name);
     if (state.sort === "bots") return a.bots.length - b.bots.length || a.name.localeCompare(b.name);
+    // Trade landing pages can put one package first (<body data-first="front">).
+    const first = document.body.dataset.first;
+    if (first && (a.id === first || b.id === first)) return a.id === first ? -1 : 1;
     return order.indexOf(a.id) - order.indexOf(b.id);
   });
   grid.replaceChildren();
@@ -801,6 +804,12 @@ function boot() {
     button.setAttribute("aria-pressed", String(index === 0));
     chips.append(button);
   });
+  // Trade landing pages open with their trade already picked (<body data-trade="trades">).
+  const preset = document.body.dataset.trade;
+  if (TRADES[preset]) {
+    state.trade = preset;
+    ["trade", "sheet-trade"].forEach((id) => { const node = document.getElementById(id); if (node) node.value = preset; });
+  }
   loadCrew();
   renderOffer();
   renderGrid();

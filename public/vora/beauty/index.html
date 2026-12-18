@@ -3,25 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AI receptionist for UK salons and beauty | VORA</title>
-  <meta name="description" content="VORA is an AI receptionist for UK salons and beauty businesses. It answers calls, gathers bookings, and drafts review asks and posts for your yes.">
+  <title>AI receptionist for UK salons and beauty businesses | VORA</title>
+  <meta name="description" content="VORA is an AI receptionist for UK salons, barbers and beauty businesses. It takes the calls you miss mid-appointment, gathers bookings and drafts reminders for your yes.">
   <link rel="canonical" href="https://toolstack.tech/vora/beauty">
+  <link rel="preload" as="image" href="/vora/hero/night.webp" media="(min-width: 901px)" fetchpriority="high">
+  <link rel="preload" as="image" href="/vora/hero/night-phone.webp" media="(max-width: 900px)" fetchpriority="high">
   <link rel="icon" href="/vora/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/vora/apple-touch-icon.png">
   <meta name="theme-color" content="#0b1b33">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="VORA">
   <meta property="og:url" content="https://toolstack.tech/vora/beauty">
-  <meta property="og:title" content="AI receptionist for UK salons and beauty | VORA">
-  <meta property="og:description" content="VORA is an AI receptionist for UK salons and beauty businesses. It answers calls, gathers bookings, and drafts review asks and posts for your yes.">
+  <meta property="og:title" content="AI receptionist for UK salons and beauty businesses | VORA">
+  <meta property="og:description" content="VORA is an AI receptionist for UK salons, barbers and beauty businesses. It takes the calls you miss mid-appointment, gathers bookings and drafts reminders for your yes.">
   <meta property="og:image" content="https://toolstack.tech/vora/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="VORA: an AI team for service businesses. Meet your new AI team.">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI receptionist for UK salons and beauty | VORA">
-  <meta name="twitter:description" content="VORA is an AI receptionist for UK salons and beauty businesses. It answers calls, gathers bookings, and drafts review asks and posts for your yes.">
+  <meta name="twitter:title" content="AI receptionist for UK salons and beauty businesses | VORA">
+  <meta name="twitter:description" content="VORA is an AI receptionist for UK salons, barbers and beauty businesses. It takes the calls you miss mid-appointment, gathers bookings and drafts reminders for your yes.">
   <meta name="twitter:image" content="https://toolstack.tech/vora/og.png">
+  <meta name="twitter:image:alt" content="VORA: an AI team for service businesses. Meet your new AI team.">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -30,8 +33,8 @@
       "@type": "WebPage",
       "@id": "https://toolstack.tech/vora/beauty#webpage",
       "url": "https://toolstack.tech/vora/beauty",
-      "name": "AI receptionist for UK salons and beauty | VORA",
-      "description": "VORA is an AI receptionist for UK salons and beauty businesses. It answers calls, gathers bookings, and drafts review asks and posts for your yes.",
+      "name": "AI receptionist for UK salons and beauty businesses | VORA",
+      "description": "VORA is an AI receptionist for UK salons, barbers and beauty businesses. It takes the calls you miss mid-appointment, gathers bookings and drafts reminders for your yes.",
       "inLanguage": "en-GB",
       "isPartOf": {
         "@id": "https://toolstack.tech/vora#org"
@@ -78,10 +81,10 @@
     {
       "@type": "Service",
       "@id": "https://toolstack.tech/vora/beauty#service",
-      "name": "VORA for salons and beauty businesses",
+      "name": "VORA for beauty",
       "serviceType": "AI receptionist for service businesses",
       "url": "https://toolstack.tech/vora/beauty",
-      "description": "An AI receptionist and AI team for UK salons and beauty businesses. Calls, missed calls, bookings, review asks and social drafts. Nothing goes out without your yes.",
+      "description": "VORA is an AI receptionist for UK salons, barbers and beauty businesses. It takes the calls you miss mid-appointment, gathers bookings and drafts reminders for your yes.",
       "areaServed": {
         "@type": "Country",
         "name": "United Kingdom"
@@ -91,7 +94,13 @@
       },
       "audience": {
         "@type": "BusinessAudience",
-        "audienceType": "Salons and beauty businesses in the United Kingdom"
+        "audienceType": "Salons, barbers and beauty businesses in the United Kingdom"
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "279",
+        "priceCurrency": "GBP",
+        "description": "Front Desk: 4 AI staff, £279 a month"
       }
     },
     {
@@ -100,26 +109,26 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Can VORA take a booking while I am with a client?",
+          "name": "Can it take bookings for different treatments?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dot answers the call, takes the details, and Tick gathers the appointment request. You approve what goes out."
+            "text": "Yes. You give us your treatment list, times and prices, and Dot gathers the request with the right details."
           }
         },
         {
           "@type": "Question",
-          "name": "Can it reply on WhatsApp?",
+          "name": "What about no-shows?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Pip answers the usual questions on WhatsApp, web chat and email, in your words, and holds the reply until you say yes."
+            "text": "Tick drafts a reminder before every visit and offers a no-show two new slots. Nothing is sent until you say yes."
           }
         },
         {
           "@type": "Question",
-          "name": "Can it ask for a review?",
+          "name": "Do I have to change my phone number?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Star asks for a Google review after a finished visit and drafts the reply. A bad review goes to you first."
+            "text": "No. You keep your number and send the calls you miss to Dot, so customers ring the same number as always."
           }
         },
         {
@@ -127,7 +136,15 @@
           "name": "Do I approve what goes out?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every bot drafts, and nothing is sent, posted or paid without your yes."
+            "text": "Yes. Every bot drafts its work for you to check. Nothing is sent, posted or paid without your yes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Every package is 4 AI staff for £279 a month, plus £249 to set up (free until 6 January). Front Desk, with Dot on the phone, is where most owners start. All-In is the whole team for £749 a month."
           }
         }
       ]
@@ -135,60 +152,378 @@
   ]
 }
   </script>
+  <style>.js .reveal{opacity:0}.js .reveal.in{opacity:1}@media (prefers-reduced-motion:reduce){.js .reveal{opacity:1}}</style>
+  <link rel="preload" as="font" type="font/woff2" href="/vora/fonts/manrope.woff2" crossorigin>
   <link rel="stylesheet" href="/vora/vora.css">
+  <script>document.documentElement.classList.add("js");if(matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("reduce");</script>
 </head>
-<body>
+<body data-trade="salons" data-first="front">
+  <div class="progress" aria-hidden="true"></div>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site">
     <div class="bar">
-      <a href="/vora">
-        <span class="logo" aria-label="VORA"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="11" fill="#0b1b33"/><path d="M7 10l8.5 15a1.7 1.7 0 0 0 3 0L27 10" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="9" r="2.4" fill="#fbbf24"/></svg><b>VORA</b></span>
+      <a href="#top" aria-label="VORA home">
+        <span class="logo">
+          <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="11" fill="#0b1b33"/><path d="M7 10l8.5 15a1.7 1.7 0 0 0 3 0L27 10" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="9" r="2.4" fill="#fbbf24"/></svg>
+          <b>VORA</b>
+        </span>
       </a>
-      <a class="btn btn-ghost" href="/vora">Back to VORA</a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="main" id="nav" aria-label="Main">
+        <a href="#calc">Calculator</a>
+        <a href="#fit">How it helps</a>
+        <a href="#pricing">Packages</a>
+        <a href="#answers">Questions</a>
+        <a href="/vora">All of VORA</a>
+        <a class="btn btn-primary" href="#demo">Request a demo</a>
+      </nav>
     </div>
   </header>
+
+  <svg class="sprite" aria-hidden="true" width="0" height="0" style="position:absolute">
+    <symbol id="bot-dot" viewBox="0 0 160 184"><ellipse cx="80" cy="176" rx="36" ry="6" fill="#0b1b33" opacity=".12"/><rect x="48" y="104" width="64" height="58" rx="28" fill="#14b8a6"/><rect x="62" y="124" width="36" height="16" rx="8" fill="#fff"/><circle cx="73" cy="132" r="2.6" fill="#14b8a6"/><circle cx="80" cy="132" r="2.6" fill="#14b8a6" opacity=".55"/><circle cx="87" cy="132" r="2.6" fill="#14b8a6" opacity=".3"/><rect x="28" y="116" width="22" height="12" rx="6" fill="#0f766e"/><rect x="110" y="116" width="22" height="12" rx="6" fill="#0f766e"/><rect x="26" y="26" width="108" height="80" rx="36" fill="#14b8a6"/><ellipse cx="62" cy="44" rx="26" ry="12" fill="#fff" opacity=".28"/><rect x="38" y="40" width="84" height="52" rx="24" fill="#0b1b33"/><ellipse cx="64" cy="66" rx="7" ry="8" fill="#fff"/><ellipse cx="96" cy="66" rx="7" ry="8" fill="#fff"/><circle cx="66" cy="66" r="2.6" fill="#0b1b33"/><circle cx="98" cy="66" r="2.6" fill="#0b1b33"/><path d="M70 80q10 7 20 0" fill="none" stroke="#5eead4" stroke-width="4" stroke-linecap="round"/><line x1="80" y1="26" x2="80" y2="10" stroke="#0b1b33" stroke-width="4" stroke-linecap="round"/><circle cx="80" cy="8" r="6" fill="#5eead4" stroke="#0b1b33" stroke-width="3"/><path d="M36 70v-8a44 44 0 0 1 88 0v8" fill="none" stroke="#0b1b33" stroke-width="5"/><rect x="26" y="62" width="14" height="20" rx="6" fill="#0b1b33"/><rect x="120" y="62" width="14" height="20" rx="6" fill="#0b1b33"/></symbol>
+    <symbol id="bot-pip" viewBox="0 0 160 184"><ellipse cx="80" cy="176" rx="36" ry="6" fill="#0b1b33" opacity=".12"/><rect x="48" y="104" width="64" height="58" rx="28" fill="#3b82f6"/><rect x="62" y="124" width="36" height="16" rx="8" fill="#fff"/><circle cx="73" cy="132" r="2.6" fill="#3b82f6"/><circle cx="80" cy="132" r="2.6" fill="#3b82f6" opacity=".55"/><circle cx="87" cy="132" r="2.6" fill="#3b82f6" opacity=".3"/><rect x="28" y="116" width="22" height="12" rx="6" fill="#1d4ed8"/><rect x="110" y="116" width="22" height="12" rx="6" fill="#1d4ed8"/><rect x="26" y="26" width="108" height="80" rx="36" fill="#3b82f6"/><ellipse cx="62" cy="44" rx="26" ry="12" fill="#fff" opacity=".28"/><rect x="38" y="40" width="84" height="52" rx="24" fill="#0b1b33"/><ellipse cx="64" cy="66" rx="7" ry="8" fill="#fff"/><ellipse cx="96" cy="66" rx="7" ry="8" fill="#fff"/><circle cx="66" cy="66" r="2.6" fill="#0b1b33"/><circle cx="98" cy="66" r="2.6" fill="#0b1b33"/><path d="M70 80q10 7 20 0" fill="none" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/><line x1="80" y1="26" x2="80" y2="10" stroke="#0b1b33" stroke-width="4" stroke-linecap="round"/><circle cx="80" cy="8" r="6" fill="#93c5fd" stroke="#0b1b33" stroke-width="3"/><circle cx="124" cy="118" r="16" fill="#fff"/><path d="M118 114a6 6 0 1 1 8 6v3" stroke="#3b82f6" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="126" cy="128" r="1.8" fill="#3b82f6"/></symbol>
+    <symbol id="bot-tally" viewBox="0 0 160 184"><ellipse cx="80" cy="176" rx="36" ry="6" fill="#0b1b33" opacity=".12"/><rect x="48" y="104" width="64" height="58" rx="28" fill="#f59e0b"/><rect x="62" y="124" width="36" height="16" rx="8" fill="#fff"/><circle cx="73" cy="132" r="2.6" fill="#f59e0b"/><circle cx="80" cy="132" r="2.6" fill="#f59e0b" opacity=".55"/><circle cx="87" cy="132" r="2.6" fill="#f59e0b" opacity=".3"/><rect x="28" y="116" width="22" height="12" rx="6" fill="#b45309"/><rect x="110" y="116" width="22" height="12" rx="6" fill="#b45309"/><rect x="26" y="26" width="108" height="80" rx="36" fill="#f59e0b"/><ellipse cx="62" cy="44" rx="26" ry="12" fill="#fff" opacity=".28"/><rect x="38" y="40" width="84" height="52" rx="24" fill="#0b1b33"/><ellipse cx="64" cy="66" rx="7" ry="8" fill="#fff"/><ellipse cx="96" cy="66" rx="7" ry="8" fill="#fff"/><circle cx="66" cy="66" r="2.6" fill="#0b1b33"/><circle cx="98" cy="66" r="2.6" fill="#0b1b33"/><path d="M70 80q10 7 20 0" fill="none" stroke="#fcd34d" stroke-width="4" stroke-linecap="round"/><line x1="80" y1="26" x2="80" y2="10" stroke="#0b1b33" stroke-width="4" stroke-linecap="round"/><circle cx="80" cy="8" r="6" fill="#fcd34d" stroke="#0b1b33" stroke-width="3"/><rect x="108" y="112" width="34" height="42" rx="5" fill="#fff" transform="rotate(8 125 133)"/><path d="M116 126h18M116 134h18M116 142h12" stroke="#f59e0b" stroke-width="3" stroke-linecap="round" transform="rotate(8 125 133)"/></symbol>
+    <symbol id="bot-tick" viewBox="0 0 160 184"><ellipse cx="80" cy="176" rx="36" ry="6" fill="#0b1b33" opacity=".12"/><rect x="48" y="104" width="64" height="58" rx="28" fill="#8b5cf6"/><rect x="62" y="124" width="36" height="16" rx="8" fill="#fff"/><circle cx="73" cy="132" r="2.6" fill="#8b5cf6"/><circle cx="80" cy="132" r="2.6" fill="#8b5cf6" opacity=".55"/><circle cx="87" cy="132" r="2.6" fill="#8b5cf6" opacity=".3"/><rect x="28" y="116" width="22" height="12" rx="6" fill="#6d28d9"/><rect x="110" y="116" width="22" height="12" rx="6" fill="#6d28d9"/><rect x="26" y="26" width="108" height="80" rx="36" fill="#8b5cf6"/><ellipse cx="62" cy="44" rx="26" ry="12" fill="#fff" opacity=".28"/><rect x="38" y="40" width="84" height="52" rx="24" fill="#0b1b33"/><ellipse cx="64" cy="66" rx="7" ry="8" fill="#fff"/><ellipse cx="96" cy="66" rx="7" ry="8" fill="#fff"/><circle cx="66" cy="66" r="2.6" fill="#0b1b33"/><circle cx="98" cy="66" r="2.6" fill="#0b1b33"/><path d="M70 80q10 7 20 0" fill="none" stroke="#c4b5fd" stroke-width="4" stroke-linecap="round"/><line x1="80" y1="26" x2="80" y2="10" stroke="#0b1b33" stroke-width="4" stroke-linecap="round"/><circle cx="80" cy="8" r="6" fill="#c4b5fd" stroke="#0b1b33" stroke-width="3"/><rect x="108" y="114" width="36" height="36" rx="6" fill="#fff"/><rect x="108" y="114" width="36" height="10" rx="5" fill="#8b5cf6"/><path d="M118 136l5 5 9-10" fill="none" stroke="#8b5cf6" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="bot-spark" viewBox="0 0 160 184"><ellipse cx="80" cy="176" rx="36" ry="6" fill="#0b1b33" opacity=".12"/><rect x="48" y="104" width="64" height="58" rx="28" fill="#ec4899"/><rect x="62" y="124" width="36" height="16" rx="8" fill="#fff"/><circle cx="73" cy="132" r="2.6" fill="#ec4899"/><circle cx="80" cy="132" r="2.6" fill="#ec4899" opacity=".55"/><circle cx="87" cy="132" r="2.6" fill="#ec4899" opacity=".3"/><rect x="28" y="116" width="22" height="12" rx="6" fill="#be185d"/><rect x="110" y="116" width="22" height="12" rx="6" fill="#be185d"/><rect x="26" y="26" width="108" height="80" rx="36" fill="#ec4899"/><ellipse cx="62" cy="44" rx="26" ry="12" fill="#fff" opacity=".28"/><rect x="38" y="40" width="84" height="52" rx="24" fill="#0b1b33"/><ellipse cx="64" cy="66" rx="7" ry="8" fill="#fff"/><ellipse cx="96" cy="66" rx="7" ry="8" fill="#fff"/><circle cx="66" cy="66" r="2.6" fill="#0b1b33"/><circle cx="98" cy="66" r="2.6" fill="#0b1b33"/><path d="M70 80q10 7 20 0" fill="none" stroke="#f9a8d4" stroke-width="4" stroke-linecap="round"/><line x1="80" y1="26" x2="80" y2="10" stroke="#0b1b33" stroke-width="4" stroke-linecap="round"/><circle cx="80" cy="8" r="6" fill="#f9a8d4" stroke="#0b1b33" stroke-width="3"/><path d="M118 128l18-8v22l-18-8z" fill="#fff"/><circle cx="142" cy="131" r="3" fill="#fcd34d"/></symbol>
+    <symbol id="bot-bolt" viewBox="0 0 160 184"><ellipse cx="80" cy="176" rx="36" ry="6" fill="#0b1b33" opacity=".12"/><rect x="48" y="104" width="64" height="58" rx="28" fill="#64748b"/><rect x="62" y="124" width="36" height="16" rx="8" fill="#fff"/><circle cx="73" cy="132" r="2.6" fill="#64748b"/><circle cx="80" cy="132" r="2.6" fill="#64748b" opacity=".55"/><circle cx="87" cy="132" r="2.6" fill="#64748b" opacity=".3"/><rect x="28" y="116" width="22" height="12" rx="6" fill="#334155"/><rect x="110" y="116" width="22" height="12" rx="6" fill="#334155"/><rect x="26" y="26" width="108" height="80" rx="36" fill="#64748b"/><ellipse cx="62" cy="44" rx="26" ry="12" fill="#fff" opacity=".28"/><rect x="38" y="40" width="84" height="52" rx="24" fill="#0b1b33"/><ellipse cx="64" cy="66" rx="7" ry="8" fill="#fff"/><ellipse cx="96" cy="66" rx="7" ry="8" fill="#fff"/><circle cx="66" cy="66" r="2.6" fill="#0b1b33"/><circle cx="98" cy="66" r="2.6" fill="#0b1b33"/><path d="M70 80q10 7 20 0" fill="none" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/><line x1="80" y1="26" x2="80" y2="10" stroke="#0b1b33" stroke-width="4" stroke-linecap="round"/><circle cx="80" cy="8" r="6" fill="#cbd5e1" stroke="#0b1b33" stroke-width="3"/><rect x="110" y="116" width="30" height="36" rx="4" fill="#fff"/><path d="M117 128h16M117 136h16M117 144h10" stroke="#64748b" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="icon-tick" viewBox="0 0 24 24"><path d="M5 12l5 5 9-10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
   <main id="main">
-    <section>
-      <div class="wrap">
-        <p class="eyebrow">Salons and beauty</p>
-        <h1>What can an AI receptionist do for a salon?</h1>
-        <p class="lede">VORA is for owners of small salons and beauty businesses in the UK. On the main page they sit in the Salons and clinics filter, with Front Desk, customer care, reputation and marketing at the front of the list.</p>
-        <p class="lede">Dot answers calls and missed calls and takes the booking details. Pip answers the usual questions on WhatsApp, web chat and email, in your words, and holds the reply for your yes. Tick sends a reminder before the visit.</p>
-        <div class="cta-row">
-          <a class="btn btn-primary" href="/vora#demo">Request a demo</a>
-          <a class="btn btn-ghost" href="/vora#pricing">See the packages</a>
+    <section class="hero night" id="top">
+      <div class="night-pin" id="night-pin">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pill">Early access</span> For salons, barbers and beauty</p>
+          <h1>Booked out, even while you're mid-colour.</h1>
+          <p class="stat-line">And a whole team behind it.</p>
+          <p class="lede">Dot answers when your hands are full, takes the booking request and fills the gaps in your diary. Tick drafts reminders so fewer clients no-show, and the rest of the team looks after reviews and posts. You approve what goes out.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#pricing">See the packages</a>
+            <a class="btn btn-ghost" href="#demo">Book a demo call</a>
+          </div>
+                  </div>
+      </div>
+      <div class="night-scene" id="night-scene">
+        <picture>
+          <source media="(max-width: 900px)" srcset="/vora/hero/night-phone.webp">
+          <img class="night-bg" src="/vora/hero/night.webp" alt="A salon owner asleep in a salon chair at night while the VORA team works at the counter." width="2048" height="1152" fetchpriority="high">
+        </picture>
+        <div class="night-dark" aria-hidden="true"></div>
+        <img class="dawn-bg" src="/vora/hero/morning.webp" alt="" width="2048" height="1152" loading="lazy">
+        <div class="mates" role="group" aria-label="Sample jobs the VORA team handles overnight">
+          <button type="button" class="mate" data-mate="pip" aria-label="Pip, 8:15pm: Answered a question about gel nails">
+            <span class="mate-say" aria-hidden="true"><small>Pip · 8:15pm</small><b>Answered a question about gel nails</b></span>
+            <img src="/vora/hands/team-pip.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="tally" aria-label="Tally, 9:40pm: Bridal party quote drafted">
+            <span class="mate-say" aria-hidden="true"><small>Tally · 9:40pm</small><b>Bridal party quote drafted</b></span>
+            <img src="/vora/hero/tally.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="dot" aria-label="Dot, 6:05pm: Took a booking request mid-colour">
+            <span class="mate-say" aria-hidden="true"><small>Dot · 6:05pm</small><b>Took a booking request mid-colour</b></span>
+            <img src="/vora/hands/team-dot.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="tick" aria-label="Tick, 6:30pm: Drafted tomorrow's reminders">
+            <span class="mate-say" aria-hidden="true"><small>Tick · 6:30pm</small><b>Drafted tomorrow's reminders</b></span>
+            <img src="/vora/hands/team-tick.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="spark" aria-label="Spark, 10:15pm: Wrote a post with this week's free slots">
+            <span class="mate-say" aria-hidden="true"><small>Spark · 10:15pm</small><b>Wrote a post with this week's free slots</b></span>
+            <img src="/vora/hands/team-spark.webp" alt="" width="512" height="512" draggable="false">
+          </button>
+          <button type="button" class="mate" data-mate="bolt" aria-label="Bolt, 10:30pm: Deposit reminder ready to send">
+            <span class="mate-say" aria-hidden="true"><small>Bolt · 10:30pm</small><b>Deposit reminder ready to send</b></span>
+            <img src="/vora/hands/team-bolt.webp" alt="" width="512" height="512" draggable="false">
+          </button>
         </div>
-        <div class="grid g3 caps" style="margin-top:36px">
-          <article class="card cap"><h3>The phone and the diary</h3><p>Dot answers calls and missed calls. Tick gathers appointment requests and sends a reminder before the visit.</p></article>
-          <article class="card cap"><h3>Questions on WhatsApp</h3><p>Pip answers the usual questions, such as opening hours, on WhatsApp, web chat and email. Nothing is sent until you approve it.</p></article>
-          <article class="card cap"><h3>Reviews and the week's post</h3><p>Star asks for a Google review after a finished visit and drafts the reply. Spark drafts the week's posts for your yes.</p></article>
+      </div>
+      <div class="dawn" id="dawn">
+        <img class="dawn-pic" src="/vora/hero/morning-phone.webp" alt="The same salon owner awake in the morning sun, smiling with a mug of tea." width="900" height="873" loading="lazy">
+        <div class="dawn-copy">
+          <p class="eyebrow">7:00am</p>
+          <h2>Wake up to the work done.</h2>
+          <ul>
+            <li><b>4 booking requests</b> taken while you worked</li>
+            <li><b>9 reminders drafted</b> for tomorrow</li>
+            <li><b>1 post written</b> with this week's free slots</li>
+            <li><b>1 deposit reminder</b> ready to send</li>
+          </ul>
+          <a class="btn btn-primary" href="#calc">What do missed calls cost you?</a>
+          <p class="note">An example night. You approve what goes out.</p>
         </div>
-        <p class="note" style="margin-top:18px" data-price>Every package on the main page is 4 AI staff for £279 a month, plus £249 to set up. All-In is £1,295 to set up and £749 a month. Exact capabilities are confirmed on your demo.</p>
+      </div>
+      <p class="night-hint" aria-hidden="true">Scroll for morning ↓</p>
       </div>
     </section>
+
+    <section id="calc" class="calc-sec">
+      <div class="wrap">
+        <div class="calc" data-calc data-missed="10" data-share="50" data-value="50" data-noun="booking">
+          <div class="calc-ask">
+            <p class="eyebrow">Missed-call calculator</p>
+            <h2>What do missed calls cost you?</h2>
+            <p class="lede">Use your own numbers. Move the sliders to match a normal week.</p>
+            <div class="calc-field">
+              <label for="calc-missed">Calls you miss in a week</label>
+              <output data-out="missed" for="calc-missed">5</output>
+              <input id="calc-missed" data-in="missed" type="range" min="0" max="40" step="1">
+            </div>
+            <div class="calc-field">
+              <label for="calc-share">How many of those would have booked</label>
+              <output data-out="share" for="calc-share">40%</output>
+              <input id="calc-share" data-in="share" type="range" min="0" max="100" step="5">
+            </div>
+            <div class="calc-field">
+              <label for="calc-value">What one booking is worth to you</label>
+              <output data-out="value" for="calc-value">£200</output>
+              <input id="calc-value" data-in="value" type="range" min="20" max="1500" step="10">
+            </div>
+          </div>
+          <div class="calc-answer" aria-live="polite">
+            <p class="calc-kicker">Missed calls could be costing you about</p>
+            <p class="calc-lost"><b data-out="lost">£0</b> a month</p>
+            <p class="calc-sub">That's <b data-out="year">£0</b> a year, from <b data-out="calls">0</b> missed calls and <b data-out="jobs">0</b> lost bookings a month.</p>
+            <div class="calc-dots" data-out="dots" aria-hidden="true"></div>
+            <p class="calc-key" aria-hidden="true"><span><i class="k-call"></i> missed call</span> <span><i class="k-job"></i> a booking you could have won</span></p>
+            <p class="calc-fine" data-out="dots-note"></p>
+            <div class="calc-bars" aria-hidden="true">
+              <div><span>Missed calls</span><i class="bar-lost"></i></div>
+              <div><span>Front Desk</span><i class="bar-cost"></i><em data-out="price">£279</em></div>
+            </div>
+            <p class="calc-even" data-out="even"></p>
+            <p class="calc-fine" data-out="setup"></p>
+            <a class="btn calc-cta" href="#pricing">Meet the Front Desk team</a>
+            <p class="calc-fine">An estimate from your own numbers, not a promise. VORA is in early access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="fit" class="fit">
+      <div class="wrap">
+        <p class="eyebrow">How it helps</p>
+        <h2>Built around your working day.</h2>
+        <div class="fit-grid">
+          <article class="fit-card reveal">
+            <img src="/vora/hands/team-dot.webp" alt="" width="512" height="512" loading="lazy">
+            <h3>Calls while you're with a client</h3>
+            <p>Dot answers, takes the name, the treatment and a good time, and gathers the booking. You never stop mid-appointment to grab the phone.</p>
+          </article>
+          <article class="fit-card reveal">
+            <img src="/vora/hands/team-tick.webp" alt="" width="512" height="512" loading="lazy">
+            <h3>Fewer no-shows</h3>
+            <p>Tick drafts a reminder the day before and offers a no-show two new slots, so the chair doesn't sit empty.</p>
+          </article>
+          <article class="fit-card reveal">
+            <img src="/vora/hands/team-spark.webp" alt="" width="512" height="512" loading="lazy">
+            <h3>Reviews and posts</h3>
+            <p>The team asks happy clients for a Google review and drafts posts with your free slots, ready for your yes.</p>
+          </article>
+        </div>
+        <p class="fit-yes"><b>Every bot drafts. Nothing goes out without your yes.</b> You check the quote, the reminder or the reply, then say yes.</p>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="market-bar" id="market-bar" hidden>
+        <div class="wrap">
+          <div class="chips" id="market-chips" role="group" aria-label="Filter by job"></div>
+          <div class="market-selects">
+            <label class="sr-only" for="trade">Trade</label>
+            <select class="market-select" id="trade" aria-label="Trade">
+              <option value="all">All trades</option>
+              <option value="trades">Trades</option>
+              <option value="cleaners">Cleaners</option>
+              <option value="salons">Salons &amp; clinics</option>
+              <option value="shops">Shops</option>
+            </select>
+            <label class="sr-only" for="sort">Sort</label>
+            <select class="market-select" id="sort" aria-label="Sort">
+              <option value="popular">Recommended</option>
+              <option value="price">Price low to high</option>
+              <option value="bots">Fewest bots first</option>
+            </select>
+          </div>
+          <button class="chip filter-open" id="filter-open" type="button">Filter</button>
+        </div>
+      </div>
+      <div class="wrap">
+        <p class="eyebrow">Packages</p>
+        <h2>Every package is a team, not a single bot.</h2>
+        <p class="lede">Every package is 4 AI staff who work together, for the same price: £279 a month. Every bot drafts its work for you to check. Nothing is sent, posted or paid without your yes. See how it fits <a href="/vora/plumbers">plumbers</a>, <a href="/vora/electricians">electricians</a>, <a href="/vora/trades">other trades</a>, <a href="/vora/beauty">salons and beauty</a> and <a href="/vora/dental">dental practices</a>.</p>
+        <p class="note" data-price-note hidden></p>
+        <div class="offer-banner" id="offer-banner" hidden></div>
+        <div class="pkg-grid" id="pkg-grid"></div>
+        <p class="pkg-more"><button class="btn btn-ghost" id="pkg-more" type="button" aria-expanded="false" aria-controls="pkg-grid">See all 9 packages</button></p>
+        <p id="pkg-empty" hidden>No packages in this filter.</p>
+        <article class="allin" id="allin"></article>
+        <div class="quote-block" id="custom-quote">
+          <h2>Need something that isn't on the list?</h2>
+          <p>Describe the job. <span data-price>Custom builds are quoted per job, with a £100 a month usage minimum.</span> You'll see a proposal here straight away, and we get a copy so we can follow up by email. <a href="/vora/privacy">Privacy notice</a>.</p>
+          <form id="quote-form" class="quote-form">
+            <div class="f2">
+              <div class="field"><label for="quote-name">Name</label><input id="quote-name" name="name" required maxlength="100" autocomplete="name"></div>
+              <div class="field"><label for="quote-business">Type of business</label><input id="quote-business" name="business" required maxlength="80" placeholder="For example, a plumbing company"></div>
+            </div>
+            <div class="field"><label for="quote-email">Email</label><input id="quote-email" name="email" type="email" required maxlength="200" autocomplete="email"></div>
+            <div class="field"><label for="quote-problem">What should the bot handle?</label><textarea id="quote-problem" name="problem" required maxlength="1000" rows="4" placeholder="The problem, the tools you use, and how often it comes up"></textarea></div>
+            <button class="btn btn-primary" type="submit">See a proposal</button>
+          </form>
+          <div id="quote-result"></div>
+        </div>
+      </div>
+    </section>
+    <div class="drawer" id="pkg-drawer" hidden>
+      <div class="drawer-scrim" id="drawer-scrim"></div>
+      <div class="drawer-panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+        <div class="drawer-top">
+          <h2 id="drawer-title">Package</h2>
+          <button class="btn btn-ghost" id="drawer-close" type="button">Close</button>
+        </div>
+        <div id="drawer-body"></div>
+      </div>
+    </div>
+    <div class="filter-sheet" id="filter-sheet" hidden>
+      <div class="filter-card">
+        <h2>Filter</h2>
+        <label>Trade
+          <select id="sheet-trade">
+            <option value="all">All trades</option>
+            <option value="trades">Trades</option>
+            <option value="cleaners">Cleaners</option>
+            <option value="salons">Salons &amp; clinics</option>
+            <option value="shops">Shops</option>
+          </select>
+        </label>
+        <label>Sort
+          <select id="sheet-sort">
+            <option value="popular">Recommended</option>
+            <option value="price">Price low to high</option>
+            <option value="bots">Fewest bots first</option>
+          </select>
+        </label>
+        <button class="btn btn-primary" id="filter-close" type="button">Done</button>
+      </div>
+    </div>
+    <div class="crew" id="crew" hidden></div>
+    <section class="band demo" id="demo">
+      <div class="wrap demo-grid">
+        <div class="demo-pitch">
+          <p class="eyebrow">Early access</p>
+          <h2>Book A Free Demo Call.</h2>
+          <p class="lede">Tell us about your business and we'll call you to talk through the calls, quotes and bookings you want handled. Nothing is set up until you say yes.</p>
+          <ol class="demo-steps">
+            <li><span class="demo-num">1</span><div><strong>Tell us about your business</strong><p>About a minute. Name, contact details and what's eating your time.</p></div></li>
+            <li><span class="demo-num">2</span><div><strong>We call you</strong><p>We read what you send, then ring to walk through the jobs your AI team would take on.</p></div></li>
+            <li><span class="demo-num">3</span><div><strong>You decide</strong><p>You see the package and the price first. You only go ahead if you want to.</p></div></li>
+          </ol>
+          <aside class="trust reveal">
+            <h3>Your details stay consistent, which helps local search.</h3>
+            <p>VORA keeps your business name, address and phone number, plus your opening hours, the same on Google and the listings that matter. When those details match, people nearby can find you more easily.</p>
+          </aside>
+        </div>
+        <form class="form demo-form" id="demo-form" novalidate>
+          <div class="demo-fields">
+            <div class="demo-head">
+              <h3>Request your demo</h3>
+              <p>Takes about a minute. No card needed.</p>
+            </div>
+            <div class="f2">
+              <div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="100" placeholder="Sam Taylor"><div class="err" data-for="name"></div></div>
+              <div class="field"><label for="business">Business name</label><input type="text" id="business" name="business" autocomplete="organization" required maxlength="120" placeholder="Taylor Plumbing"><div class="err" data-for="business"></div></div>
+              <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" required maxlength="200" placeholder="sam@taylorplumbing.com"><div class="err" data-for="email"></div></div>
+              <div class="field"><label for="phone">Best number to call <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="07700 900123"><div class="err" data-for="phone"></div></div>
+            </div>
+            <div class="field">
+              <label for="type">Type of business</label>
+              <input type="text" id="type" name="type" value="Salon or barber" required maxlength="60" list="trade-list" placeholder="Plumber, cleaner, electrician…">
+              <datalist id="trade-list">
+                <option value="Plumber"><option value="Electrician"><option value="Cleaning company"><option value="HVAC"><option value="Builder or contractor"><option value="Landscaper"><option value="Roofer"><option value="Pest control"><option value="Salon or barber"><option value="Auto repair">
+              </datalist>
+              <div class="err" data-for="type"></div>
+            </div>
+            <fieldset class="demo-interests">
+              <legend>What should your AI team help with? <span class="opt">Pick any</span></legend>
+              <div class="chip-picks">
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Customer inquiries"><span>Customer inquiries</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Reception"><span>Answering calls</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Quotes"><span>Quotes</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Bookings"><span>Bookings</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Social media"><span>Social media</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Blog writing"><span>Blog writing</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Administration"><span>Admin and invoices</span></label>
+                <label class="chip-pick"><input type="checkbox" name="interests" value="Something else"><span>Something else</span></label>
+              </div>
+            </fieldset>
+            <div class="field"><label for="notes">Anything else? <span class="opt">(optional)</span></label><textarea id="notes" name="notes" rows="3" maxlength="1000" placeholder="For example: I miss calls when I'm on a job, and quotes take me hours."></textarea></div>
+            <div class="hp" aria-hidden="true"><label>Leave empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+            <div class="field">
+              <label class="consent"><input type="checkbox" id="consent" name="consent" required><span>I agree to VORA contacting me about my demo request and storing these details for that purpose. I can ask for them to be deleted at any time. <a href="/vora/privacy">Privacy notice</a>.</span></label>
+              <div class="err" data-for="consent"></div>
+            </div>
+            <button class="btn btn-primary demo-submit" type="submit" id="demo-submit">Book my demo call</button>
+            <p class="demo-assure">Free call. Nothing is set up until you say yes.</p>
+            <div class="status bad" role="alert" id="bad" hidden></div>
+          </div>
+          <div class="demo-done" role="status" id="ok" tabindex="-1" hidden>
+            <div class="demo-tick" aria-hidden="true">✓</div>
+            <h3 id="ok-title">You're booked in.</h3>
+            <p id="ok-text">Thanks for your interest in VORA. We'll read what you sent and call you soon to talk it through.</p>
+            <p class="demo-assure">Nothing is set up until you say yes.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
     <section id="answers">
       <div class="wrap">
-        <h2>What do salon owners ask before a demo?</h2>
+        <p class="eyebrow">Questions</p>
+        <h2>What do beauty owners ask before a demo?</h2>
         <div class="faqs">
-          <details class="faq"><summary><h3>Can VORA take a booking while I am with a client?</h3></summary><p>Dot answers the call, takes the details, and Tick gathers the appointment request. You approve what goes out.</p></details>
-          <details class="faq"><summary><h3>Can it reply on WhatsApp?</h3></summary><p>Pip answers the usual questions on WhatsApp, web chat and email, in your words, and holds the reply until you say yes.</p></details>
-          <details class="faq"><summary><h3>Can it ask for a review?</h3></summary><p>Star asks for a Google review after a finished visit and drafts the reply. A bad review goes to you first.</p></details>
-          <details class="faq"><summary><h3>Do I approve what goes out?</h3></summary><p>Yes. Every bot drafts, and nothing is sent, posted or paid without your yes.</p></details>
+          <details class="faq reveal"><summary><h3>Can it take bookings for different treatments?</h3></summary><p data-price>Yes. You give us your treatment list, times and prices, and Dot gathers the request with the right details.</p></details>
+          <details class="faq reveal"><summary><h3>What about no-shows?</h3></summary><p data-price>Tick drafts a reminder before every visit and offers a no-show two new slots. Nothing is sent until you say yes.</p></details>
+          <details class="faq reveal"><summary><h3>Do I have to change my phone number?</h3></summary><p data-price>No. You keep your number and send the calls you miss to Dot, so customers ring the same number as always.</p></details>
+          <details class="faq reveal"><summary><h3>Do I approve what goes out?</h3></summary><p data-price>Yes. Every bot drafts its work for you to check. Nothing is sent, posted or paid without your yes.</p></details>
+          <details class="faq reveal"><summary><h3>How much does it cost?</h3></summary><p data-price>Every package is 4 AI staff for £279 a month, plus £249 to set up (free until 6 January). Front Desk, with Dot on the phone, is where most owners start. All-In is the whole team for £749 a month.</p></details>
         </div>
-        <p>Also for <a href="/vora/trades">trade businesses</a> and <a href="/vora/dental">dental practices</a>. <a href="/vora/privacy">Privacy notice</a>.</p>
+        <p class="more-trades">VORA is also for <a href="/vora/plumbers">plumbers</a>, <a href="/vora/electricians">electricians</a>, <a href="/vora/trades">trades</a>, <a href="/vora/dental">dental</a>. <a href="/vora">See all of VORA</a>.</p>
       </div>
     </section>
   </main>
   <footer>
     <div class="wrap foot">
       <div>
-        <span class="logo"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="11" fill="#0b1b33"/><path d="M7 10l8.5 15a1.7 1.7 0 0 0 3 0L27 10" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="9" r="2.4" fill="#fbbf24"/></svg><b>VORA</b></span>
+        <span class="logo">
+          <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="11" fill="#0b1b33"/><path d="M7 10l8.5 15a1.7 1.7 0 0 0 3 0L27 10" fill="none" stroke="#2dd4bf" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="9" r="2.4" fill="#fbbf24"/></svg>
+          <b>VORA</b>
+        </span>
         <p>Your business. Your AI team.</p>
       </div>
-      <div><a href="/vora">VORA</a> · <a href="/vora/trades">Trades</a> · <a href="/vora/beauty">Beauty</a> · <a href="/vora/dental">Dental</a> · <a href="/vora/privacy">Privacy notice</a></div>
+      <div><a href="#demo">Request a demo</a> · <a href="/vora">VORA</a> · <a href="/vora/plumbers">Plumbers</a> · <a href="/vora/electricians">Electricians</a> · <a href="/vora/trades">Trades</a> · <a href="/vora/beauty">Beauty</a> · <a href="/vora/dental">Dental</a> · <a href="/vora/privacy">Privacy notice</a> · <a href="/about/justin">Justin Pirrie</a> · <a href="/">ToolStack</a> · <a href="/contact">Contact</a></div>
       <p class="note">© 2026 VORA. An AI receptionist for UK service businesses. Part of ToolStack.</p>
     </div>
   </footer>
-  <script type="module" src="/vora/currency.js"></script>
+  <!-- Gumroad overlay. One script for every product link on this page.
+       Links stay normal hrefs, so checkout still opens if this script is blocked.
+       Do not set wanted=true or data-gumroad-overlay-checkout: those skip the overlay. -->
+  <script type="module">
+    const load = (src) => { if (document.querySelector(`script[src="${src}"]`)) return; const s = document.createElement("script"); s.src = src; s.defer = true; document.body.append(s); };
+    const run = () => { load("https://gumroad.com/js/gumroad.js"); import("/vora/bots3d.js"); };
+    const target = document.getElementById("pricing");
+    if (!target || !("IntersectionObserver" in window)) run();
+    else {
+      const watch = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) { watch.disconnect(); run(); }
+      }, { rootMargin: "600px" });
+      watch.observe(target);
+    }
+  </script>
+  <script type="module" src="/vora/page.js"></script>
+  <script type="module" src="/vora/loops.js"></script>
+  <script type="module" src="/vora/market.js"></script>
+  <script type="module" src="/vora/alive.js"></script>
+  <script type="module" src="/vora/calc.js"></script>
 </body>
 </html>

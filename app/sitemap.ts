@@ -39,9 +39,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.3,
     },
-    ...["trades", "beauty", "dental"].map(slug => ({
+    ...["plumbers", "electricians", "trades", "beauty", "dental"].map(slug => ({
       url: `${base}/vora/${slug}`,
-      lastModified: "2026-12-14",
+      lastModified: "2026-12-18",
       changeFrequency: "monthly" as const,
       priority: 0.6,
     })),

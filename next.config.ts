@@ -42,6 +42,8 @@ const nextConfig: NextConfig = {
         { source: "/vora/trades", destination: "/vora/trades/index.html" },
         { source: "/vora/beauty", destination: "/vora/beauty/index.html" },
         { source: "/vora/dental", destination: "/vora/dental/index.html" },
+        { source: "/vora/plumbers", destination: "/vora/plumbers/index.html" },
+        { source: "/vora/electricians", destination: "/vora/electricians/index.html" },
         { source: "/jingles", destination: "/jingles/index.html" },
         {
           source: "/sweet-motion/:path*",
