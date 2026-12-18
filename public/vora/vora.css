@@ -313,7 +313,7 @@ section { padding: 84px 0; }
 .badge-art[data-show="tick"] [data-agent="tick"],
 .badge-art[data-show="spark"] [data-agent="spark"],
 .badge-art[data-show="bolt"] [data-agent="bolt"] { display: block; }
-.badge-art svg { width: 96px; height: auto; }
+.badge-art img { width: 96px; height: 96px; display: block; object-fit: contain; }
 .bh { display: flex; gap: 12px; align-items: center; margin: 10px 0 12px; }
 .bh span, .badge dd { color: var(--muted); }
 .badge dl { display: grid; grid-template-columns: 90px 1fr; gap: 6px 10px; margin: 0; }
