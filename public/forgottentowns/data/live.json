@@ -105,6 +105,22 @@
    "price": "$7.99",
    "source": "book page",
    "buy": "https://forgottentowns.gumroad.com/l/st-elmo-colorado"
+  },
+  "ruby-arizona": {
+   "dir": "ruby-arizona",
+   "page": "books/ruby-arizona/",
+   "title": "The Gate on Ruby Road",
+   "price": "$7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/ruby-arizona"
+  },
+  "times-beach-missouri": {
+   "dir": "times-beach-missouri",
+   "page": "books/times-beach-missouri/",
+   "title": "The Town Under the Park",
+   "price": "$7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/times-beach-missouri"
   }
  },
  "pending": []
