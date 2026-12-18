@@ -335,7 +335,7 @@ section { padding: 84px 0; }
 .dash-body { padding: 18px; display: grid; gap: 16px; }
 .mini-agents { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 8px; }
 .mini { border-radius: 16px; background: var(--s); text-align: center; padding: 8px 4px 10px; font-weight: 750; font-size: 0.82rem; }
-.mini svg { width: 54px; height: auto; display: block; margin: 0 auto; }
+.mini img { width: 54px; height: 54px; display: block; margin: 0 auto 2px; object-fit: contain; }
 .dash-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .dash h4 { margin: 0 0 8px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .row { display: flex; justify-content: space-between; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
