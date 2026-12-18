@@ -97,6 +97,14 @@
    "price": "$7.99",
    "source": "book page",
    "buy": "https://forgottentowns.gumroad.com/l/terlingua-texas"
+  },
+  "st-elmo-colorado": {
+   "dir": "st-elmo-colorado",
+   "page": "books/st-elmo-colorado/",
+   "title": "False Fronts at Ten Thousand Feet",
+   "price": "$7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/st-elmo-colorado"
   }
  },
  "pending": []
