@@ -7,7 +7,7 @@
    "page": "books/calumet-keweenaw-michigan/",
    "buy": "https://forgottentowns.gumroad.com/l/calumet-keweenaw-michigan",
    "title": "When Copper Was King: Calumet, the Italian Hall and the Lost Mining Towns of Michigan&#x27;s Keweenaw",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "elkmont-tennessee": {
@@ -15,7 +15,7 @@
    "page": "books/elkmont-great-smoky-mountains/",
    "buy": "https://forgottentowns.gumroad.com/l/elkmont-great-smoky-mountains",
    "title": "Where the Fireflies Keep Time: Elkmont, the Lumber Town and the Lost Summer Colonies of the Great Smoky Mountains",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "hazel-creek-north-carolina": {
@@ -23,7 +23,7 @@
    "page": "books/proctor-hazel-creek-north-carolina/",
    "buy": "https://forgottentowns.gumroad.com/l/proctor-hazel-creek-north-carolina",
    "title": "The Promised Road",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "proctor-north-carolina": {
@@ -31,7 +31,7 @@
    "page": "books/proctor-hazel-creek-north-carolina/",
    "buy": "https://forgottentowns.gumroad.com/l/proctor-hazel-creek-north-carolina",
    "title": "The Promised Road",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "thurber-texas": {
@@ -39,7 +39,7 @@
    "page": "books/thurber-texas/",
    "buy": "https://forgottentowns.gumroad.com/l/thurber-texas",
    "title": "Under the Smokestack",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "thurmond-west-virginia": {
@@ -47,7 +47,7 @@
    "page": "books/thurmond-west-virginia/",
    "buy": "https://forgottentowns.gumroad.com/l/thurmond-west-virginia",
    "title": "Where the Steam Trains Stopped",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "old-cahawba-alabama": {
@@ -55,7 +55,7 @@
    "page": "books/old-cahawba-alabama/",
    "buy": "https://forgottentowns.gumroad.com/l/old-cahawba-alabama",
    "title": "Columns in the Meadow",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "bodie-california": {
@@ -63,7 +63,7 @@
    "page": "books/bodie-california/",
    "buy": "https://forgottentowns.gumroad.com/l/bodie-california",
    "title": "The Town They Left Standing",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "centralia-pennsylvania": {
@@ -71,14 +71,14 @@
    "page": "books/centralia-pennsylvania/",
    "buy": "https://forgottentowns.gumroad.com/l/centralia-pennsylvania",
    "title": "The Ground Beneath Them",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page"
   },
   "kennecott-alaska": {
    "dir": "kennecott-alaska",
    "page": "books/kennecott-alaska/",
    "title": "The Red Mill by the Glacier",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page",
    "buy": "https://forgottentowns.gumroad.com/l/kennecott-alaska"
   },
@@ -86,7 +86,7 @@
    "dir": "rhyolite-nevada",
    "page": "books/rhyolite-nevada/",
    "title": "Queen of the Desert",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page",
    "buy": "https://forgottentowns.gumroad.com/l/rhyolite-nevada"
   },
@@ -94,7 +94,7 @@
    "dir": "terlingua-texas",
    "page": "books/terlingua-texas/",
    "title": "The Quicksilver Town",
-   "price": "£7.99",
+   "price": "$7.99",
    "source": "book page",
    "buy": "https://forgottentowns.gumroad.com/l/terlingua-texas"
   }
