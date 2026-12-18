@@ -327,6 +327,12 @@ function build(t) {
   calc = swap(calc, "What one job is worth to you", esc(valueLabel));
   calc = swap(calc, "lost jobs a month", `lost ${noun}s a month`);
   calc = swap(calc, "a job you could have booked", `a ${noun} you could have won`);
+  // Fill the starting numbers in the HTML too, so crawlers and no-JS readers never see £0.
+  const calls = Math.round((missed * 52) / 12), jobs = Math.round((calls * share) / 100), lost = jobs * value;
+  const gbp = (n) => `£${n.toLocaleString("en-GB")}`, needed = Math.ceil(MONTHLY / value);
+  calc = calc.replace(/(data-out="lost">)[^<]*/, `$1${gbp(lost)}`).replace(/(data-out="year">)[^<]*/, `$1${gbp(lost * 12)}`)
+    .replace(/(data-out="calls">)[^<]*/, `$1${calls}`).replace(/(data-out="jobs">)[^<]*/, `$1${jobs}`)
+    .replace(/(data-out="even">)[^<]*/, `$1Front Desk costs ${gbp(MONTHLY)} a month. It pays for itself if it catches ${needed} ${needed === 1 ? noun : `${noun}s`} a month you would have missed.`);
 
   const fit = `    <section id="fit" class="fit">
       <div class="wrap">

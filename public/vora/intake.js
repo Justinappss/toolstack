@@ -131,7 +131,7 @@ if (form && field) {
     ticket.classList.toggle("has-lines", filled);
     const once = setupSum();
     const free = !whole && offerOn() && picked.length ? ` · ${OFFER.name}: no set-up fee` : "";
-    setup.textContent = once ? `Plus ${money(once)} once, to set up${free}` : free ? free.slice(3) : "No set-up fee";
+    setup.textContent = once ? `Plus ${money(once)} once, to set up${free}` : free ? free.slice(3) : filled ? "No set-up fee" : "";
     countTo(sum());
 
     const separate = picked.reduce((all, id) => all + packOf(id).monthly, 0);
