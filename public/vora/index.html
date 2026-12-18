@@ -379,6 +379,49 @@
       </div>
     </section>
 
+    <section id="calc" class="calc-sec">
+      <div class="wrap">
+        <div class="calc" data-calc data-missed="5" data-share="40" data-value="200" data-noun="job">
+          <div class="calc-ask">
+            <p class="eyebrow">Missed-call calculator</p>
+            <h2>What do missed calls cost you?</h2>
+            <p class="lede">Use your own numbers. Move the sliders to match a normal week.</p>
+            <div class="calc-field">
+              <label for="calc-missed">Calls you miss in a week</label>
+              <output data-out="missed" for="calc-missed">5</output>
+              <input id="calc-missed" data-in="missed" type="range" min="0" max="40" step="1">
+            </div>
+            <div class="calc-field">
+              <label for="calc-share">How many of those would have booked</label>
+              <output data-out="share" for="calc-share">40%</output>
+              <input id="calc-share" data-in="share" type="range" min="0" max="100" step="5">
+            </div>
+            <div class="calc-field">
+              <label for="calc-value">What one job is worth to you</label>
+              <output data-out="value" for="calc-value">£200</output>
+              <input id="calc-value" data-in="value" type="range" min="20" max="1500" step="10">
+            </div>
+          </div>
+          <div class="calc-answer" aria-live="polite">
+            <p class="calc-kicker">Missed calls could be costing you about</p>
+            <p class="calc-lost"><b data-out="lost">£0</b> a month</p>
+            <p class="calc-sub">That's <b data-out="year">£0</b> a year, from <b data-out="calls">0</b> missed calls and <b data-out="jobs">0</b> lost jobs a month.</p>
+            <div class="calc-dots" data-out="dots" aria-hidden="true"></div>
+            <p class="calc-key" aria-hidden="true"><span><i class="k-call"></i> missed call</span> <span><i class="k-job"></i> a job you could have booked</span></p>
+            <p class="calc-fine" data-out="dots-note"></p>
+            <div class="calc-bars" aria-hidden="true">
+              <div><span>Missed calls</span><i class="bar-lost"></i></div>
+              <div><span>Front Desk</span><i class="bar-cost"></i><em data-out="price">£279</em></div>
+            </div>
+            <p class="calc-even" data-out="even"></p>
+            <p class="calc-fine" data-out="setup"></p>
+            <a class="btn calc-cta" href="#pricing">Meet the Front Desk team</a>
+            <p class="calc-fine">An estimate from your own numbers, not a promise. VORA is in early access.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="build" class="intake">
       <div class="wrap">
         <div class="intake-card mud">
@@ -954,5 +997,6 @@
   <script type="module" src="/vora/market.js"></script>
   <script type="module" src="/vora/alive.js"></script>
   <script type="module" src="/vora/intake.js"></script>
+  <script type="module" src="/vora/calc.js"></script>
 </body>
 </html>
