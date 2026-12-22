@@ -344,7 +344,7 @@ function fillDrawer(id) {
   price.append(el("p", "pkg-price", money(pkg)));
   const drawerOffer = offerLine(pkg);
   if (drawerOffer) price.append(drawerOffer);
-  if (id === "front") price.append(el("p", "pkg-each", "Includes up to 300 call minutes a month."));
+  if (id === "front") price.append(el("p", "pkg-each", "Your own local number, 300 call minutes a month, then 25p a minute. You choose Dot's voice."));
   price.append(el("p", "pkg-each", `${staffCount} AI staff · about ${local(Math.round(pkg.monthly / staffCount))} each a month`));
   if (id === "allin") price.append(el("p", "pkg-each", `The ${local(ALLIN.monthly)}/mo membership starts after setup.`));
   who.append(price);

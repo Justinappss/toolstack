@@ -20,9 +20,10 @@ const MONTHLY = byId("front").monthly;
 const ALLIN = byId("allin");
 
 const esc = (text) => String(text).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const PRICE_ANSWER = `Every package is 4 AI staff for £${MONTHLY} a month, plus £${SETUP} to set up (free until ${OFFER_END}). Front Desk, with Dot on the phone, is where most owners start. All-In is the whole team for £${ALLIN.monthly.toLocaleString("en-GB")} a month.`;
+const VOICE_QA = { q: "Can I choose Dot's voice?", a: "Yes. During set-up you pick Dot's voice from a shortlist of natural British voices, and Dot answers with your business name." };
+const PRICE_ANSWER = `Every package is 4 AI staff for £${MONTHLY} a month, plus £${SETUP} to set up (free until ${OFFER_END}). Front Desk, with Dot on the phone, includes your own local number and 300 call minutes a month (extra minutes 25p each), and is where most owners start. All-In is the whole team for £${ALLIN.monthly.toLocaleString("en-GB")} a month.`;
 const APPROVE = { q: "Do I approve what goes out?", a: "Yes. Every bot drafts its work for you to check. Nothing is sent, posted or paid without your yes." };
-const NUMBER = { q: "Do I have to change my phone number?", a: "No. You keep your number and send the calls you miss to Dot, so customers ring the same number as always." };
+const NUMBER = { q: "Do I have to change my phone number?", a: "No. We set Dot up on a local number of its own, and your phone passes calls to it only when you're busy or don't answer. Customers ring the number they already know, you can switch it off any time, and if you ever leave, the number is yours to take with you." };
 
 const TRADES = [
   {
@@ -59,7 +60,7 @@ const TRADES = [
       { q: "Will Dot give prices over the phone?", a: "Only if you want it to. Most plumbers have Dot take the details, and Tally drafts a quote for you to check." },
       NUMBER,
       APPROVE,
-      { q: "How much does it cost?", a: PRICE_ANSWER },
+      { q: "How much does it cost?", a: PRICE_ANSWER }, VOICE_QA,
     ],
   },
   {
@@ -96,7 +97,7 @@ const TRADES = [
       { q: "Can it remind landlords when their certificate is due?", a: "Yes. Tick drafts the reminder from the dates you give it, and nothing is sent until you say yes." },
       NUMBER,
       APPROVE,
-      { q: "How much does it cost?", a: PRICE_ANSWER },
+      { q: "How much does it cost?", a: PRICE_ANSWER }, VOICE_QA,
     ],
   },
   {
@@ -133,7 +134,7 @@ const TRADES = [
       { q: "Does it replace our receptionist?", a: "No. Dot catches the calls your team can't get to, at lunch, after hours and when the line is busy." },
       { q: "Can it book into our practice software?", a: "We check this on your demo call. Where your system allows it, bookings go straight in. Otherwise Dot gathers the request for your team to confirm." },
       APPROVE,
-      { q: "How much does it cost?", a: PRICE_ANSWER },
+      { q: "How much does it cost?", a: PRICE_ANSWER }, NUMBER, VOICE_QA,
     ],
   },
   {
@@ -170,7 +171,7 @@ const TRADES = [
       { q: "What about no-shows?", a: "Tick drafts a reminder before every visit and offers a no-show two new slots. Nothing is sent until you say yes." },
       NUMBER,
       APPROVE,
-      { q: "How much does it cost?", a: PRICE_ANSWER },
+      { q: "How much does it cost?", a: PRICE_ANSWER }, VOICE_QA,
     ],
   },
   {
@@ -200,7 +201,7 @@ const TRADES = [
       { q: "Will Dot give prices over the phone?", a: "Only if you want it to. Most owners have Dot take the details, and Tally drafts a quote for you to check." },
       NUMBER,
       APPROVE,
-      { q: "How much does it cost?", a: PRICE_ANSWER },
+      { q: "How much does it cost?", a: PRICE_ANSWER }, VOICE_QA,
     ],
   },
 ];
