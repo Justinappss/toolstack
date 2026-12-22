@@ -586,7 +586,6 @@ section { padding: 80px 0; }
 .mascot-panel .bot-live { width: 132px; height: 150px; display: block; }
 .mascot-panel .poster { position: absolute; bottom: 0; }
 .mascot-panel.is-live .poster { visibility: hidden; }
-.trust-line { margin: 4px 0 0; font-size: 0.8rem; line-height: 1.4; color: #5c5c5c; font-weight: 450; }
 .hint { display: inline-flex; align-self: center; margin-top: 12px; background: #111; color: #fff; border-radius: 999px; padding: 6px 10px; letter-spacing: 0.04em; }
 .agent, .agent-flip { min-height: 0; }
 .agent { min-height: 468px; }
@@ -1626,3 +1625,11 @@ details.quote-block > summary h2 { margin: 0; }
 details.quote-block[open] .quote-open::after { content: " −"; }
 details.quote-block[open] > summary { margin-bottom: 12px; }
 details.quote-block:not([open]) { padding-top: 22px; padding-bottom: 22px; }
+
+/* Calculator + build-your-team as one tabbed block */
+.tools-tabs { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; padding-top: 56px; }
+.tools-tabs button { font: inherit; font-weight: 750; font-size: 0.95rem; padding: 12px 20px; border-radius: 999px; border: 1px solid #d9d2c3; background: #fff; color: #14203a; cursor: pointer; }
+.tools-tabs button[aria-selected="true"] { background: #14203a; border-color: #14203a; color: #fff; }
+.tools-tabs button:focus-visible { outline: 3px solid #14b8a6; outline-offset: 2px; }
+.tools .calc-sec, .tools .intake { padding-top: 24px; }
+@media (max-width: 520px) { .tools-tabs button { flex: 1 1 100%; } }

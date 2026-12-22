@@ -188,7 +188,7 @@
           "name": "Can VORA answer missed calls?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. A missed call still gets a reply, with the caller's details saved for you. You approve what goes out."
+            "text": "Yes. A missed call still gets a reply, with the caller's details saved for you."
           }
         },
         {
@@ -196,7 +196,7 @@
           "name": "Can VORA book appointments?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tick gathers appointment requests, helps with scheduling, and sends reminders. Nothing is sent without your yes."
+            "text": "Tick gathers appointment requests, helps with scheduling, and sends reminders."
           }
         },
         {
@@ -204,7 +204,7 @@
           "name": "What is VORA's AI phone agent?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Dot answers calls, takes the name, address and the job, and passes the message to you. You approve what goes out."
+            "text": "Dot answers calls, takes the name, address and the job, and passes the message to you."
           }
         },
         {
@@ -338,8 +338,8 @@
             <span class="mate-say" aria-hidden="true"><small>Pip · 9:02pm</small><b>Answered a question on WhatsApp</b></span>
             <img src="/vora/hands/team-pip.webp" alt="" width="512" height="512" draggable="false">
           </button>
-          <button type="button" class="mate" data-mate="tally" aria-label="Tally, 9:40pm: Quote drafted, ready for your yes">
-            <span class="mate-say" aria-hidden="true"><small>Tally · 9:40pm</small><b>Quote drafted, ready for your yes</b></span>
+          <button type="button" class="mate" data-mate="tally" aria-label="Tally, 9:40pm: Quote drafted, ready to check">
+            <span class="mate-say" aria-hidden="true"><small>Tally · 9:40pm</small><b>Quote drafted, ready to check</b></span>
             <img src="/vora/hero/tally.webp" alt="" width="512" height="512" draggable="false">
           </button>
           <button type="button" class="mate" data-mate="dot" aria-label="Dot, 7:40pm: Answered a call about a leak. Play the sample call">
@@ -367,19 +367,24 @@
           <h2>Wake up to the work done.</h2>
           <ul>
             <li><b>1 call answered</b> and a leak booked for Thursday</li>
-            <li><b>1 quote drafted</b>, waiting for your yes</li>
+            <li><b>1 quote drafted</b>, ready to check</li>
             <li><b>1 post written</b> for you to check</li>
             <li><b>1 invoice reminder</b> ready to send</li>
           </ul>
           <a class="btn btn-primary" href="#pricing">See the packages</a>
-          <p class="note">An example night. You approve what goes out.</p>
+          <p class="note">An example night.</p>
         </div>
       </div>
       <p class="night-hint" aria-hidden="true">Scroll for morning ↓</p>
       </div>
     </section>
 
-    <section id="calc" class="calc-sec">
+    <div class="tools" id="tools">
+      <div class="wrap tools-tabs" role="tablist" aria-label="Try VORA">
+        <button type="button" role="tab" id="tab-calc" aria-controls="calc" aria-selected="true">What missed calls cost you</button>
+        <button type="button" role="tab" id="tab-build" aria-controls="build" aria-selected="false" tabindex="-1">Build your team</button>
+      </div>
+    <section id="calc" class="calc-sec" role="tabpanel" aria-labelledby="tab-calc">
       <div class="wrap">
         <div class="calc" data-calc data-missed="5" data-share="40" data-value="200" data-noun="job">
           <div class="calc-ask">
@@ -422,7 +427,7 @@
       </div>
     </section>
 
-    <section id="build" class="intake">
+    <section id="build" class="intake" role="tabpanel" aria-labelledby="tab-build">
       <div class="wrap">
         <div class="intake-card mud">
           <div class="mud-main">
@@ -468,6 +473,7 @@
         </div>
       </div>
     </section>
+    </div>
 
     <section id="pricing">
       <div class="market-bar" id="market-bar" hidden>
@@ -568,7 +574,6 @@
                 <h3>Dot, AI Receptionist</h3>
                 <p class="role">Reception agent</p>
                 <p class="blurb">Your AI receptionist. Greets customers and gathers the details of every inquiry.</p>
-                <p class="trust-line">Nothing goes out without your yes.</p>
                 <p class="hint">See the job</p>
               </div>
               <div class="side back" id="dot-job">
@@ -593,7 +598,6 @@
                 <h3>Pip</h3>
                 <p class="role">Customer support</p>
                 <p class="blurb">Answers the questions customers ask again and again, in your business's words.</p>
-                <p class="trust-line">Nothing goes out without your yes.</p>
                 <p class="hint">See the job</p>
               </div>
               <div class="side back" id="pip-job">
@@ -618,7 +622,6 @@
                 <h3>Tally</h3>
                 <p class="role">Quote agent</p>
                 <p class="blurb">Keeps track of potential work so a quote never goes quiet by accident.</p>
-                <p class="trust-line">Nothing goes out without your yes.</p>
                 <p class="hint">See the job</p>
               </div>
               <div class="side back" id="tally-job">
@@ -643,7 +646,6 @@
                 <h3>Tick</h3>
                 <p class="role">Booking agent</p>
                 <p class="blurb">Keeps the diary tidy by gathering booking requests and nudging reminders.</p>
-                <p class="trust-line">Nothing goes out without your yes.</p>
                 <p class="hint">See the job</p>
               </div>
               <div class="side back" id="tick-job">
@@ -668,7 +670,6 @@
                 <h3>Spark</h3>
                 <p class="role">Marketing agent</p>
                 <p class="blurb">The creative one. Turns your work into posts, promotions and useful articles.</p>
-                <p class="trust-line">Nothing goes out without your yes.</p>
                 <p class="hint">See the job</p>
               </div>
               <div class="side back" id="spark-job">
@@ -693,7 +694,6 @@
                 <h3>Bolt</h3>
                 <p class="role">Admin agent</p>
                 <p class="blurb">The practical one. Helps keep routine paperwork and information organised.</p>
-                <p class="trust-line">Nothing goes out without your yes.</p>
                 <p class="hint">See the job</p>
               </div>
               <div class="side back" id="bolt-job">
@@ -902,9 +902,9 @@
           <details class="faq reveal"><summary><h3>What is VORA?</h3></summary><p>VORA is an AI receptionist and AI team for small service businesses in the UK. Named agents answer calls, including missed calls, draft quotes and appointment bookings, and clear the admin, so you can stay with the customer.</p></details>
           <details class="faq reveal"><summary><h3>Who is VORA for?</h3></summary><p>Owners of small service businesses in the UK, including trades, cleaners, salons and clinics, and shops. If your day is spent on jobs, and the calls, quotes and bookings pile up while you are out, VORA is built for you.</p></details>
           <details class="faq reveal"><summary><h3>What does the AI receptionist do?</h3></summary><p>Dot is the AI receptionist. Dot greets customers, captures new inquiries, collects contact details and passes the messages on to you.</p></details>
-          <details class="faq reveal"><summary><h3>Can VORA answer missed calls?</h3></summary><p>Yes. A missed call still gets a reply, with the caller's details saved for you. You approve what goes out.</p></details>
-          <details class="faq reveal"><summary><h3>Can VORA book appointments?</h3></summary><p>Tick gathers appointment requests, helps with scheduling, and sends reminders. Nothing is sent without your yes.</p></details>
-          <details class="faq reveal"><summary><h3>What is VORA's AI phone agent?</h3></summary><p>Dot answers calls, takes the name, address and the job, and passes the message to you. You approve what goes out.</p></details>
+          <details class="faq reveal"><summary><h3>Can VORA answer missed calls?</h3></summary><p>Yes. A missed call still gets a reply, with the caller's details saved for you.</p></details>
+          <details class="faq reveal"><summary><h3>Can VORA book appointments?</h3></summary><p>Tick gathers appointment requests, helps with scheduling, and sends reminders.</p></details>
+          <details class="faq reveal"><summary><h3>What is VORA's AI phone agent?</h3></summary><p>Dot answers calls, takes the name, address and the job, and passes the message to you.</p></details>
           <details class="faq reveal"><summary><h3>Do I approve what goes out?</h3></summary><p>Yes. Every bot drafts, and nothing is sent, posted or paid without your yes. The team uses your business details so replies sound like you. Exact capabilities are confirmed during your demo.</p></details>
           <details class="faq reveal"><summary><h3>Is the dashboard on this page a live product?</h3></summary><p>No. It is an illustrative preview with sample data, and a concept, not a live product screen.</p></details>
 <details class="faq reveal"><summary><h3>How do I request a demo?</h3></summary><p>Use the form on this page. We read what you send, then call you to talk through the work. Nothing is set up until you say yes.</p></details>

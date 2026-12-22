@@ -298,7 +298,7 @@ function build(t) {
       </nav>`);
 
   // Hero: the same night-to-morning scene, with this trade's words and pictures.
-  let hero = cut(main, '    <section class="hero night" id="top">', '    <section id="calc"', false);
+  let hero = cut(main, '    <section class="hero night" id="top">', '    <div class="tools" id="tools">', false);
   hero = swap(hero, cut(hero, '<p class="eyebrow">', "</p>"), `<p class="eyebrow"><span class="pill">Early access</span> ${esc(t.eyebrow)}</p>`);
   hero = swap(hero, cut(hero, "<h1>", "</h1>"), `<h1>${esc(t.h1)}</h1>`);
   hero = swap(hero, cut(hero, '<p class="lede">', "</p>"), `<p class="lede">${t.lede}</p>`);
@@ -321,7 +321,8 @@ function build(t) {
   hero = hero.replace('href="#pricing">See the packages</a>\n          <p class="note">', 'href="#calc">What do missed calls cost you?</a>\n          <p class="note">');
 
   // Calculator with this trade's starting numbers.
-  let calc = cut(main, '    <section id="calc" class="calc-sec">', "    </section>\n");
+  let calc = cut(main, '    <section id="calc" class="calc-sec"', "    </section>\n");
+  calc = calc.replace(' role="tabpanel" aria-labelledby="tab-calc"', "");
   const { missed, share, value, noun, valueLabel } = t.calc;
   calc = swap(calc, 'data-missed="5" data-share="40" data-value="200" data-noun="job"', `data-missed="${missed}" data-share="${share}" data-value="${value}" data-noun="${noun}"`);
   calc = swap(calc, "What one job is worth to you", esc(valueLabel));

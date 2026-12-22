@@ -86,3 +86,31 @@ function setup(root) {
 }
 
 document.querySelectorAll("[data-calc]").forEach(setup);
+
+// Tabs for the calculator and the build-your-team chat (main page only).
+const tabs = [...document.querySelectorAll('.tools-tabs [role="tab"]')];
+if (tabs.length) {
+  const panelOf = (t) => document.getElementById(t.getAttribute("aria-controls"));
+  const show = (tab, focus) => {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", String(on));
+      t.tabIndex = on ? 0 : -1;
+      panelOf(t).hidden = !on;
+    });
+    if (focus) tab.focus();
+  };
+  const byHash = () => tabs.find((t) => "#" + t.getAttribute("aria-controls") === location.hash);
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => show(tab));
+    tab.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+      show(tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length], true);
+    });
+  });
+  show(byHash() || tabs[0]);
+  addEventListener("hashchange", () => {
+    const tab = byHash();
+    if (tab) { show(tab); document.getElementById("tools").scrollIntoView(); }
+  });
+}
