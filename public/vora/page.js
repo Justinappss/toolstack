@@ -337,3 +337,11 @@ if (night && nightScene) {
   window.addEventListener("resize", scrub);
   scrub();
 }
+
+// Night-shift film: a big play button over the still, gone once it starts.
+const film = document.querySelector(".watch-video");
+const filmPlay = document.querySelector(".watch-play");
+if (film && filmPlay) {
+  filmPlay.addEventListener("click", () => film.play());
+  film.addEventListener("play", () => { filmPlay.hidden = true; film.controls = true; });
+}

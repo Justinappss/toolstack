@@ -1557,6 +1557,21 @@ body.drawer-open .crew { display: none; }
 .cart-saved b { margin-left: 6px; }
 
 /* Missed-call calculator (calc.js). One loud colour: the money walking away. */
+.watch { padding: 56px 0 24px; text-align: center; }
+.watch h2 { margin: 6px 0 22px; }
+.watch-video { display: block; width: 100%; max-width: 1040px; height: auto; margin: 0 auto; aspect-ratio: 16 / 9; background: #14203a; border-radius: 28px; box-shadow: 0 30px 60px -40px rgba(0, 0, 0, 0.55); }
+.watch-frame { position: relative; max-width: 1040px; margin: 0 auto; }
+.watch-play { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; padding: 0; border: 0; border-radius: 28px; background: radial-gradient(circle at center, rgba(10, 16, 32, 0.35), rgba(10, 16, 32, 0) 55%); cursor: pointer; }
+.watch-disc { position: relative; display: grid; place-items: center; width: clamp(72px, 9vw, 104px); aspect-ratio: 1; border-radius: 50%; background: #ffc766; box-shadow: 0 18px 40px -12px rgba(0, 0, 0, 0.65), inset 0 -4px 0 rgba(0, 0, 0, 0.08); transition: transform 0.25s cubic-bezier(0.22, 0.8, 0.24, 1), background 0.2s; }
+.watch-disc::before, .watch-disc::after { content: ""; position: absolute; inset: 0; border-radius: 50%; border: 2px solid rgba(255, 199, 102, 0.85); animation: watch-ring 2.4s ease-out infinite; }
+.watch-disc::after { animation-delay: 1.2s; }
+.watch-disc i { width: 0; height: 0; margin-left: 12%; border-style: solid; border-width: 0.9em 0 0.9em 1.5em; border-color: transparent transparent transparent #14203a; font-size: clamp(14px, 1.6vw, 19px); }
+.watch-label { padding: 7px 14px; border-radius: 999px; background: rgba(10, 16, 32, 0.6); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); color: #fff; font-weight: 700; font-size: 0.9rem; letter-spacing: 0.04em; }
+.watch-play:hover .watch-disc, .watch-play:focus-visible .watch-disc { transform: scale(1.08); background: #ffd58a; }
+.watch-play:focus-visible { outline: 3px solid #14b8a6; outline-offset: 4px; }
+@keyframes watch-ring { from { transform: scale(1); opacity: 0.9; } to { transform: scale(1.7); opacity: 0; } }
+html.reduce .watch-disc::before, html.reduce .watch-disc::after { animation: none; opacity: 0; }
+.watch-play[hidden] { display: none; }
 .calc-sec { padding: 24px 0 56px; }
 .calc { --hot: #e4572e; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(20px, 3vw, 40px); padding: clamp(20px, 3.4vw, 44px); background: #fff; border: 1px solid #eee; border-radius: 32px; box-shadow: 0 30px 60px -48px rgba(0, 0, 0, 0.5); }
 .calc h2 { margin: 6px 0 8px; }
