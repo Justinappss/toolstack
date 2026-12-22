@@ -1,25 +1,21 @@
-// Missed-call calculator. The visitor's own estimates in, a monthly figure out.
+// Leak calculator: missed calls, slow replies and quotes nobody chases, priced from the visitor's own numbers.
 // Defaults come from data attributes on [data-calc], so each trade page can set its own.
 import { byId } from "/vora/roster.js";
 import { OFFER, STANDARD_SETUP, offerOn } from "/vora/market.js";
 import { price } from "/vora/currency.js";
+import { leaks, words } from "/vora/calc-math.js";
 
-const WEEKS_A_MONTH = 52 / 12;
-const MAX_DOTS = 120;
+const FIELDS = { value: 200, calls: 5, callsShare: 40, replies: 3, repliesShare: 30, quotes: 5, quotesShare: 30 };
+const PERCENT = new Set(["callsShare", "repliesShare", "quotesShare"]);
 
 function setup(root) {
-  const monthly = byId("front").monthly;
   const noun = root.dataset.noun || "job";
-  const field = (name) => root.querySelector(`[data-in="${name}"]`);
   const out = (name) => root.querySelector(`[data-out="${name}"]`);
-  const inputs = { missed: field("missed"), share: field("share"), value: field("value") };
-  const dots = out("dots");
+  const inputs = Object.fromEntries(Object.keys(FIELDS).map((name) => [name, root.querySelector(`[data-in="${name}"]`)]));
   let shown = 0;
   let frame = 0;
 
-  inputs.missed.value = root.dataset.missed || 5;
-  inputs.share.value = root.dataset.share || 40;
-  inputs.value.value = root.dataset.value || 200;
+  Object.entries(inputs).forEach(([name, input]) => { input.value = root.dataset[name] || FIELDS[name]; });
 
   function countTo(target) {
     cancelAnimationFrame(frame);
@@ -35,48 +31,32 @@ function setup(root) {
     frame = requestAnimationFrame(step);
   }
 
-  function paintDots(calls, booked) {
-    const total = Math.min(MAX_DOTS, calls);
-    const lit = Math.min(total, booked);
-    while (dots.children.length < total) dots.append(document.createElement("i"));
-    while (dots.children.length > total) dots.lastChild.remove();
-    [...dots.children].forEach((dot, index) => dot.classList.toggle("is-job", index < lit));
-    out("dots-note").textContent = calls > MAX_DOTS ? `Showing ${MAX_DOTS} of ${calls} missed calls.` : "";
-  }
-
   function render() {
-    const missed = Number(inputs.missed.value);
-    const share = Number(inputs.share.value);
-    const value = Number(inputs.value.value);
-    const callsAMonth = Math.round(missed * WEEKS_A_MONTH);
-    const jobs = Math.round(callsAMonth * (share / 100));
-    const lost = jobs * value;
+    const input = Object.fromEntries(Object.entries(inputs).map(([name, el]) => [name, Number(el.value)]));
+    const result = leaks(input, (id) => byId(id).monthly);
+    const text = words(result, noun, price);
 
-    out("missed").textContent = String(missed);
-    out("share").textContent = `${share}%`;
-    out("value").textContent = price(value);
-    out("calls").textContent = String(callsAMonth);
-    out("jobs").textContent = String(jobs);
-    out("year").textContent = price(lost * 12);
-    out("price").textContent = price(monthly);
-    countTo(lost);
-    paintDots(callsAMonth, jobs);
+    Object.keys(FIELDS).forEach((name) => {
+      out(name).textContent = name === "value" ? price(input.value) : PERCENT.has(name) ? `${input[name]}%` : String(input[name]);
+    });
+    countTo(result.total);
+    out("year").textContent = text.year;
+    out("won").textContent = text.won;
 
-    const needed = value > 0 ? Math.ceil(monthly / value) : 0;
-    out("even").textContent = value > 0
-      ? `Front Desk costs ${price(monthly)} a month. It pays for itself if it catches ${needed} ${needed === 1 ? noun : `${noun}s`} a month you would have missed.`
-      : `Front Desk costs ${price(monthly)} a month.`;
-
-    const bar = Math.max(lost, monthly) || 1;
-    root.style.setProperty("--lost", (lost / bar).toFixed(3));
-    root.style.setProperty("--cost", (monthly / bar).toFixed(3));
-    root.classList.toggle("is-zero", lost === 0);
+    const biggest = Math.max(...result.rows.map((row) => row.lost)) || 1;
+    result.rows.forEach((row) => {
+      out(`${row.id}-lost`).textContent = text.rows[row.id].lost;
+      out(`${row.id}-note`).textContent = text.rows[row.id].note;
+      out(`${row.id}-lost`).closest("li").style.setProperty("--w", (row.lost / biggest).toFixed(3));
+    });
+    result.packages.forEach((p) => { out(`plan-${p.id}`).textContent = text.plans[p.id]; });
+    root.classList.toggle("is-zero", result.total === 0);
 
     const setupNote = out("setup");
     if (setupNote) {
       setupNote.textContent = offerOn()
-        ? `Plus a ${price(STANDARD_SETUP)} set-up fee, free until ${OFFER.endsText}.`
-        : `Plus a ${price(STANDARD_SETUP)} set-up fee.`;
+        ? `Each package also has a ${price(STANDARD_SETUP)} set-up fee, free until ${OFFER.endsText}.`
+        : `Each package also has a ${price(STANDARD_SETUP)} set-up fee.`;
     }
   }
 

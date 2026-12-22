@@ -1558,7 +1558,7 @@ body.drawer-open .crew { display: none; }
 
 /* Missed-call calculator (calc.js). One loud colour: the money walking away. */
 .calc-sec { padding: 24px 0 56px; }
-.calc { --hot: #e4572e; --lost: 0; --cost: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(20px, 3vw, 40px); padding: clamp(20px, 3.4vw, 44px); background: #fff; border: 1px solid #eee; border-radius: 32px; box-shadow: 0 30px 60px -48px rgba(0, 0, 0, 0.5); }
+.calc { --hot: #e4572e; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: clamp(20px, 3vw, 40px); padding: clamp(20px, 3.4vw, 44px); background: #fff; border: 1px solid #eee; border-radius: 32px; box-shadow: 0 30px 60px -48px rgba(0, 0, 0, 0.5); }
 .calc h2 { margin: 6px 0 8px; }
 .calc .lede { margin: 0 0 22px; font-size: 1rem; }
 .calc-field { display: grid; grid-template-columns: 1fr auto; align-items: baseline; gap: 4px 12px; padding: 16px 0; border-top: 1px solid #eceae6; }
@@ -1579,26 +1579,22 @@ body.drawer-open .crew { display: none; }
 .calc.is-zero .calc-lost b { color: #14203a; }
 .calc-sub { margin-top: 8px !important; color: #5b5136; }
 .calc-sub b { color: #14203a; }
-.calc-dots { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 18px; min-height: 12px; }
-.calc-dots i { width: 12px; height: 12px; border-radius: 50%; background: #d8c69e; transition: background 0.3s, transform 0.3s; animation: calc-pop 0.3s both; }
-.calc-dots i.is-job { background: var(--hot); transform: scale(1.12); }
-@keyframes calc-pop { from { transform: scale(0); } }
-.calc-key { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 10px !important; font-size: 0.8rem; color: #5b5136; }
-.calc-key span { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
-.calc-key i { width: 10px; height: 10px; border-radius: 50%; background: #d8c69e; }
-.calc-key .k-job { background: var(--hot); }
-.calc-bars { display: grid; gap: 8px; margin: 20px 0 14px; padding-top: 16px; border-top: 2px dashed #d8c69e; }
-.calc-bars div { display: grid; grid-template-columns: 96px 1fr auto; align-items: center; gap: 10px; font-size: 0.85rem; font-weight: 650; }
-.calc-bars i { display: block; height: 12px; border-radius: 99px; transform-origin: left; transition: transform 0.45s cubic-bezier(0.22, 0.8, 0.24, 1); }
-.calc-bars .bar-lost { background: var(--hot); transform: scaleX(var(--lost)); grid-column: 2 / 4; }
-.calc-bars .bar-cost { background: #14b8a6; transform: scaleX(var(--cost)); }
-.calc-bars em { font-style: normal; font-variant-numeric: tabular-nums; }
 .calc-even { font-weight: 650; }
+.calc-leak { margin: 14px 0 0; padding: 4px 16px 0; border: 1px solid #eceae6; border-radius: 20px; }
+.calc-leak legend { padding: 0 8px; margin-left: -8px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: #5b5136; }
+.calc-leak .calc-field:first-of-type { border-top: 0; }
+.calc-rows { display: grid; gap: 14px; margin: 20px 0 16px; padding: 16px 0 0; list-style: none; border-top: 2px dashed #d8c69e; }
+.calc-rows li { --w: 0; display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: baseline; }
+.calc-rows span { font-weight: 650; }
+.calc-rows b { font-size: 1.15rem; font-weight: 800; font-variant-numeric: tabular-nums; }
+.calc-rows small { grid-column: 1 / -1; font-size: 0.8rem; color: #5b5136; }
+.calc-rows i { grid-column: 1 / -1; height: 8px; margin-top: 4px; border-radius: 99px; background: #d8c69e; transform: scaleX(var(--w)); transform-origin: left; transition: transform 0.45s cubic-bezier(0.22, 0.8, 0.24, 1); }
+.calc-even + .calc-even { margin-top: 8px !important; }
+html.reduce .calc-rows i { transition: none; }
 .calc-fine { margin-top: 8px !important; font-size: 0.8rem; color: #5b5136; }
 .calc-fine:empty { display: none; }
 .calc-cta { align-self: flex-start; margin-top: 18px; background: #111; color: #fff; }
 .calc-cta:hover { background: #000; }
-html.reduce .calc-dots i, html.reduce .calc-bars i { animation: none; transition: none; }
 @media (max-width: 860px) { .calc { grid-template-columns: 1fr; } }
 
 /* Trade landing pages: "How it helps" (scripts/vora-trade-pages.mjs). */

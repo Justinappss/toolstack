@@ -13,6 +13,7 @@ const main = readFileSync(join(VORA, "index.html"), "utf8");
 
 // Prices come from the same files the page uses.
 const { byId } = await import(pathToFileURL(join(VORA, "roster.js")).href);
+const { leaks, words } = await import(pathToFileURL(join(VORA, "calc-math.js")).href);
 const marketSrc = readFileSync(join(VORA, "market.js"), "utf8");
 const SETUP = Number(marketSrc.match(/STANDARD_SETUP = (\d+)/)[1]);
 const OFFER_END = marketSrc.match(/endsText: "([^"]+)"/)[1];
@@ -49,7 +50,7 @@ const TRADES = [
       bolt: ["10:30pm", "Invoice reminder ready to send"],
     },
     dawn: ["<b>1 call answered</b> and a leak booked for Thursday", "<b>1 bathroom quote drafted</b>, waiting for your yes", "<b>1 post written</b> about frozen pipes", "<b>1 invoice reminder</b> ready to send"],
-    calc: { missed: 6, share: 40, value: 200, noun: "job", valueLabel: "What one job is worth to you" },
+    calc: { value: 200, calls: 6, callsShare: 40, replies: 3, repliesShare: 30, quotes: 5, quotesShare: 30, noun: "job", valueLabel: "What one job is worth to you" },
     fits: [
       ["dot", "Calls while you're on a job", "Dot answers, asks whether the water is off, and takes the name, address and job. You tell us what counts as urgent, and those calls come to you first."],
       ["tally", "Quotes out the same day", "Tally turns your job notes into a tidy quote. You check it, change anything you like, and say yes."],
@@ -86,7 +87,7 @@ const TRADES = [
       bolt: ["10:30pm", "Invoice reminder ready to send"],
     },
     dawn: ["<b>1 call answered</b> and a visit booked for Friday", "<b>1 rewire quote drafted</b>, waiting for your yes", "<b>2 certificate reminders</b> drafted for landlords", "<b>1 invoice reminder</b> ready to send"],
-    calc: { missed: 5, share: 40, value: 250, noun: "job", valueLabel: "What one job is worth to you" },
+    calc: { value: 250, calls: 5, callsShare: 40, replies: 3, repliesShare: 30, quotes: 5, quotesShare: 30, noun: "job", valueLabel: "What one job is worth to you" },
     fits: [
       ["dot", "Calls while you're on the tools", "Dot answers, takes the name, address and what's gone wrong, and books the visit. Anything you mark as urgent comes to you first."],
       ["tally", "Quotes out the same day", "Rewires, consumer units, EV chargers. Tally drafts the quote from your notes, and you check it and say yes."],
@@ -123,7 +124,7 @@ const TRADES = [
       bolt: ["10:30pm", "Payment reminder ready to send"],
     },
     dawn: ["<b>3 new patient enquiries</b> taken and saved", "<b>12 reminders drafted</b> for tomorrow's diary", "<b>1 post written</b> for you to check", "<b>1 payment reminder</b> ready to send"],
-    calc: { missed: 8, share: 30, value: 150, noun: "patient", valueLabel: "What one new patient is worth to you" },
+    calc: { value: 150, calls: 8, callsShare: 30, replies: 4, repliesShare: 30, quotes: 6, quotesShare: 25, noun: "patient", valueLabel: "What one new patient is worth to you", quotesLabel: "Treatment quotes that go quiet in a month" },
     fits: [
       ["dot", "New patients at lunch and after hours", "Dot answers when the desk is busy, takes the details and the reason for the call, and gathers the appointment request for your team."],
       ["tick", "Fewer empty chairs", "Tick drafts a reminder before each visit and offers a no-show two new slots, ready for your yes."],
@@ -160,7 +161,7 @@ const TRADES = [
       bolt: ["10:30pm", "Deposit reminder ready to send"],
     },
     dawn: ["<b>4 booking requests</b> taken while you worked", "<b>9 reminders drafted</b> for tomorrow", "<b>1 post written</b> with this week's free slots", "<b>1 deposit reminder</b> ready to send"],
-    calc: { missed: 10, share: 50, value: 50, noun: "booking", valueLabel: "What one booking is worth to you" },
+    calc: { value: 50, calls: 10, callsShare: 50, replies: 6, repliesShare: 40, quotes: 3, quotesShare: 30, noun: "booking", valueLabel: "What one booking is worth to you" },
     fits: [
       ["dot", "Calls while you're with a client", "Dot answers, takes the name, the treatment and a good time, and gathers the booking. You never stop mid-appointment to grab the phone."],
       ["tick", "Fewer no-shows", "Tick drafts a reminder the day before and offers a no-show two new slots, so the chair doesn't sit empty."],
@@ -190,7 +191,7 @@ const TRADES = [
     altMorning: "The same tradesperson awake in the morning sun, smiling with a mug of tea.",
     mates: null,
     dawn: null,
-    calc: { missed: 5, share: 40, value: 200, noun: "job", valueLabel: "What one job is worth to you" },
+    calc: { value: 200, calls: 5, callsShare: 40, replies: 3, repliesShare: 30, quotes: 5, quotesShare: 30, noun: "job", valueLabel: "What one job is worth to you" },
     fits: [
       ["dot", "Calls while you're on a job", "Dot answers, takes the name, address and job, and books it in. Anything you mark as urgent comes to you first."],
       ["tally", "Quotes out the same day", "Tally turns your notes into a tidy quote. You check it and say yes, and it goes out while the customer still remembers you."],
@@ -319,22 +320,31 @@ function build(t) {
     }
   }
   if (t.dawn) hero = swap(hero, cut(hero, "<ul>", "</ul>"), `<ul>\n${t.dawn.map((line) => `            <li>${line}</li>`).join("\n")}\n          </ul>`);
-  hero = hero.replace('href="#pricing">See the packages</a>\n          <p class="note">', 'href="#calc">What do missed calls cost you?</a>\n          <p class="note">');
+  hero = hero.replace('href="#pricing">See the packages</a>\n          <p class="note">', 'href="#calc">What&#39;s slipping through the cracks?</a>\n          <p class="note">');
 
-  // Calculator with this trade's starting numbers.
+  // Leak calculator with this trade's starting numbers.
   let calc = cut(main, '    <section id="calc" class="calc-sec"', "    </section>\n");
   calc = calc.replace(' role="tabpanel" aria-labelledby="tab-calc"', "");
-  const { missed, share, value, noun, valueLabel } = t.calc;
-  calc = swap(calc, 'data-missed="5" data-share="40" data-value="200" data-noun="job"', `data-missed="${missed}" data-share="${share}" data-value="${value}" data-noun="${noun}"`);
-  calc = swap(calc, "What one job is worth to you", esc(valueLabel));
-  calc = swap(calc, "lost jobs a month", `lost ${noun}s a month`);
-  calc = swap(calc, "a job you could have booked", `a ${noun} you could have won`);
-  // Fill the starting numbers in the HTML too, so crawlers and no-JS readers never see £0.
-  const calls = Math.round((missed * 52) / 12), jobs = Math.round((calls * share) / 100), lost = jobs * value;
-  const gbp = (n) => `£${n.toLocaleString("en-GB")}`, needed = Math.ceil(MONTHLY / value);
-  calc = calc.replace(/(data-out="lost">)[^<]*/, `$1${gbp(lost)}`).replace(/(data-out="year">)[^<]*/, `$1${gbp(lost * 12)}`)
-    .replace(/(data-out="calls">)[^<]*/, `$1${calls}`).replace(/(data-out="jobs">)[^<]*/, `$1${jobs}`)
-    .replace(/(data-out="even">)[^<]*/, `$1Front Desk costs ${gbp(MONTHLY)} a month. It pays for itself if it catches ${needed} ${needed === 1 ? noun : `${noun}s`} a month you would have missed.`);
+  const { noun, valueLabel, quotesLabel, ...start } = t.calc;
+  const attrs = Object.entries(start).map(([k, v]) => `data-${k.replace(/[A-Z]/g, (c) => `-${c.toLowerCase()}`)}="${v}"`).join(" ");
+  calc = calc.replace(/data-calc [^>]*data-noun="job"/, () => `data-calc ${attrs} data-noun="${noun}"`);
+  if (valueLabel) calc = swap(calc, "What one job is worth to you", esc(valueLabel));
+  if (quotesLabel) calc = swap(calc, "Quotes that go quiet in a month", esc(quotesLabel));
+  // Fill every number in the HTML too, so crawlers and no-JS readers never see the main page's figures or £0.
+  const gbp = (n) => `£${n.toLocaleString("en-GB")}`;
+  const result = leaks(start, (id) => byId(id).monthly);
+  const text = words(result, noun, gbp);
+  const outs = {
+    lost: text.lost, year: text.year, won: text.won,
+    ...Object.fromEntries(Object.entries(start).map(([k, v]) => [k, k === "value" ? gbp(v) : k.endsWith("Share") ? `${v}%` : String(v)])),
+    ...Object.fromEntries(result.rows.flatMap((row) => [[`${row.id}-lost`, text.rows[row.id].lost], [`${row.id}-note`, text.rows[row.id].note]])),
+    ...Object.fromEntries(result.packages.map((p) => [`plan-${p.id}`, text.plans[p.id]])),
+  };
+  for (const [name, value] of Object.entries(outs)) {
+    const pattern = new RegExp(`(data-out="${name}"[^>]*>)[^<]*`);
+    if (!pattern.test(calc)) throw new Error(`Calculator output not found: ${name}`);
+    calc = calc.replace(pattern, (_, open) => open + esc(value));
+  }
 
   const fit = `    <section id="fit" class="fit">
       <div class="wrap">

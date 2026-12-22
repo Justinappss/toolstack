@@ -397,46 +397,74 @@
 
     <div class="tools" id="tools">
       <div class="wrap tools-tabs" role="tablist" aria-label="Try VORA">
-        <button type="button" role="tab" id="tab-calc" aria-controls="calc" aria-selected="true">What missed calls cost you</button>
+        <button type="button" role="tab" id="tab-calc" aria-controls="calc" aria-selected="true">What slips through the cracks</button>
         <button type="button" role="tab" id="tab-build" aria-controls="build" aria-selected="false" tabindex="-1">Build your team</button>
       </div>
     <section id="calc" class="calc-sec" role="tabpanel" aria-labelledby="tab-calc">
       <div class="wrap">
-        <div class="calc" data-calc data-missed="5" data-share="40" data-value="200" data-noun="job">
+        <div class="calc" data-calc data-value="200" data-calls="5" data-calls-share="40" data-replies="3" data-replies-share="30" data-quotes="5" data-quotes-share="30" data-noun="job">
           <div class="calc-ask">
-            <p class="eyebrow">Missed-call calculator</p>
-            <h2>What do missed calls cost you?</h2>
-            <p class="lede">Use your own numbers. Move the sliders to match a normal week.</p>
-            <div class="calc-field">
-              <label for="calc-missed">Calls you miss in a week</label>
-              <output data-out="missed" for="calc-missed">5</output>
-              <input id="calc-missed" data-in="missed" type="range" min="0" max="40" step="1">
-            </div>
-            <div class="calc-field">
-              <label for="calc-share">How many of those would have booked</label>
-              <output data-out="share" for="calc-share">40%</output>
-              <input id="calc-share" data-in="share" type="range" min="0" max="100" step="5">
-            </div>
+            <p class="eyebrow">Leak calculator</p>
+            <h2>What's slipping through the cracks?</h2>
+            <p class="lede">Missed calls, slow replies and quotes nobody chases. Use your own numbers from a normal week.</p>
             <div class="calc-field">
               <label for="calc-value">What one job is worth to you</label>
               <output data-out="value" for="calc-value">£200</output>
               <input id="calc-value" data-in="value" type="range" min="20" max="1500" step="10">
             </div>
+            <fieldset class="calc-leak">
+              <legend>Missed calls</legend>
+              <div class="calc-field">
+                <label for="calc-calls">Calls you miss in a week</label>
+                <output data-out="calls" for="calc-calls">5</output>
+                <input id="calc-calls" data-in="calls" type="range" min="0" max="40" step="1">
+              </div>
+              <div class="calc-field">
+                <label for="calc-callsShare">How many of those would have booked</label>
+                <output data-out="callsShare" for="calc-callsShare">40%</output>
+                <input id="calc-callsShare" data-in="callsShare" type="range" min="0" max="100" step="5">
+              </div>
+            </fieldset>
+            <fieldset class="calc-leak">
+              <legend>Slow replies</legend>
+              <div class="calc-field">
+                <label for="calc-replies">Messages you answer late or never, in a week</label>
+                <output data-out="replies" for="calc-replies">3</output>
+                <input id="calc-replies" data-in="replies" type="range" min="0" max="40" step="1">
+              </div>
+              <div class="calc-field">
+                <label for="calc-repliesShare">How many book someone quicker</label>
+                <output data-out="repliesShare" for="calc-repliesShare">30%</output>
+                <input id="calc-repliesShare" data-in="repliesShare" type="range" min="0" max="100" step="5">
+              </div>
+            </fieldset>
+            <fieldset class="calc-leak">
+              <legend>Quotes nobody chases</legend>
+              <div class="calc-field">
+                <label for="calc-quotes">Quotes that go quiet in a month</label>
+                <output data-out="quotes" for="calc-quotes">5</output>
+                <input id="calc-quotes" data-in="quotes" type="range" min="0" max="40" step="1">
+              </div>
+              <div class="calc-field">
+                <label for="calc-quotesShare">How many a follow-up would win back</label>
+                <output data-out="quotesShare" for="calc-quotesShare">30%</output>
+                <input id="calc-quotesShare" data-in="quotesShare" type="range" min="0" max="100" step="5">
+              </div>
+            </fieldset>
           </div>
           <div class="calc-answer" aria-live="polite">
-            <p class="calc-kicker">Missed calls could be costing you about</p>
-            <p class="calc-lost"><b data-out="lost">£1,800</b> a month</p>
-            <p class="calc-sub">That's <b data-out="year">£21,600</b> a year, from <b data-out="calls">22</b> missed calls and <b data-out="jobs">9</b> lost jobs a month.</p>
-            <div class="calc-dots" data-out="dots" aria-hidden="true"></div>
-            <p class="calc-key" aria-hidden="true"><span><i class="k-call"></i> missed call</span> <span><i class="k-job"></i> a job you could have booked</span></p>
-            <p class="calc-fine" data-out="dots-note"></p>
-            <div class="calc-bars" aria-hidden="true">
-              <div><span>Missed calls</span><i class="bar-lost"></i></div>
-              <div><span>Front Desk</span><i class="bar-cost"></i><em data-out="price">£279</em></div>
-            </div>
-            <p class="calc-even" data-out="even">Front Desk costs £279 a month. It pays for itself if it catches 2 jobs a month you would have missed.</p>
+            <p class="calc-kicker">Slipping through the cracks, about</p>
+            <p class="calc-lost"><b data-out="lost">£3,000</b> a month</p>
+            <p class="calc-sub">That's <b data-out="year">£36,000</b> a year, or <b data-out="won">15 jobs</b> a month you could have won.</p>
+            <ul class="calc-rows">
+              <li><span>Missed calls</span><b data-out="calls-lost">£1,800</b><small data-out="calls-note">22 a month, 9 jobs lost · Front Desk</small><i aria-hidden="true"></i></li>
+              <li><span>Slow replies</span><b data-out="replies-lost">£800</b><small data-out="replies-note">13 a month, 4 jobs lost · Front Desk</small><i aria-hidden="true"></i></li>
+              <li><span>Quotes nobody chases</span><b data-out="quotes-lost">£400</b><small data-out="quotes-note">5 a month, 2 jobs lost · Sales Team</small><i aria-hidden="true"></i></li>
+            </ul>
+            <p class="calc-even" data-out="plan-front">Front Desk costs £279 a month and plugs missed calls and slow replies (£2,600 a month here). It pays for itself at 2 jobs a month.</p>
+            <p class="calc-even" data-out="plan-sales">Sales Team costs £279 a month and plugs quotes nobody chases (£400 a month here). It pays for itself at 2 jobs a month.</p>
             <p class="calc-fine" data-out="setup"></p>
-            <a class="btn calc-cta" href="#pricing">Meet the Front Desk team</a>
+            <a class="btn calc-cta" href="#pricing">See Front Desk and Sales Team</a>
             <p class="calc-fine">An estimate from your own numbers, not a promise. VORA is in early access.</p>
           </div>
         </div>
