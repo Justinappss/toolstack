@@ -338,10 +338,33 @@ if (night && nightScene) {
   scrub();
 }
 
-// Night-shift film: a big play button over the still, gone once it starts.
+// Night-shift film: plays muted on its own while it is on screen, with a button for sound.
+// Reduced motion, data-saver, or a browser that blocks autoplay get the round play button instead.
 const film = document.querySelector(".watch-video");
 const filmPlay = document.querySelector(".watch-play");
-if (film && filmPlay) {
-  filmPlay.addEventListener("click", () => film.play());
-  film.addEventListener("play", () => { filmPlay.hidden = true; film.controls = true; });
+const filmSound = document.querySelector(".watch-sound");
+if (film && filmPlay && filmSound) {
+  const showPlayButton = () => { filmPlay.hidden = false; filmSound.hidden = true; };
+  const withSound = () => {
+    film.muted = false;
+    film.loop = false;
+    film.controls = true;
+    filmPlay.hidden = true;
+    filmSound.hidden = true;
+  };
+  filmPlay.addEventListener("click", () => { withSound(); film.play(); });
+  filmSound.addEventListener("click", () => { withSound(); film.currentTime = 0; film.play(); });
+
+  const still = window.matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData;
+  if (!still && "IntersectionObserver" in window) {
+    film.muted = true;
+    film.loop = true;
+    filmPlay.hidden = true;
+    filmSound.hidden = false;
+    new IntersectionObserver(([entry]) => {
+      if (!film.muted) return; // once they've chosen sound, scrolling never stops or starts it for them
+      if (entry.isIntersecting) film.play().catch(showPlayButton);
+      else film.pause();
+    }, { threshold: 0.35 }).observe(film);
+  }
 }
