@@ -58,6 +58,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preconnect" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        {/* Plerdy — static vendor snippet (no user input), raw tag so Plerdy's installation check finds it in the HTML */}
+        <script data-plerdy_code="1" dangerouslySetInnerHTML={{ __html: `(function(w,d){if(w.__plerdyCode)return;w.__plerdyCode=1;w._protocol=w.location.protocol=="https:"?"https://":"http://";w._site_hash_code="118b480cd7c426165b2b1f62b50147ff";w._suid=85520;var s=d.createElement("script");s.async=true;s.referrerPolicy="strict-origin-when-cross-origin";s.src="https://a.plerdy.com/public/js/click/main.js?v="+Math.floor(Date.now()/300000);d.head.appendChild(s);})(window,document);` }} />
       </head>
       <body className="min-h-screen flex flex-col antialiased">
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-MNRHVXL2X9" strategy="afterInteractive" />
@@ -65,7 +67,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         {process.env.NEXT_PUBLIC_META_PIXEL_ID && (
           <Script id="meta-pixel" strategy="afterInteractive">{`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${process.env.NEXT_PUBLIC_META_PIXEL_ID}');fbq('track','PageView');`}</Script>
         )}
-        <Script id="plerdy" data-plerdy_code="1" strategy="beforeInteractive">{`(function(w,d){if(w.__plerdyCode)return;w.__plerdyCode=1;w._protocol=w.location.protocol=="https:"?"https://":"http://";w._site_hash_code="118b480cd7c426165b2b1f62b50147ff";w._suid=85520;var s=d.createElement("script");s.async=true;s.referrerPolicy="strict-origin-when-cross-origin";s.src="https://a.plerdy.com/public/js/click/main.js?v="+Math.floor(Date.now()/300000);d.head.appendChild(s);})(window,document);`}</Script>
         <Script src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2395093382559560" strategy="lazyOnload" crossOrigin="anonymous" />
         <script
           type="application/ld+json"
