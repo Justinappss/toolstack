@@ -121,6 +121,30 @@
    "price": "$7.99",
    "source": "book page",
    "buy": "https://forgottentowns.gumroad.com/l/times-beach-missouri"
+  },
+  "portsmouth-village-north-carolina": {
+   "dir": "portsmouth-village-north-carolina",
+   "page": "books/portsmouth-village-north-carolina/",
+   "title": "A Steeple Over the Marsh",
+   "price": "$7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/portsmouth-village-north-carolina"
+  },
+  "nicodemus-kansas": {
+   "dir": "nicodemus-kansas",
+   "page": "books/nicodemus-kansas/",
+   "title": "Smoke from the Ground",
+   "price": "$7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/nicodemus-kansas"
+  },
+  "grafton-utah": {
+   "dir": "grafton-utah",
+   "page": "books/grafton-utah/",
+   "title": "The Town the River Moved",
+   "price": "$7.99",
+   "source": "book page",
+   "buy": "https://forgottentowns.gumroad.com/l/grafton-utah"
   }
  },
  "pending": []
