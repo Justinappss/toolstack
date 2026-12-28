@@ -136,7 +136,7 @@
       "offers": [
         {
           "@type": "AggregateOffer",
-          "lowPrice": "179",
+          "lowPrice": "279",
           "highPrice": "279",
           "priceCurrency": "GBP",
           "offerCount": 9,
@@ -146,7 +146,7 @@
           "@type": "Offer",
           "name": "All-In: The Whole Crew",
           "url": "https://toolstack.tech/vora",
-          "price": "549",
+          "price": "749",
           "priceCurrency": "GBP",
           "description": "All-In is £1,295 to set up and £749 a month."
         }
@@ -212,7 +212,7 @@
           "name": "Do I approve what goes out?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Every bot drafts, and nothing is sent, posted or paid without your yes. The team uses your business details so replies sound like you. Exact capabilities are confirmed during your demo."
+            "text": "Yes. Every bot drafts, and nothing is sent, posted or paid without your yes. The team uses your business details so replies sound like you."
           }
         },
         {
@@ -220,7 +220,7 @@
           "name": "Is the dashboard on this page a live product?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. It is an illustrative preview with sample data, and a concept, not a live product screen."
+            "text": "No. It is a preview with sample data, to show how your team's work comes together in one place."
           }
         },
         {
@@ -286,7 +286,7 @@
       </a>
       <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
       <nav class="main" id="nav" aria-label="Main">
-        <a href="#features">How It Works</a>
+        <a href="#watch">How It Works</a>
         <a href="#pricing">Packages</a>
         <a href="#team">Your AI Team</a>
         <a href="#features">Features</a>
@@ -337,6 +337,7 @@
                 <p><strong>Dot:</strong> You're welcome. Bye for now.</p>
                 <p class="call-note">Harris Plumbing is made up, and the jobs in the picture are examples.</p>
               </details>
+              <p class="call-keep"><b>Keep your number.</b> Customers ring the number on your van. Your phone only passes Dot the calls you can't take.</p>
             </div>
             <audio id="call-audio" src="/vora/audio/dot-sample-call.mp3" preload="none"></audio>
           </div>
@@ -546,12 +547,6 @@
               <option value="salons">Salons &amp; clinics</option>
               <option value="shops">Shops</option>
             </select>
-            <label class="sr-only" for="sort">Sort</label>
-            <select class="market-select" id="sort" aria-label="Sort">
-              <option value="popular">Recommended</option>
-              <option value="price">Price low to high</option>
-              <option value="bots">Fewest bots first</option>
-            </select>
           </div>
           <button class="chip filter-open" id="filter-open" type="button">Filter</button>
         </div>
@@ -602,13 +597,6 @@
             <option value="cleaners">Cleaners</option>
             <option value="salons">Salons &amp; clinics</option>
             <option value="shops">Shops</option>
-          </select>
-        </label>
-        <label>Sort
-          <select id="sheet-sort">
-            <option value="popular">Recommended</option>
-            <option value="price">Price low to high</option>
-            <option value="bots">Fewest bots first</option>
           </select>
         </label>
         <button class="btn btn-primary" id="filter-close" type="button">Done</button>
@@ -781,7 +769,6 @@
             <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg><span>Your business details, so replies sound like you</span></li>
             <li><svg class="tick" viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-tick"/></svg><span>You approve the important stuff before it goes out</span></li>
           </ul>
-          <p class="note">Visual preview. Exact capabilities are confirmed during your demo.</p>
         </div>
         <div class="badge reveal" id="staff-card">
           <div class="mono">VORA · Staff ID · sample</div>
@@ -831,7 +818,7 @@
       <div class="wrap center">
         <p class="eyebrow">Dashboard preview</p>
         <h2>What does the sample dashboard show?</h2>
-        <p class="lede">An illustrative preview of how your team could be organised in one place. It shows sample data only and is a concept, not a live product screen.</p>
+        <p class="lede">A preview, with sample data, of how your team's work comes together in one place.</p>
         <div class="dash reveal" aria-label="Preview of a VORA dashboard for a sample service business. Illustrative example only.">
           <div class="dash-top"><b>VORA</b><span class="pill">Preview · sample data</span></div>
           <div class="dash-body">
@@ -909,7 +896,7 @@
               <div class="field"><label for="name">Your name</label><input type="text" id="name" name="name" autocomplete="name" required maxlength="100" placeholder="Sam Taylor"><div class="err" data-for="name"></div></div>
               <div class="field"><label for="business">Business name</label><input type="text" id="business" name="business" autocomplete="organization" required maxlength="120" placeholder="Taylor Plumbing"><div class="err" data-for="business"></div></div>
               <div class="field"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" inputmode="email" required maxlength="200" placeholder="sam@taylorplumbing.com"><div class="err" data-for="email"></div></div>
-              <div class="field"><label for="phone">Best number to call <span class="opt">(optional)</span></label><input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="07700 900123"><div class="err" data-for="phone"></div></div>
+              <div class="field"><label for="phone">Best number to call</label><input type="tel" id="phone" required name="phone" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="07700 900123"><div class="err" data-for="phone"></div></div>
             </div>
             <div class="field">
               <label for="type">Type of business</label>
@@ -963,8 +950,8 @@
           <details class="faq reveal"><summary><h3>Can VORA answer missed calls?</h3></summary><p>Yes. A missed call still gets a reply, with the caller's details saved for you.</p></details>
           <details class="faq reveal"><summary><h3>Can VORA book appointments?</h3></summary><p>Tick gathers appointment requests, helps with scheduling, and sends reminders.</p></details>
           <details class="faq reveal"><summary><h3>What is VORA's AI phone agent?</h3></summary><p>Dot answers calls, takes the name, address and the job, and passes the message to you.</p></details>
-          <details class="faq reveal"><summary><h3>Do I approve what goes out?</h3></summary><p>Yes. Every bot drafts, and nothing is sent, posted or paid without your yes. The team uses your business details so replies sound like you. Exact capabilities are confirmed during your demo.</p></details>
-          <details class="faq reveal"><summary><h3>Is the dashboard on this page a live product?</h3></summary><p>No. It is an illustrative preview with sample data, and a concept, not a live product screen.</p></details>
+          <details class="faq reveal"><summary><h3>Do I approve what goes out?</h3></summary><p>Yes. Every bot drafts, and nothing is sent, posted or paid without your yes. The team uses your business details so replies sound like you.</p></details>
+          <details class="faq reveal"><summary><h3>Is the dashboard on this page a live product?</h3></summary><p>No. It is a preview with sample data, to show how your team's work comes together in one place.</p></details>
 <details class="faq reveal"><summary><h3>How do I request a demo?</h3></summary><p>Use the form on this page. We read what you send, then call you to talk through the work. Nothing is set up until you say yes.</p></details>
           <details class="faq reveal"><summary><h3>What does a package cost?</h3></summary><p data-price>Every package is a team of 4 AI staff for £279 a month, plus a one-time £249 set-up fee. Front Desk includes your own local number and up to 300 call minutes a month, with extra minutes at 25p each. All-In is £1,295 to set up and £749 a month.</p></details>
           <details class="faq reveal"><summary><h3>Do I have to change my phone number?</h3></summary><p>No. We set Dot up on a local number of its own, and your phone passes calls to it only when you're busy or don't answer. Customers ring the number they already know, you can switch it off any time, and if you ever leave, the number is yours to take with you.</p></details>
@@ -980,7 +967,7 @@
         <h2>Who is VORA built for?</h2>
         <p class="lede">VORA is an AI receptionist and AI team for small service businesses in the UK. The agents help with calls, missed calls, inquiries, quotes, appointment bookings, content and admin. Each team is set up around the way your business works, so you stay in control while the routine work gets easier to manage.</p>
         <p>VORA is built by <a href="/about/justin">Justin Pirrie</a>, founder of <a href="/">ToolStack</a>.</p>
-        <p class="note">VORA is in early access. Features and availability will be confirmed during your demo.</p>
+        <p class="note">VORA is in early access.</p>
       </div>
     </section>
   </main>
@@ -994,7 +981,7 @@
         <p>Your business. Your AI team.</p>
       </div>
       <div><a href="#demo">Request a demo</a> · <a href="/vora/plumbers">Plumbers</a> · <a href="/vora/electricians">Electricians</a> · <a href="/vora/trades">Trades</a> · <a href="/vora/beauty">Beauty</a> · <a href="/vora/dental">Dental</a> · <a href="/vora/privacy">Privacy notice</a> · <a href="/about/justin">Justin Pirrie</a> · <a href="/">ToolStack</a> · <a href="/contact">Contact</a></div>
-      <p class="note">© 2026 VORA. An AI receptionist for UK service businesses. Part of ToolStack.</p>
+      <p class="note">© 2026 VORA. An AI receptionist for UK service businesses. Part of ToolStack Tech Ltd, 71-75 Shelton Street, Covent Garden, London WC2H 9JQ.</p>
     </div>
   </footer>
   <!-- Gumroad overlay. One script for every product link on this page.

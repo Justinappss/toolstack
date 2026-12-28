@@ -1163,6 +1163,7 @@ section.hero { padding-bottom: 16px; }
 
 /* Hero sample call */
 .call { display: flex; gap: 16px; align-items: flex-start; max-width: 520px; margin-top: 24px; padding: 16px 18px; background: #fff; border: 1px solid var(--line); border-radius: 22px; }
+.call-keep { margin: 10px 0 0; font-size: .9rem; }
 .call-play { flex: none; display: grid; place-items: center; width: 56px; height: 56px; border: 0; border-radius: 50%; background: var(--teal-d); cursor: pointer; }
 .call-play:hover { background: #115e59; }
 .call-play span { width: 0; height: 0; margin-left: 4px; border-style: solid; border-width: 10px 0 10px 16px; border-color: transparent transparent transparent #fff; }

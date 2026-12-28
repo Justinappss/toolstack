@@ -26,7 +26,7 @@ function renderOffer() {
   host.replaceChildren();
   const tag = el("span", "offer-tag", `❄ ${OFFER.name}`);
   const text = el("p", "");
-  text.append(el("b", "", "No set-up fee on any package."), document.createTextNode(` Normally ${local(STANDARD_SETUP)}. Start before ${OFFER.endsText} and it's free.`));
+  text.append(el("b", "", "No set-up fee on any of the 9 packages."), document.createTextNode(` Normally ${local(STANDARD_SETUP)}. Start before ${OFFER.endsText} and it's free.`));
   host.append(tag, text);
 }
 
@@ -204,6 +204,7 @@ function card(pkg) {
   body.append(el("p", "pkg-team", `Team of ${pkg.bots.length} · led by ${pkg.who}`));
   body.append(el("h3", "pkg-name", pkg.name));
   body.append(el("p", "pkg-pitch", pkg.pitch));
+  if (pkg.id === "front") body.append(el("p", "pkg-each", "Includes 300 call minutes a month."));
   body.append(roster(pkg));
   body.append(el("p", "pkg-price", money(pkg)));
   const cardOffer = offerLine(pkg);
@@ -267,7 +268,6 @@ function renderAllIn() {
   const copy = el("div", "allin-copy");
 copy.append(el("p", "allin-kicker", `Best value · all 9 packages · ${PACKAGES.reduce((sum, item) => sum + item.bots.length, 0)} AI staff`));
   copy.append(el("h3", "", "All-In: The Whole Crew"));
-  copy.append(el("p", "pkg-who", "The Whole Crew"));
   copy.append(el("p", "pkg-pitch", ALLIN.pitch));
   const prices = el("p", "allin-prices");
   const was = el("s", "", `${local(ALLIN.wasMonthly)}/month`);

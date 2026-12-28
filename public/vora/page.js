@@ -119,6 +119,7 @@ if (form) {
     name: "Please enter your name.",
     business: "Please enter your business name.",
     email: "Please enter a valid email address.",
+    phone: "Please enter a number we can call you on.",
     type: "Please enter your type of business.",
     consent: "Please tick to agree so we can contact you.",
   };
