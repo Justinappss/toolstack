@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taskferry privacy policy</title>
+<meta name="description" content="How the Taskferry Chrome extension handles ClickUp sign-in, captured email and page content, Pro license keys, and data stored in your browser.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://toolstack.tech/taskferry/privacy">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Taskferry privacy policy">
+<meta property="og:description" content="How the Taskferry Chrome extension handles ClickUp sign-in, captured email and page content, Pro license keys, and data stored in your browser.">
+<meta property="og:url" content="https://toolstack.tech/taskferry/privacy">
+<style>
+body{margin:0;background:#fff;color:#1f2933;font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:800px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:2rem;line-height:1.2}h2{margin-top:2rem;font-size:1.4rem}h3{font-size:1.1rem;margin-top:1.5rem}
+a{color:#0f766e}code{font-size:.9em;background:#f1f5f4;padding:.1em .3em;border-radius:3px;overflow-wrap:anywhere}
+.table{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem}
+th,td{border:1px solid #d5dddd;padding:8px;text-align:left;vertical-align:top}th{background:#f0f7f6}
+</style>
+</head>
+<body>
+<main>
+<h1>Taskferry privacy policy</h1>
+<p><strong>Last updated:</strong> 27 December 2026</p>
+<p>Taskferry is an unofficial Chrome extension that turns Gmail threads, web pages and highlighted text into ClickUp tasks. It is not made by, affiliated with or endorsed by ClickUp.</p>
+<p>This policy explains what information Taskferry handles, where it goes, and what stays in your browser.</p>
+<h2>Summary</h2>
+<ul><li>Your ClickUp sign-in (OAuth token or personal API token), your ClickUp username and email address, your settings, lists and templates are stored in your browser.</li><li>Email and page content is read only when you ask Taskferry to capture it, and is sent only to ClickUp, and only when you create a task.</li><li>If you use &quot;Connect with ClickUp&quot;, a one-time sign-in code passes through the Taskferry backend so it can be exchanged for your ClickUp token.</li><li>If you buy Pro, your license key is sent to the Taskferry backend, which checks it with Gumroad.</li><li>Taskferry has no analytics, no tracking and no advertising, and does not sell your data.</li></ul>
+<h2>Information Taskferry handles</h2>
+<h3>ClickUp sign-in</h3>
+<p>You can connect Taskferry to ClickUp in one of two ways:</p>
+<ul><li><strong>Connect with ClickUp (OAuth).</strong> ClickUp's sign-in page opens in a window. After you approve, ClickUp returns a one-time authorisation code. The extension sends that code to the Taskferry backend (<code>/api/oauth/token</code>). The backend adds the app's client secret, which is never included in the extension, exchanges the code with ClickUp for an access token, and returns the token to the extension. The backend code does not store or log the code or the token.</li><li><strong>Personal API token.</strong> You can paste a ClickUp personal API token instead. It is checked directly with ClickUp and is not sent to the Taskferry backend.</li></ul>
+<p>Either way, the resulting token is saved in your browser's extension storage (<code>chrome.storage.local</code>). It is sent to ClickUp's API (<code>api.clickup.com</code>) to load your workspaces, lists, members and tags and to create tasks. It stays there until you click Disconnect, which removes the saved token and your saved workspace list from this browser.</p>
+<h3>Your ClickUp username and email address</h3>
+<p>When you connect, Taskferry asks ClickUp for your account details and saves your ClickUp user ID, username and email address in the browser, together with the token. Settings shows &quot;Connected as&quot; with your username and email address. These details are not sent to the Taskferry backend.</p>
+<h3>Workspace and list information</h3>
+<p>Taskferry loads your ClickUp workspaces and the lists in the chosen workspace, and caches the workspace names and list names and IDs in the browser so the list picker works quickly and offline. It also saves your chosen workspace and default list, up to five recently used lists, and, for Pro, your pinned lists.</p>
+<h3>Email and page content</h3>
+<p>Taskferry reads content only when you act:</p>
+<ul><li>In Gmail, when you click the &quot;➜ ClickUp&quot; button, click the toolbar icon, use the right-click &quot;Send to ClickUp&quot; item, or press Alt+Shift+K while a thread is open. It reads the subject, the sender's name and email address, the date, a link to the thread, and the text of the last expanded message, with signatures, quoted replies and images removed. The email text is limited to 2,000 characters.</li><li>On other web pages, when you use the toolbar icon, the right-click item or the shortcut. It reads the page title, the page link and any text you highlighted (also limited to 2,000 characters). For a right-clicked link, it uses that link.</li></ul>
+<p>The captured content is held briefly in the browser's session storage (cleared when the browser restarts, and discarded if it is more than a minute old) so the popup can show it to you. You can edit the title and description before creating the task.</p>
+<p>The content, together with any assignee, due date, priority and tags you choose, is sent to ClickUp only when you click &quot;Create task&quot;. It is not sent to the Taskferry backend or to anyone else. Once it is in ClickUp, ClickUp's own privacy policy applies to it.</p>
+<h3>Pro license keys</h3>
+<p>Pro is sold through Gumroad. When you paste your license key into Settings, the extension sends the key to the Taskferry backend (<code>/api/license</code>). The backend sends the key and the Taskferry Gumroad product ID to Gumroad's license verification service to check whether the purchase is valid, refunded, charged back, disputed or ended. The backend code does not store or log license keys. The extension saves the key and the result of the check in the browser, re-checks it with the backend at most once a day, and keeps Pro for up to 14 days if the backend cannot be reached.</p>
+<p>Payment itself happens on Gumroad. Taskferry never sees your payment card details. Gumroad's privacy policy applies to your purchase.</p>
+<p>Taskferry also keeps a count of how many tasks you created in the current calendar month, to apply the free limit of 20 tasks a month. This count is saved in Chrome's synced extension storage (<code>chrome.storage.sync</code>), so it follows your Chrome profile if Chrome Sync is on.</p>
+<h3>Email templates</h3>
+<p>Pro users can save email templates (title, description, list, tags and priority presets). Templates are saved in the browser only.</p>
+<h2>What Taskferry does not do</h2>
+<ul><li>No analytics, telemetry or usage tracking.</li><li>No advertising.</li><li>No sale or sharing of your data with data brokers or advertisers.</li><li>No reading of pages or emails in the background. Content is read only when you click the button, the toolbar icon or the right-click item, or press the shortcut.</li><li>No remote code. All code ships inside the extension.</li></ul>
+<h2>Where data is processed</h2>
+<div class="table"><table><thead><tr><th>Data</th><th>Stored in your browser</th><th>Sent to ClickUp</th><th>Sent to the Taskferry backend</th><th>Sent to Gumroad</th></tr></thead><tbody><tr><td>ClickUp OAuth token</td><td>Yes</td><td>Yes, to call the API</td><td>Returned through the backend during sign-in only</td><td>No</td></tr><tr><td>One-time OAuth sign-in code</td><td>No</td><td>Yes, by the backend during the exchange</td><td>Yes, during sign-in only</td><td>No</td></tr><tr><td>Personal API token</td><td>Yes</td><td>Yes, to call the API</td><td>No</td><td>No</td></tr><tr><td>ClickUp username and email address</td><td>Yes</td><td>Read from ClickUp</td><td>No</td><td>No</td></tr><tr><td>Email or page content</td><td>Briefly, in session storage</td><td>Only when you create a task</td><td>No</td><td>No</td></tr><tr><td>Pro license key</td><td>Yes</td><td>No</td><td>Yes, to check the license</td><td>Yes, by the backend</td></tr><tr><td>Monthly task count, settings, lists, templates</td><td>Yes</td><td>No</td><td>No</td><td>No</td></tr></tbody></table></div>
+<p>The Taskferry backend is used only for the ClickUp sign-in exchange and the license check. Like any web server, the hosting provider may keep standard technical request logs (for example IP address, time and request path).</p>
+<p>The backend is hosted on Vercel. The Vercel plan has not been confirmed. Vercel's Runtime Logs documentation (<a href="https://vercel.com/docs/logs/runtime">https://vercel.com/docs/logs/runtime</a>, checked 27 December 2026) says: &quot;Runtime logs are stored with the following observability limits:&quot;</p>
+<div class="table"><table><thead><tr><th>Plan</th><th>Retention time</th></tr></thead><tbody><tr><td>Hobby</td><td>1 hour of logs</td></tr><tr><td>Pro</td><td>1 day of logs</td></tr><tr><td>Pro with Observability Plus</td><td>30 days of logs</td></tr><tr><td>Enterprise</td><td>3 days of logs</td></tr><tr><td>Enterprise with Observability Plus</td><td>30 days of logs</td></tr></tbody></table></div>
+<p>The same page says: &quot;With Observability Plus, you can view up to 14 consecutive days of runtime logs within a 30-day window.&quot; These figures describe Vercel runtime logs only.</p>
+<h2>Removing your data</h2>
+<ul><li><strong>Disconnect</strong> in Settings removes your ClickUp token and saved workspace list from this browser.</li><li><strong>Remove license from this browser</strong> deletes the saved license key from this browser.</li><li>Uninstalling the extension removes the data it stored in this browser. Data already sent to ClickUp stays in your ClickUp workspace, and purchase records stay with Gumroad.</li></ul>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the updated version will be posted at this policy's web address with a new &quot;last updated&quot; date.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="mailto:pirriejustin@gmail.com">pirriejustin@gmail.com</a></p>
+</main>
+</body>
+</html>
