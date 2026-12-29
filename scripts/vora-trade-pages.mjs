@@ -365,8 +365,10 @@ ${t.fits.map(([bot, title, text]) => `          <article class="fit-card reveal"
 
   let pricing = cut(main, '    <section id="pricing">', '<div class="crew" id="crew" hidden></div>\n');
   // The custom-build form needs intake.js, which trade pages leave out, so drop it here.
-  const qa = pricing.indexOf('        <details class="quote-block" id="custom-quote">');
-  if (qa > -1) pricing = pricing.slice(0, qa) + pricing.slice(pricing.indexOf("</details>", qa) + "</details>\n".length);
+  const qa = pricing.indexOf('        <div class="quote-block special" id="custom-quote">');
+  const qz = pricing.indexOf("</div><!-- /custom-quote -->\n", qa);
+  if (qa < 0 || qz < 0) throw new Error("custom-quote block not found in main page");
+  pricing = pricing.slice(0, qa) + pricing.slice(qz + "</div><!-- /custom-quote -->\n".length);
   let demo = cut(main, '<section class="band demo" id="demo">', "    </section>\n");
   if (t.type) demo = swap(demo, 'id="type" name="type" required', `id="type" name="type" value="${esc(t.type)}" required`);
 

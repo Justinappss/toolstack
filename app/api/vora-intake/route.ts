@@ -58,7 +58,7 @@ function quoteAlert(
   const q = (log && typeof log === "object" ? log : {}) as Record<string, unknown>;
   const field = (key: string, max: number) => (q[key] == null ? "" : clip(String(q[key]), max));
   const lines = [
-    "💼 *Vora quote request*",
+    "💼 *Vora special bot request*",
     `👤 ${lead.name}`,
     `🏢 ${lead.business}`,
     `📧 ${lead.email}`,
@@ -70,7 +70,7 @@ function quoteAlert(
     if (spec) lines.push(`🧩 Spec: ${spec}`);
     const setup = field("setup", 40);
     const monthly = field("monthly", 40);
-    if (setup || monthly) lines.push(`💷 Setup: ${setup || "?"} · Monthly: ${monthly || "?"}`);
+    if (setup || monthly) lines.push(`💷 Auto-estimate (not shown to them): Setup ${setup || "?"} · Monthly ${monthly || "?"}`);
   }
   return lines.join("\n");
 }
@@ -114,7 +114,7 @@ export async function POST(request: Request): Promise<Response> {
       console.log("VORA_QUOTE " + JSON.stringify({ ...result.log, name, business, email, source: "custom-form" }));
     }
     await sendTelegram(quoteAlert({ name, business, email, problem }, result.log));
-    return json({ reply: result.reply });
+    return json({ ok: true });
   }
   const turns = turnsOf(record.turns);
   const alert = muddyAlert(turns);

@@ -270,8 +270,8 @@ if (form && field) {
       if (reply.card.id === "allin") { whole = true; custom = null; }
       else if (!whole && !picked.includes(reply.card.id)) picked.push(reply.card.id);
     } else if (reply.custom) {
-      const job = turns.find((turn) => turn.type === "text").text;
-      custom = { ...reply.custom, job: job.length > 70 ? `${job.slice(0, 69)}…` : job };
+      askSpecial(turns.find((turn) => turn.type === "text").text);
+      return;
     }
     render();
     if (!reply.card && !reply.custom) return;
@@ -379,9 +379,9 @@ if (quoteForm && quoteResult) {
     const data = new FormData(quoteForm);
     quoteResult.replaceChildren();
     const note = document.createElement("p");
-    note.textContent = "Working on a proposal…";
+    note.textContent = "Sending to Muddy…";
     quoteResult.append(note);
-    let reply = null;
+    let ok = false;
     try {
       const response = await fetch("/api/vora-intake", {
         method: "POST",
@@ -395,35 +395,37 @@ if (quoteForm && quoteResult) {
         }),
       });
       const payload = await response.json();
-      reply = response.ok ? payload.reply : null;
+      ok = response.ok && payload.ok === true;
       if (!response.ok && payload.error) note.textContent = payload.error;
     } catch {
-      reply = null;
+      ok = false;
     }
-    if (!reply) {
-      if (!note.textContent || note.textContent.startsWith("Working")) note.textContent = "That didn't go through. Try again in a moment.";
+    if (!ok) {
+      if (note.textContent.startsWith("Sending")) note.textContent = "That didn't go through. Try again in a moment.";
       return;
     }
-    quoteResult.replaceChildren();
-    const card = document.createElement("article");
-    card.className = "intake-offer quote-offer";
+    quoteForm.hidden = true;
+    const card = document.createElement("div");
+    card.className = "special-done";
     const title = document.createElement("h3");
-    title.textContent = reply.card ? reply.card.name : "A one-off, built for this";
+    title.textContent = `Thanks, ${String(data.get("name") || "").trim().split(/\s+/)[0]}. Muddy's passed it on.`;
     const body = document.createElement("p");
-    body.textContent = localText(reply.text);
-    const price = document.createElement("p");
-    price.className = "pkg-price";
-    if (reply.card) price.textContent = reply.card.setup ? `${money(reply.card.setup)} setup + ${money(reply.card.monthly)}/month` : `${money(reply.card.monthly)}/month`;
-    else if (reply.custom) price.textContent = `${money(reply.custom.setup)} setup + ${money(reply.custom.monthly)}/month`;
-    card.append(title, body, price);
-    if (reply.card) {
-      const open = document.createElement("button");
-      open.type = "button";
-      open.className = "btn btn-primary";
-      open.textContent = `Open ${reply.card.name}`;
-      open.addEventListener("click", () => document.dispatchEvent(new CustomEvent("vora-open-package", { detail: reply.card.id })));
-      card.append(open);
-    }
-    quoteResult.append(card);
+    body.textContent = `We'll look at what you need and email ${String(data.get("email") || "").trim()} with a price within 2 working days.`;
+    card.append(title, body);
+    quoteResult.replaceChildren(card);
   });
+}
+
+// Muddy's chat sends jobs that aren't a package here, already filled in.
+function askSpecial(job) {
+  const say = document.getElementById("mud-say");
+  if (say) say.textContent = "That sounds like a special build, so we'll price it ourselves. Leave your email in the form I've opened for you and we'll come back within 2 working days.";
+  const problem = document.getElementById("quote-problem");
+  const block = document.getElementById("custom-quote");
+  if (!problem || !block || !quoteForm || quoteForm.hidden) return;
+  if (!problem.value.trim()) problem.value = job.slice(0, 1000);
+  setTimeout(() => {
+    window.scrollTo({ top: block.getBoundingClientRect().top + window.scrollY - 110, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+    document.getElementById("quote-name")?.focus({ preventScroll: true });
+  }, 1400);
 }

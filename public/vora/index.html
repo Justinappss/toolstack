@@ -260,7 +260,7 @@
           "name": "What about a custom bot?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Custom builds are quoted per job, with a £100 a month usage minimum. You see a proposal on the page, and we get a copy so we can follow up."
+            "text": "Tell Muddy what you need in the form under the packages. We look at it ourselves and email you a price within 2 working days. Special builds start at £100 a month."
           }
         }
       ]
@@ -561,20 +561,26 @@
         <p class="pkg-more"><button class="btn btn-ghost" id="pkg-more" type="button" aria-expanded="false" aria-controls="pkg-grid">See all 9 packages</button></p>
         <p id="pkg-empty" hidden>No packages in this filter.</p>
         <article class="allin" id="allin"></article>
-        <details class="quote-block" id="custom-quote">
-          <summary><h2>Need something that isn't on the list?</h2><span class="quote-open">Describe it</span></summary>
-          <p>Describe the job. <span data-price>Custom builds are quoted per job, with a £100 a month usage minimum.</span> You'll see a proposal here straight away, and we get a copy so we can follow up by email. <a href="/vora/privacy">Privacy notice</a>.</p>
+        <div class="quote-block special" id="custom-quote">
+          <div class="special-head">
+            <img class="special-face" src="/vora/hands/customer-care.webp" alt="Muddy, customer care" width="512" height="512" loading="lazy">
+            <div>
+              <p class="eyebrow">Special builds</p>
+              <h2>Need a bot that isn't on the list?</h2>
+              <p>Tell Muddy what you need. We'll look at it ourselves and email you a price within 2 working days. <span data-price>Special builds start at £100 a month.</span> <a href="/vora/privacy">Privacy notice</a>.</p>
+            </div>
+          </div>
           <form id="quote-form" class="quote-form">
             <div class="f2">
               <div class="field"><label for="quote-name">Name</label><input id="quote-name" name="name" required maxlength="100" autocomplete="name"></div>
               <div class="field"><label for="quote-business">Type of business</label><input id="quote-business" name="business" required maxlength="80" placeholder="For example, a plumbing company"></div>
             </div>
             <div class="field"><label for="quote-email">Email</label><input id="quote-email" name="email" type="email" required maxlength="200" autocomplete="email"></div>
-            <div class="field"><label for="quote-problem">What should the bot handle?</label><textarea id="quote-problem" name="problem" required maxlength="1000" rows="4" placeholder="The problem, the tools you use, and how often it comes up"></textarea></div>
-            <button class="btn btn-primary" type="submit">See a proposal</button>
+            <div class="field"><label for="quote-problem">What should the bot do?</label><textarea id="quote-problem" name="problem" required maxlength="1000" rows="4" placeholder="The job, the tools you use, and how often it comes up"></textarea></div>
+            <button class="btn btn-primary" type="submit">Send to Muddy</button>
           </form>
-          <div id="quote-result"></div>
-        </details>
+          <div id="quote-result" aria-live="polite"></div>
+        </div><!-- /custom-quote -->
       </div>
     </section>
     <div class="drawer" id="pkg-drawer" hidden>
@@ -956,7 +962,7 @@
           <details class="faq reveal"><summary><h3>What does a package cost?</h3></summary><p data-price>Every package is a team of 4 AI staff for £279 a month, plus a one-time £249 set-up fee. Front Desk includes your own local number and up to 300 call minutes a month, with extra minutes at 25p each. All-In is £1,295 to set up and £749 a month.</p></details>
           <details class="faq reveal"><summary><h3>Do I have to change my phone number?</h3></summary><p>No. We set Dot up on a local number of its own, and your phone passes calls to it only when you're busy or don't answer. Customers ring the number they already know, you can switch it off any time, and if you ever leave, the number is yours to take with you.</p></details>
           <details class="faq reveal"><summary><h3>Can I choose Dot's voice?</h3></summary><p>Yes. During set-up you pick Dot's voice from a shortlist of natural British voices, and Dot answers with your business name.</p></details>
-          <details class="faq reveal"><summary><h3>What about a custom bot?</h3></summary><p data-price>Custom builds are quoted per job, with a £100 a month usage minimum. You see a proposal on the page, and we get a copy so we can follow up.</p></details>
+          <details class="faq reveal"><summary><h3>What about a custom bot?</h3></summary><p data-price>Tell Muddy what you need in the form under the packages. We look at it ourselves and email you a price within 2 working days. Special builds start at £100 a month.</p></details>
         </div>
       </div>
     </section>

@@ -145,7 +145,7 @@ if (card) {
   const job = clip(problem, 140);
   const found = (problem + " " + extra).match(/\b(phone|whatsapp|email|spreadsheet|excel|xero|quickbooks|google|calendar|instagram|facebook|sms)\b/gi);
   const tools = found ? [...new Set(found.map((word) => word.toLowerCase()))].slice(0, 3).join(", ") : "the tools you already use";
-  return `A custom bot for this: "${job}". Tools: ${tools}. ${money(price.setup)} to set up, then ${money(price.monthly)} a month.`;
+  return `A special build for this: "${job}", using ${tools}. We price these ourselves, so there's no set price.`;
 }
 
 const YES_NO = [
