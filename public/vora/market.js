@@ -70,6 +70,8 @@ function cartLink(offer) {
   link.href = offer.href;
   link.textContent = offer.label;
   if (offer.aria) link.setAttribute("aria-label", offer.aria);
+  // Checkout is on checkout.toolstack.tech, which the Gumroad overlay doesn't catch, so open it in a new tab and keep the cart steps here.
+  if (offer.href.startsWith("https://")) { link.target = "_blank"; link.rel = "noopener"; }
   link.addEventListener("click", (event) => event.stopPropagation());
   return link;
 }
