@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="512" height="512">
+  <defs>
+    <radialGradient id="tile" cx="30%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#1E3C6E"/>
+      <stop offset="55%" stop-color="#0E2242"/>
+      <stop offset="100%" stop-color="#071224"/>
+    </radialGradient>
+    <linearGradient id="plushBody" x1="18%" y1="8%" x2="82%" y2="95%">
+      <stop offset="0%" stop-color="#7AF2E0"/>
+      <stop offset="35%" stop-color="#22C7B5"/>
+      <stop offset="78%" stop-color="#12998C"/>
+      <stop offset="100%" stop-color="#0B6D65"/>
+    </linearGradient>
+    <linearGradient id="plushRim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.65"/>
+      <stop offset="45%" stop-color="#5EEAD4" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#062E2B" stop-opacity="0.35"/>
+    </linearGradient>
+    <filter id="drop" filterUnits="userSpaceOnUse" x="-20" y="-20" width="160" height="160">
+      <feDropShadow dx="0" dy="7" stdDeviation="5.5" flood-color="#030A14" flood-opacity="0.58"/>
+    </filter>
+  </defs>
+  <rect width="120" height="120" rx="30" fill="url(#tile)"/>
+  <rect x="2" y="2" width="116" height="116" rx="28" fill="none" stroke="#5EEAD4" stroke-opacity="0.16" stroke-width="1.5"/>
+  <path d="M27 33 L56 89 C58 93 62 93 64 89 L93 33" fill="none" stroke="url(#plushBody)" stroke-width="25" stroke-linecap="round" stroke-linejoin="round" filter="url(#drop)"/>
+  <path d="M27 33 L56 89 C58 93 62 93 64 89 L93 33" fill="none" stroke="url(#plushRim)" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M27 33 L56 89 C58 93 62 93 64 89 L93 33" fill="none" stroke="#F6F1E7" stroke-opacity="0.62" stroke-width="1.9" stroke-dasharray="3.5 4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="51" cy="67" r="3.6" fill="#0B1B33"/>
+  <circle cx="69" cy="67" r="3.6" fill="#0B1B33"/>
+  <circle cx="49.8" cy="65.7" r="1.2" fill="#FFFFFF"/>
+  <circle cx="67.8" cy="65.7" r="1.2" fill="#FFFFFF"/>
+  <ellipse cx="43.5" cy="72.5" rx="4.6" ry="2.7" fill="#FBBF24" fill-opacity="0.78"/>
+  <ellipse cx="76.5" cy="72.5" rx="4.6" ry="2.7" fill="#FBBF24" fill-opacity="0.78"/>
+  <path d="M56 73 Q60 77.2 64 73" fill="none" stroke="#0B1B33" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
