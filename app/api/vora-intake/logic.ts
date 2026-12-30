@@ -57,8 +57,13 @@ who: "The Whole Crew",
   pitch: "The whole business in one plan. All 9 packages, 36 AI staff.",
   setup: 1295,
   monthly: 749,
-  bots: ["All 27"],
+  bots: ["All 36"],
 };
+
+// Same rule as public/vora/market.js: £249 set-up per package, waived by the Christmas offer until 6 January. All-In keeps its own fee.
+const OFFER_ENDS = Date.parse("2027-01-06T23:59:59Z");
+const offerOn = () => Date.now() <= OFFER_ENDS;
+const setupOf = (card: Card) => (card.id === "allin" ? card.setup : offerOn() ? 0 : 249);
 
 const SAFE = "The price covers setup, running and support. If you'd like to talk it through, book a call.";
 const BLOCK = /(?:\b(?:super|premium|retainer|margin|usage cost|tier)\b|(?<!\d)£\s*80(?!\d)|(?<!\d)£\s*200(?!\d))/i;
@@ -138,7 +143,8 @@ function match(text: string): { card: Card | null; tools: number } {
 
 function specLine(problem: string, extra: string, card: Card | null, price: { setup: number; monthly: number }): string {
 if (card) {
-    const priceText = card.setup ? `${money(card.setup)} to set up, then ${money(card.monthly)} a month` : `${money(card.monthly)} a month`;
+    const setup = setupOf(card);
+    const priceText = setup ? `${money(setup)} to set up, then ${money(card.monthly)} a month` : `${money(card.monthly)} a month, with no set-up fee until 6 January`;
     const who = card.title ? ` with ${card.who}` : "";
     return `${card.name}${who}: ${card.pitch} ${priceText}.`;
   }
@@ -156,7 +162,7 @@ const YES_NO = [
 function routed(problem: string, extra: string): { reply: Reply; log: QuoteLog } {
   const joined = `${problem} ${extra}`;
   const found = match(joined);
-  const price = found.card ? { setup: found.card.setup, monthly: found.card.monthly } : customQuote(found.tools);
+  const price = found.card ? { setup: setupOf(found.card), monthly: found.card.monthly } : customQuote(found.tools);
   const spec = specLine(problem, extra, found.card, price);
   const at = new Date().toISOString();
   const log: QuoteLog = {
@@ -233,7 +239,7 @@ export function advance(turns: Turn[]): { reply: Reply; log?: QuoteLog } {
     if (question && beforeChoice.length < 2) return { reply: seal({ ...question, expect: "text" }) };
     const extra = beforeChoice.join(" ");
     const found = match(`${problem} ${extra}`);
-    const price = found.card ? { setup: found.card.setup, monthly: found.card.monthly } : customQuote(found.tools);
+    const price = found.card ? { setup: setupOf(found.card), monthly: found.card.monthly } : customQuote(found.tools);
     const line = specLine(problem, extra, found.card, price);
     return { reply: seal({ text: `${line} Is this what you're looking for?`, expect: "choice", choices: YES_NO }) };
   }
@@ -254,7 +260,7 @@ export function advance(turns: Turn[]): { reply: Reply; log?: QuoteLog } {
   if (last === "not_quite" && notQuite === 1 && afterFirstChoice.length > 0 && choices.length === 1) {
     const basis = correction || problem;
     const found = match(basis);
-    const price = found.card ? { setup: found.card.setup, monthly: found.card.monthly } : customQuote(found.tools);
+    const price = found.card ? { setup: setupOf(found.card), monthly: found.card.monthly } : customQuote(found.tools);
     const line = specLine(basis, extra, found.card, price);
     return { reply: seal({ text: `${line} Is this what you're looking for?`, expect: "choice", choices: YES_NO }) };
   }
